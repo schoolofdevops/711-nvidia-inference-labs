@@ -1,0 +1,44 @@
+== presence
+trtllm-build: /usr/local/bin/trtllm-build
+trtllm-serve: /usr/local/bin/trtllm-serve
+trtllm-bench: /usr/local/bin/trtllm-bench
+trtllm-refit: /usr/local/bin/trtllm-refit
+trtllm-prune: /usr/local/bin/trtllm-prune
+trtllm-eval: /usr/local/bin/trtllm-eval
+== convert_checkpoint.py anywhere under /usr /opt /workspace /app /home /root
+/app/tensorrt_llm/examples/models/contrib/mmdit/convert_checkpoint.py
+/app/tensorrt_llm/examples/models/contrib/deepseek_v1/convert_checkpoint.py
+/app/tensorrt_llm/examples/models/contrib/bloom/convert_checkpoint.py
+/app/tensorrt_llm/examples/models/contrib/cogvlm/convert_checkpoint.py
+/app/tensorrt_llm/examples/models/contrib/falcon/convert_checkpoint.py
+/app/tensorrt_llm/examples/models/contrib/dit/convert_checkpoint.py
+/app/tensorrt_llm/examples/models/contrib/gptneox/convert_checkpoint.py
+/app/tensorrt_llm/examples/models/contrib/dbrx/convert_checkpoint.py
+/app/tensorrt_llm/examples/models/contrib/stdit/convert_checkpoint.py
+/app/tensorrt_llm/examples/models/contrib/grok/convert_checkpoint.py
+/app/tensorrt_llm/examples/models/contrib/opt/convert_checkpoint.py
+/app/tensorrt_llm/examples/models/contrib/deepseek_v2/convert_checkpoint.py
+/app/tensorrt_llm/examples/models/contrib/mpt/convert_checkpoint.py
+/app/tensorrt_llm/examples/models/contrib/baichuan/convert_checkpoint.py
+/app/tensorrt_llm/examples/models/contrib/gptj/convert_checkpoint.py
+/app/tensorrt_llm/examples/models/core/qwen/convert_checkpoint.py
+/app/tensorrt_llm/examples/models/core/commandr/convert_checkpoint.py
+/app/tensorrt_llm/examples/models/core/internlm2/convert_checkpoint.py
+/app/tensorrt_llm/examples/models/core/enc_dec/convert_checkpoint.py
+/app/tensorrt_llm/examples/models/core/whisper/convert_checkpoint.py
+(find done)
+== tensorrt_llm version
+[TensorRT-LLM] TensorRT LLM version: 1.2.0
+tensorrt_llm.__version__ = 1.2.0
+/usr/local/lib/python3.12/dist-packages/tensorrt_llm/__init__.py
+Name: tensorrt_llm
+Version: 1.2.0
+Summary: TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs.
+== trtllm-serve --help mentions served_model_name?
+0
+== trtllm-bench --help (first lines)
+/usr/local/lib/python3.12/dist-packages/torch/library.py:356: UserWarning: Warning only once for all operators,  other operators may also be overridden.
+  Overriding a previously registered kernel for the same operator and the same dispatch key
+  operator: flash_attn::_flash_attn_backward(Tensor dout, Tensor q, Tensor k, Tensor v, Tensor out, Tensor softmax_lse, Tensor(a6!)? dq, Tensor(a7!)? dk, Tensor(a8!)? dv, float dropout_p, float softmax_scale, bool causal, SymInt window_size_left, SymInt window_size_right, float softcap, Tensor? alibi_slopes, bool deterministic, Tensor? rng_state=None) -> Tensor
+    registered at /usr/local/lib/python3.12/dist-packages/torch/_library/custom_ops.py:922
+  dispatch key: ADInplaceOrView

@@ -1,0 +1,22 @@
+2026-12-24T14:12:03.613418Z  INFO modelexpress_common::providers::huggingface: Downloaded model files for Qwen/Qwen2.5-0.5B-Instruct at revision <hash>
+2026-12-24T14:12:03.618678Z  INFO dynamo_runtime::distributed: System HTTP listener started address=0.0.0.0:9090 policy=Worker
+2026-12-24T14:12:06.799673Z ERROR tower_http::trace::on_failure: response failed classification=Status code: 503 Service Unavailable latency=0 ms
+2026-12-24T14:12:16.799921Z ERROR tower_http::trace::on_failure: response failed classification=Status code: 503 Service Unavailable latency=0 ms
+INFO 12-24 14:12:20 [model.py:788] Resolved architecture: Qwen2ForCausalLM
+2026-12-24T14:12:26.799490Z ERROR tower_http::trace::on_failure: response failed classification=Status code: 503 Service Unavailable latency=0 ms
+2026-12-24T14:12:36.799148Z ERROR tower_http::trace::on_failure: response failed classification=Status code: 503 Service Unavailable latency=0 ms
+INFO 12-24 14:12:40 [core.py:156] Initializing a V1 LLM engine (v0.35.0) with config: model=Qwen/Qwen2.5-0.5B-Instruct ...
+INFO 12-24 14:12:45 [model_runner.py:461] Model loading took 0.92 GiB memory and 3.447448 seconds
+INFO 12-24 14:12:45 [monitor.py:40] [backbone] Starting torch.compile
+2026-12-24T14:12:46.799665Z ERROR tower_http::trace::on_failure: response failed classification=Status code: 503 Service Unavailable latency=0 ms
+2026-12-24T14:12:56.799211Z ERROR tower_http::trace::on_failure: response failed classification=Status code: 503 Service Unavailable latency=0 ms
+2026-12-24T14:13:06.799837Z ERROR tower_http::trace::on_failure: response failed classification=Status code: 503 Service Unavailable latency=0 ms
+INFO 12-24 14:13:19 [model_runner.py:1247] Graph capturing finished in 5 secs, took 0.38 GiB
+2026-12-24T14:13:26.799026Z ERROR tower_http::trace::on_failure: response failed classification=Status code: 503 Service Unavailable latency=0 ms
+INFO 12-24 14:13:27 [core.py:445] init engine (profile, create kv cache, warmup model) took 42.26 s (compilation: 24.28 s)
+2026-12-24T14:13:28.228014Z  INFO main.setup_vllm_engine: worker for assistant has been initialized
+2026-12-24T14:13:28.583815Z  INFO dynamo_runtime::discovery::kube: Registering model card: namespace=<ns>, component=backend, endpoint=generate
+2026-12-24T14:13:28.593758Z  INFO _core: Registered base model 'assistant' MDC
+2026-12-24T14:13:36.799835Z ERROR tower_http::trace::on_failure: response failed classification=Status code: 503 Service Unavailable latency=0 ms
+2026-12-24T14:13:50.212136Z  INFO handle_payload: dynamo_runtime::pipeline::network::ingress::push_handler: request received request_id=<id>
+2026-12-24T14:13:50.379984Z  INFO handle_payload: dynamo_runtime::pipeline::network::ingress::push_handler: request completed request_id=<id>

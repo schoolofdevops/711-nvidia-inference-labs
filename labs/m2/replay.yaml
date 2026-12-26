@@ -1,0 +1,80 @@
+# The ordered blocks of the module 2 lab page, for the batch. Not read by the learner.
+# Each entry names a block of site/docs/m2-*/lab.md by its id (the block=<id> word on the code fence).
+# One shell session runs the whole page from labs/nv-lab, so `source pins.env` in a4 still holds in the later parts.
+# Edit entries (e1 to e6, o-edits) are the files the page asks the learner to create or change; they have no block id
+# on the page. They come from labs/m2/edits as final content.
+module: m2
+page: site/docs/m2-triton-model-repository-and-model-configuration/lab.md
+cwd: labs/nv-lab
+session: one-shell
+stages:
+  m2:
+    checks: [labs/m2/checks.json]
+    entries:
+      - { id: h0, kind: harness, do: "scripts/restore.sh m2 && scripts/reset.sh, then remove results/m2" }
+      - { id: p1, kind: command }
+      - { id: a1, kind: command }
+      - { id: e1, kind: edit, file: models/delay_classifier/config.pbtxt, from: labs/m2/edits/classifier-config.pbtxt }
+      - { id: a2, kind: command, note: "downloads about 90 MB the first time" }
+      - { id: e2, kind: edit, file: models/embedder_onnx/config.pbtxt, from: labs/m2/edits/embedder-config.pbtxt }
+      - { id: a3, kind: command }
+      - { id: a4, kind: command }
+      - { id: w1, kind: wait, run: "curl -sf localhost:8000/v2/health/live", limit_s: 120 }
+      - { id: a5, kind: command }
+      - { id: a6, kind: command }
+      - { id: a7, kind: command }
+      - { id: a8, kind: command }
+      - { id: a9, kind: command }
+      - { id: a10, kind: command }
+      - { id: a11, kind: command }
+      - { id: a12, kind: command }
+      - { id: b1, kind: command }
+      - { id: e3, kind: edit, file: models/embedder_onnx/config.pbtxt, from: labs/m2/edits/embedder-config-broken-dims.pbtxt }
+      - { id: e4, kind: edit, file: models/delay_classifier/config.pbtxt, from: labs/m2/edits/classifier-config-broken-dtype.pbtxt }
+      - { id: b2, kind: command, note: "the encoder's load call returns a non-200 code; curl itself exits 0" }
+      - { id: b3, kind: command }
+      - { id: b4, kind: command }
+      - { id: b5, kind: command, note: "HTTP 400 in the body; curl exits 0" }
+      - { id: e5, kind: edit, file: models/embedder_onnx/config.pbtxt, from: labs/m2/edits/embedder-config.pbtxt }
+      - { id: e6, kind: edit, file: models/delay_classifier/config.pbtxt, from: labs/m2/edits/classifier-config.pbtxt }
+      - { id: b6, kind: command }
+      - { id: b7, kind: command }
+      - { id: b8, kind: command }
+      - { id: c1, kind: command }
+      - { id: c2, kind: command }
+      - { id: c3, kind: command }
+      - { id: c4, kind: command }
+  m2-optional:
+    checks: [labs/m2/checks.json, labs/m2/optional.checks.json]
+    entries:
+      - { id: ho0, kind: harness, do: "put the repaired configurations and the encoder file in place and remove any container named nv-triton, so the stage can run alone" }
+      - { id: o1, kind: command }
+      - { id: w2, kind: wait, run: "curl -sf localhost:8000/v2/models/embedder_onnx/ready", limit_s: 180 }
+      - { id: o2, kind: command }
+      - { id: o3, kind: command, note: "HTTP 503 in the output; curl exits 0" }
+      - { id: o-e1, kind: edit, file: models/embedder_onnx/config.pbtxt, from: labs/m2/edits/embedder-config-broken-dims.pbtxt }
+      - { id: o4, kind: command }
+      - { id: o5, kind: command }
+      - { id: o-e2, kind: edit, file: models/embedder_onnx/config.pbtxt, from: labs/m2/edits/embedder-config.pbtxt }
+      - { id: o6, kind: command }
+      - { id: o7, kind: command }
+      - { id: o8, kind: command }
+      - { id: o-e3, kind: edit, file: results/m2/poll-notes.md, from: labs/m2/edits/poll-notes.md }
+      - { id: h1, kind: command }
+      - { id: h2, kind: command }
+      - { id: h3, kind: command }
+      - { id: h4, kind: expect-fail, exit: 1, note: "known-predictions.sh must print FAIL known-predictions here" }
+      - { id: h5, kind: command }
+      - { id: h6, kind: command }
+      - { id: h7, kind: command }
+      - { id: h8, kind: command }
+      - { id: h9, kind: command }
+      - { id: h10, kind: command }
+      - { id: h-e1, kind: edit, file: results/m2/diagnosis.md, from: labs/m2/edits/diagnosis.md }
+      - { id: s1, kind: command }
+      - { id: s2, kind: command }
+      - { id: s3, kind: command }
+      - { id: s4, kind: command }
+      - { id: s5, kind: expect-fail, exit: 1, note: "diff exits 1 when the counters differ, which is the point" }
+      - { id: s6, kind: command }
+      - { id: s-e1, kind: edit, file: results/m2/counters.md, from: labs/m2/edits/counters.md }

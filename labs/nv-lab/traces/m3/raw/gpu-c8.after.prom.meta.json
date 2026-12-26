@@ -1,0 +1,14 @@
+{
+  "origin": "instructor-trace",
+  "path": "one-gpu",
+  "pins_sha": "d7b2429d41851616b356ee5dcd37d84750cb890ad3e594c56f7da173a1f71743",
+  "gpu": "NVIDIA L4",
+  "seed": null,
+  "started_at": "2026-12-26T08:25:37Z",
+  "sample_size": 1,
+  "errors": 0,
+  "batch": "prove-a",
+  "stage": "t-m3-gpu",
+  "image": "",
+  "command": "measure-config.sh raw output of one run (see calibration.md)"
+}

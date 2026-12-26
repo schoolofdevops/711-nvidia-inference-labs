@@ -1,0 +1,2 @@
+The encoder file models/embedder_onnx/1/model.onnx is prepared, not stored. If it is not there yet, run:
+  scripts/prepare-embedder.sh

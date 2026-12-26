@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "built": false,
+  "note": "The recipe of the engine, not an engine: engine files never travel between machines. scripts/rebuild-engine.sh builds the engine from this recipe on your GPU and rewrites this file with the facts of that build.",
+  "model": "embedder",
+  "onnx": "models/embedder_onnx/1/model.onnx",
+  "engine": "engines/embedder_fp32.plan",
+  "precision": "fp32",
+  "profile": {
+    "input_ids": {"min": "1x8", "opt": "8x64", "max": "32x128"},
+    "attention_mask": {"min": "1x8", "opt": "8x64", "max": "32x128"}
+  }
+}

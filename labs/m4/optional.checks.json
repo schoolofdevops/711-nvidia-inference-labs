@@ -1,0 +1,40 @@
+{
+  "checks": [
+    {
+      "id": "m4-scripted-notes",
+      "describe": "a note on how the scripted pipeline differs from the ensemble",
+      "run": "labs/m4/checks/scripted-notes.sh",
+      "assert": {
+        "contains": "PASS m4-scripted-notes"
+      },
+      "hint": "Read data/scripted/search_pipeline_scripted/1/model.py, then write results/m4/scripted-notes.md."
+    },
+    {
+      "id": "m4-profile-bounds",
+      "describe": "inputs inside the engine's profile are served and inputs outside it are refused with the profile's range",
+      "run": "labs/m4/checks/profile-bounds.sh",
+      "assert": {
+        "contains": "PASS m4-profile-bounds"
+      },
+      "hint": "Run data/search/engine_input.py for each size and append its output to results/m4/profile-bounds.txt."
+    },
+    {
+      "id": "m4-prev-engine-refused",
+      "describe": "the server refused an engine built by the previous TensorRT build",
+      "run": "labs/m4/checks/prev-engine-refused.sh",
+      "assert": {
+        "contains": "PASS m4-prev-engine-refused"
+      },
+      "hint": "Start the server on the repository that holds data/fixtures/embedder-prev.plan and keep its log in results/m4/prev-engine.log."
+    },
+    {
+      "id": "m4-fp16-agreement",
+      "describe": "the half-precision engine agrees within the looser tolerance and is smaller",
+      "run": "labs/m4/checks/fp16-agreement.sh",
+      "assert": {
+        "contains": "PASS m4-fp16-agreement"
+      },
+      "hint": "Build the half-precision engine, serve it as embedder_trt_fp16 and run agree.py with the looser tolerance the section states."
+    }
+  ]
+}

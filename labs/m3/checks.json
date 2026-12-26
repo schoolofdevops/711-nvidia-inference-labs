@@ -1,0 +1,85 @@
+{
+  "checks": [
+    {
+      "id": "m3-preflight-cpu",
+      "describe": "the host is ready for the CPU path",
+      "run": "labs/nv-lab/scripts/preflight.sh --path cpu",
+      "assert": {
+        "exit": 0
+      },
+      "hint": "Read the FAIL lines: each names what is missing. The Setup page has the install and pull commands."
+    },
+    {
+      "id": "m3-prediction-written",
+      "describe": "you wrote a prediction before the first measurement",
+      "run": "labs/m3/checks/prediction-written.sh",
+      "assert": {
+        "contains": "PASS m3-prediction-written"
+      },
+      "hint": "Write results/m3/prediction.md (three lines, one for each configuration) before you run scripts/measure-config.sh."
+    },
+    {
+      "id": "m3-configs-table",
+      "describe": "the table has the four rows, the envelope, and verdicts and costs that follow from the numbers",
+      "run": "labs/m3/checks/configs-table.sh",
+      "assert": {
+        "contains": "PASS m3-configs-table"
+      },
+      "hint": "The FAIL line names the row. Measure that configuration again with scripts/measure-config.sh --id <name>; never edit the table by hand."
+    },
+    {
+      "id": "m3-batching-evidence",
+      "describe": "the server's own counters show no batching in one run and batching in the other",
+      "run": "labs/m3/checks/batching-evidence.sh",
+      "assert": {
+        "contains": "PASS m3-batching-evidence"
+      },
+      "hint": "Restart the server after each config edit (scripts/triton-serve.sh) and measure again; the counters are read from the two scrapes saved in results/m3/raw."
+    },
+    {
+      "id": "m3-where-it-ran",
+      "describe": "each run's saved config report matches the table: CPU instances, instance count, queue delay",
+      "run": "labs/m3/checks/where-it-ran.sh",
+      "assert": {
+        "contains": "PASS m3-where-it-ran"
+      },
+      "hint": "The saved results/m3/raw/<id>.config.json is what the server reported at that run; check config.pbtxt was the right file when the server started."
+    },
+    {
+      "id": "m3-reference-agrees",
+      "describe": "the reference service answers the 20 known inputs within 0.0001",
+      "run": "labs/m3/checks/reference-agrees.sh",
+      "assert": {
+        "contains": "PASS m3-reference-agrees"
+      },
+      "hint": "Send the 20-row request of the page to port 8400 and run scripts/known-predictions.sh on the answer."
+    },
+    {
+      "id": "m3-choice",
+      "describe": "the chosen configuration is the cheapest accepted one at the stated load, or none",
+      "run": "labs/m3/checks/choice.sh",
+      "assert": {
+        "contains": "PASS m3-choice"
+      },
+      "hint": "Run scripts/choose-config.sh again after the table changes; it reads the table and the cost model."
+    },
+    {
+      "id": "m3-decision-triton",
+      "describe": "decision/triton.md is started with a verdict and its measurements",
+      "run": "labs/m3/checks/decision-triton.sh",
+      "assert": {
+        "contains": "PASS m3-decision-triton"
+      },
+      "hint": "Copy the shape of the file on the page: front matter with product: triton, a decision, the measurements list, then a dated paragraph for module 3."
+    },
+    {
+      "id": "m3-servers-stopped",
+      "describe": "no container of this module is left",
+      "run": "labs/m3/checks/servers-stopped.sh",
+      "assert": {
+        "contains": "PASS m3-servers-stopped"
+      },
+      "hint": "Run docker rm -f nv-triton nv-reference nv-pa so that ports 8000 to 8002 and 8400 are free."
+    }
+  ]
+}

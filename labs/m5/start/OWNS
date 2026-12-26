@@ -1,0 +1,4 @@
+# The files module 5 owns: restore.sh puts these back at the start (removed) or at the end (the finished copy).
+llm/trtllm/start.sh
+llm/trtllm-noreuse
+llm/trtllm-ngram

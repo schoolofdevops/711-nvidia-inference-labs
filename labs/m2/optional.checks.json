@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "id": "m2-poll-notes",
+      "describe": "poll mode left a note and a log",
+      "run": "labs/m2/checks/poll-notes.sh",
+      "assert": {
+        "contains": "PASS m2-poll-notes"
+      },
+      "hint": "Finish the poll-mode section: save the log lines and write the three-line note."
+    },
+    {
+      "id": "m2-hidden-fault-repaired",
+      "describe": "the hidden fault is found, repaired and written up",
+      "run": "labs/m2/checks/hidden-fault-repaired.sh",
+      "assert": {
+        "contains": "PASS m2-hidden-fault-repaired"
+      },
+      "hint": "Write results/m2/diagnosis.md, put the right classifier file back and run scripts/fault.sh hidden off."
+    },
+    {
+      "id": "m2-metrics-counters",
+      "describe": "two metrics readings around a request and a note on what moved",
+      "run": "labs/m2/checks/metrics-counters.sh",
+      "assert": {
+        "contains": "PASS m2-metrics-counters"
+      },
+      "hint": "Take both readings (before and after the request) and write results/m2/counters.md."
+    }
+  ]
+}

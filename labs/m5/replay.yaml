@@ -1,0 +1,69 @@
+# The ordered blocks of the module 5 lab page, for the batch. Not read by the learner.
+# Each entry names a block of site/docs/m5-*/lab.md by its id (the block=<id> word on the code fence).
+# One shell session runs the whole page from labs/nv-lab, so `source pins.env` and the PATH line in p2 still hold in the later parts.
+# Edit entries (e1 to e3, o-e1 to o-e8) are the files the page asks the learner to create; they have no block id on the page.
+# They come from labs/m5/edits as final content.
+module: m5
+page: site/docs/m5-tensorrt-llm-serving-and-benchmarking-against-vllm/lab.md
+cwd: labs/nv-lab
+session: one-shell
+stages:
+  m5:
+    checks: [labs/m5/checks.json]
+    entries:
+      - { id: h-ens5, kind: harness, do: "ensure: shared cache linked, the small model cached, images present, no engine container left", limit_s: 1800 }
+      - { id: hm0, kind: harness, do: "put module 5 at its start, free the GPU and remove the earlier results and record", run: "scripts/restore.sh m5 && scripts/reset.sh && rm -rf results/m5 decision/tensorrt-llm.md" }
+      - { id: p1, kind: command }
+      - { id: p2, kind: command, limit_s: 600, note: "installs the load tool; the PATH line it ends with is needed by every later block" }
+      - { id: a1, kind: command }
+      - { id: e1, kind: edit, file: llm/trtllm/start.sh, from: labs/m5/edits/trtllm-start.sh }
+      - { id: a2, kind: command }
+      - { id: a3, kind: command, limit_s: 900, note: "downloads the model the first time; waits until the server answers, about 4 minutes" }
+      - { id: a4, kind: command }
+      - { id: a5, kind: command }
+      - { id: a6, kind: command, limit_s: 900 }
+      - { id: a7, kind: command, note: "the second grep may print nothing if the release does not warn" }
+      - { id: a8, kind: command }
+      - { id: b1, kind: command, limit_s: 600 }
+      - { id: b2, kind: command, limit_s: 900 }
+      - { id: b3, kind: command }
+      - { id: b4, kind: command }
+      - { id: b5, kind: command }
+      - { id: e2, kind: edit, file: results/m5/unmatched-settings.json, from: labs/m5/edits/unmatched-settings.json }
+      - { id: c1, kind: command }
+      - { id: c2, kind: command, limit_s: 1800, note: "about 14 minutes; stops each engine when its turn is over" }
+      - { id: c3, kind: command }
+      - { id: c4, kind: command }
+      - { id: e3, kind: edit, file: decision/tensorrt-llm.md, from: labs/m5/edits/decision-tensorrt-llm.md }
+      - { id: c5, kind: command }
+      - { id: c6, kind: command }
+  t-m5-real:
+    checks: []
+    entries:
+      - { id: ht1, kind: harness, do: "instructor capture of the recorded 7B runs and the low-precision suites into traces/m5/, with sidecar envelopes and calibration.md", run: "bash bench/capture-m5-real.sh" }
+  m5-optional:
+    checks: [labs/m5/checks.json, labs/m5/optional.checks.json]
+    entries:
+      - { id: ho-ens5, kind: harness, do: "ensure: the core results of m5 and the traces of t-m5-real are present", limit_s: 300 }
+      - { id: ho0, kind: harness, do: "run stage m5 first (the core results and the traces must exist) and no engine container may be left", run: "scripts/reset.sh" }
+      - { id: r1, kind: command }
+      - { id: r2, kind: command }
+      - { id: r3, kind: command }
+      - { id: o-e1, kind: edit, file: results/m5/real-verdict.md, from: labs/m5/edits/real-verdict.md }
+      - { id: k0, kind: command }
+      - { id: k1, kind: command, note: "the flag name it prints is the one the option files use; the files are candidates" }
+      - { id: o-e2, kind: edit, file: llm/trtllm-noreuse/reuse-off.yaml, from: labs/m5/edits/noreuse-reuse-off.yaml }
+      - { id: o-e3, kind: edit, file: llm/trtllm-noreuse/start.sh, from: labs/m5/edits/noreuse-start.sh }
+      - { id: k2, kind: command }
+      - { id: k3, kind: command, limit_s: 1800, note: "about 14 minutes" }
+      - { id: k4, kind: command }
+      - { id: o-e4, kind: edit, file: results/m5/reuse-notes.md, from: labs/m5/edits/reuse-notes.md }
+      - { id: f1, kind: command }
+      - { id: f2, kind: command }
+      - { id: o-e5, kind: edit, file: results/m5/fp8-notes.md, from: labs/m5/edits/fp8-notes.md }
+      - { id: o-e6, kind: edit, file: llm/trtllm-ngram/ngram.yaml, from: labs/m5/edits/ngram-ngram.yaml }
+      - { id: o-e7, kind: edit, file: llm/trtllm-ngram/start.sh, from: labs/m5/edits/ngram-start.sh }
+      - { id: s1, kind: command }
+      - { id: s2, kind: command, limit_s: 1800, note: "about 14 minutes; the server may refuse the candidate option file, then the comparison does not complete" }
+      - { id: s3, kind: command }
+      - { id: o-e8, kind: edit, file: results/m5/speculative-notes.md, from: labs/m5/edits/speculative-notes.md }

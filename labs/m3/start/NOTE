@@ -1,0 +1,4 @@
+Module 3 starts from the end of module 2. Its only starting file is models/delay_classifier/config.pbtxt as
+module 2 leaves it. If you did not finish module 2, run:
+  scripts/restore.sh m2 --solution
+The encoder is not served in module 3, so scripts/prepare-embedder.sh is not needed here.

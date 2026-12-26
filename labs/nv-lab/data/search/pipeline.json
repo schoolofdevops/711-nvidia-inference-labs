@@ -1,0 +1,20 @@
+{
+  "note": "The numbers the pipeline's models and clients share. K, P and D appear in the config files of query_tokenizer, index_lookup and search_pipeline; change one here and the configs must change with it.",
+  "k": 8,
+  "p": 64,
+  "d": 384,
+  "tokenizer": {"min_len": 8, "max_len": 128},
+  "engine": {
+    "model": "embedder_trt",
+    "onnx": "models/embedder_onnx/1/model.onnx",
+    "plan": "engines/embedder_fp32.plan",
+    "precision": "fp32",
+    "profile": {
+      "input_ids": {"min": "1x8", "opt": "8x64", "max": "32x128"},
+      "attention_mask": {"min": "1x8", "opt": "8x64", "max": "32x128"}
+    }
+  },
+  "agreement": {"max_abs_diff": 0.001, "min_cosine": 0.9999},
+  "retrieval": {"top": 3},
+  "timing": {"warmup": 20, "samples": 200}
+}

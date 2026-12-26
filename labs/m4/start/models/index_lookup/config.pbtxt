@@ -1,0 +1,20 @@
+name: "index_lookup"
+backend: "python"
+max_batch_size: 0
+input [
+  { name: "query" data_type: TYPE_STRING dims: [ 1 ] },
+  { name: "embedding" data_type: TYPE_FP32 dims: [ 1, 384 ] }
+]
+output [
+  { name: "passage_ids" data_type: TYPE_INT64 dims: [ 8 ] },
+  { name: "pair_input_ids" data_type: TYPE_INT64 dims: [ 8, 64 ] },
+  { name: "pair_attention_mask" data_type: TYPE_INT64 dims: [ 8, 64 ] }
+]
+instance_group [
+  { count: 1 kind: KIND_CPU }
+]
+parameters [
+  { key: "DATA_DIR" value: { string_value: "/data/search" } },
+  { key: "K" value: { string_value: "8" } },
+  { key: "P" value: { string_value: "64" } }
+]

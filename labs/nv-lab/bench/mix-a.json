@@ -1,0 +1,9 @@
+{
+  "mix": "a",
+  "describe": "Mix A: quick status questions dominate. The support assistant on an ordinary day.",
+  "classes": {
+    "A": { "describe": "quick status", "share": 0.60, "input_tokens": 128, "output_tokens": 64 },
+    "B": { "describe": "policy and tools, with a reusable prefix", "share": 0.25, "input_tokens": 2048, "output_tokens": 160, "shared_prefix": true },
+    "C": { "describe": "overnight work", "share": 0.15, "input_tokens": 1024, "output_tokens": 256 }
+  }
+}

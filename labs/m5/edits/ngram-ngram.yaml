@@ -1,0 +1,5 @@
+# CANDIDATE: written from the TensorRT-LLM option names; not run by the probe. If the server rejects it, read its error.
+speculative_config:
+  decoding_type: NGram
+  max_draft_len: 4
+  max_matching_ngram_size: 2

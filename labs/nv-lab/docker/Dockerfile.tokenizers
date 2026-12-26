@@ -1,0 +1,7 @@
+# The Triton server image plus the one Python package the pipeline's Python models import.
+# The package comes from pins.env (TOKENIZERS_SPEC, "tokenizers<1": release 1.0 removed calls the models use).
+#   docker build -f docker/Dockerfile.tokenizers --build-arg BASE="$TRITON_IMAGE" --build-arg TOKENIZERS_SPEC="$TOKENIZERS_SPEC" -t nv-triton-tok:lab docker
+ARG BASE
+FROM ${BASE}
+ARG TOKENIZERS_SPEC
+RUN pip install --no-cache-dir "${TOKENIZERS_SPEC}"

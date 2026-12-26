@@ -1,0 +1,35 @@
+# The ordered blocks of the module 1 lab page, for the batch. Not read by the learner.
+# Each entry names a block of site/docs/m1-*/lab.md by its id (the block=<id> word on the code fence).
+# One shell session runs the whole page from labs/nv-lab, so `source pins.env` in a3 still holds in b1.
+module: m1
+page: site/docs/m1-introduction-to-the-nvidia-inference-stack/lab.md
+cwd: labs/nv-lab
+session: one-shell
+stages:
+  m1-optional:
+    checks: [labs/m1/checks.json, labs/m1/optional.checks.json]
+    entries:
+      - { id: h0, kind: harness, do: "remove results/m1 and any container named nv-triton left by an earlier run" }
+      - { id: p1, kind: command }
+      - { id: a1, kind: command }
+      - { id: a2, kind: command }
+      - { id: a3, kind: command }
+      - { id: w1, kind: wait, until: "curl -s -o /dev/null -w '%{http_code}' localhost:8000/v2/models/delay_classifier/ready prints 200", limit_s: 120 }
+      - { id: a4, kind: command }
+      - { id: a5, kind: command }
+      - { id: a6, kind: command }
+      - { id: e1, kind: edit, file: results/m1/request.json, from: labs/m1/edits/request.json }
+      - { id: a7, kind: command }
+      - { id: e2, kind: edit, file: results/m1/request.json, from: labs/m1/edits/request-wrong-shape.json }
+      - { id: a8, kind: command, note: "curl exits 0; the refusal is the error field of the body" }
+      - { id: e3, kind: edit, file: results/m1/request.json, from: labs/m1/edits/request.json }
+      - { id: a9, kind: command }
+      - { id: a10, kind: command }
+      - { id: a11, kind: command }
+      - { id: b1, kind: expect-fail, exit: 127 }
+      - { id: b2, kind: command }
+      - { id: b3, kind: command }
+      - { id: b4, kind: command }
+      - { id: b5, kind: command }
+      - { id: e4, kind: edit, file: results/m1/tutorial-check.md, from: labs/m1/edits/tutorial-check.md }
+      - { id: c1, kind: command }

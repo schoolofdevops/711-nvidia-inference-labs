@@ -1,0 +1,15 @@
+{
+  "origin": "instructor-trace",
+  "path": "one-gpu",
+  "pins_sha": "ff09de55cd6e86527807983314e7ab7f4a80e921c2c6f8bd3fa2a823641629f7",
+  "gpu": "NVIDIA L4",
+  "seed": null,
+  "started_at": "2026-12-24T11:52:53Z",
+  "sample_size": 1,
+  "errors": 0,
+  "batch": "probe",
+  "stage": "trtllm-history",
+  "image": "nvcr.io/nvidia/tensorrt-llm/release:1.2.0",
+  "image_digest": "sha256:4c120954694e33e9d1bd206b422728f53e65df0d1e9718656de33a995a09c457",
+  "command": "trtllm-build --checkpoint_dir ./tllm_checkpoint_1gpu_fp16 --output_dir ./trt_engines/fp16/1-gpu --gemm_plugin float16"
+}

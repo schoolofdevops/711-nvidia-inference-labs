@@ -1,0 +1,103 @@
+{
+  "checks": [
+    {
+      "id": "m4-preflight-one-gpu",
+      "describe": "the host is ready for the one-GPU path",
+      "run": "labs/nv-lab/scripts/preflight.sh --path one-gpu",
+      "assert": {
+        "exit": 0
+      },
+      "hint": "Read the FAIL lines: each names what is missing. The Setup page has the install and pull commands, and the GPU's driver and container toolkit."
+    },
+    {
+      "id": "m4-engine-manifest",
+      "describe": "the engine was built, its manifest matches the images, GPU and model file in use, and the model folder holds it",
+      "run": "labs/m4/checks/engine-manifest.sh",
+      "assert": {
+        "contains": "PASS m4-engine-manifest"
+      },
+      "hint": "Run scripts/engine-check.sh: each line says what differs. REBUILD means build the engine again with the trtexec step; a manifest that holds only the recipe is built by scripts/rebuild-engine.sh."
+    },
+    {
+      "id": "m4-config-embedder-trt",
+      "describe": "the engine's config describes a TensorRT plan with two integer inputs and one 384-wide output on the GPU",
+      "run": "labs/m4/checks/config-embedder-trt.sh",
+      "assert": {
+        "contains": "PASS m4-config-embedder-trt"
+      },
+      "hint": "The FAIL line names the field. Compare your file with the one in the lab page, or run scripts/restore.sh m4 --solution."
+    },
+    {
+      "id": "m4-config-pipeline",
+      "describe": "the ensemble's config has one text input, eight ids and scores out, and the four steps connected in order",
+      "run": "labs/m4/checks/config-pipeline.sh",
+      "assert": {
+        "contains": "PASS m4-config-pipeline"
+      },
+      "hint": "The FAIL line names the step or the tensor. Compare your file with the one in the lab page: the names in value: must match between steps."
+    },
+    {
+      "id": "m4-agreement",
+      "describe": "the engine's embeddings agree with the ONNX model's within the stated tolerance",
+      "run": "labs/m4/checks/agreement.sh",
+      "assert": {
+        "contains": "PASS m4-agreement"
+      },
+      "hint": "Run data/search/agree.py against the running server again. If the numbers are outside the tolerance, the engine or the tokenizer's padding differs from the ONNX model's; rebuild the engine from the recipe."
+    },
+    {
+      "id": "m4-rebuild-rule",
+      "describe": "the rebuild rule names the model, the builder, the server, the GPU and the profile",
+      "run": "labs/m4/checks/rebuild-rule.sh",
+      "assert": {
+        "contains": "PASS m4-rebuild-rule"
+      },
+      "hint": "Write results/m4/rebuild-rule.md: the FAIL line says which fact the rule leaves out."
+    },
+    {
+      "id": "m4-retrieval",
+      "describe": "the pipeline's top results match the reference's for the ten fixed queries",
+      "run": "labs/m4/checks/retrieval.sh",
+      "assert": {
+        "contains": "PASS m4-retrieval"
+      },
+      "hint": "Run data/search/retrieval.py against the running server. A DIFFER line names the query; check that the ensemble's steps are connected as in the lab page and that scripts/prepare-search.sh finished."
+    },
+    {
+      "id": "m4-steps",
+      "describe": "the time of each step is measured and saved with its envelope",
+      "run": "labs/m4/checks/steps.sh",
+      "assert": {
+        "contains": "PASS m4-steps"
+      },
+      "hint": "Run data/search/step_timing.py against the running server with the fault off."
+    },
+    {
+      "id": "m4-slow-step-found",
+      "describe": "the delayed run shows the tokenizer owning the time and the fault is switched off again",
+      "run": "labs/m4/checks/slow-step-found.sh",
+      "assert": {
+        "contains": "PASS m4-slow-step-found"
+      },
+      "hint": "Switch the fault on, run step_timing.py with --out results/m4/steps-slow.csv, then switch it off with scripts/fault.sh pipeline-slow-tokenizer off."
+    },
+    {
+      "id": "m4-decision-triton",
+      "describe": "the Triton decision record has a Module 4 section that cites the results and names the step that owns the time",
+      "run": "labs/m4/checks/decision-triton.sh",
+      "assert": {
+        "contains": "PASS m4-decision-triton"
+      },
+      "hint": "Append the Module 4 section to decision/triton.md: the FAIL line says what it leaves out."
+    },
+    {
+      "id": "m4-server-stopped",
+      "describe": "the Triton container of this module is removed",
+      "run": "labs/m4/checks/server-stopped.sh",
+      "assert": {
+        "contains": "PASS m4-server-stopped"
+      },
+      "hint": "Run docker rm -f nv-triton so that ports 8000 to 8002 are free."
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+ "origin": "instructor-trace",
+ "path": "one-gpu",
+ "track": "real",
+ "gpu": "NVIDIA L4",
+ "pins_sha": "d7b2429d41851616b356ee5dcd37d84750cb890ad3e594c56f7da173a1f71743",
+ "seed": null,
+ "started_at": "2026-12-26T10:22:40Z",
+ "sample_size": 10,
+ "errors": 0,
+ "engine": "vllm",
+ "model": "assistant",
+ "endpoint": "http://localhost:8100/v1",
+ "passed": 10,
+ "total": 10,
+ "cases": [
+  {
+   "id": "models-lists-assistant",
+   "describe": "the server lists a model named assistant",
+   "pass": true,
+   "detail": "ok",
+   "error": null,
+   "answer": "assistant",
+   "seconds": 0.001
+  },
+  {
+   "id": "capital-of-france",
+   "describe": "a plain fact",
+   "pass": true,
+   "detail": "ok",
+   "error": null,
+   "answer": "Paris",
+   "finish_reason": "stop",
+   "completion_tokens": 2,
+   "seconds": 0.134
+  },
+  {
+   "id": "arithmetic",
+   "describe": "a small calculation",
+   "pass": true,
+   "detail": "ok",
+   "error": null,
+   "answer": "102",
+   "finish_reason": "stop",
+   "completion_tokens": 4,
+   "seconds": 0.291
+  },
+  {
+   "id": "translation",
+   "describe": "a short translation",
+   "pass": true,
+   "detail": "ok",
+   "error": null,
+   "answer": "Le colis arrivera demain matin.",
+   "finish_reason": "stop",
+   "completion_tokens": 12,
+   "seconds": 0.742
+  },
+  {
+   "id": "one-word-format",
+   "describe": "an answer in the format that was asked for",
+   "pass": true,
+   "detail": "ok",
+   "error": null,
+   "answer": "YES",
+   "finish_reason": "stop",
+   "completion_tokens": 2,
+   "seconds": 0.18
+  },
+  {
+   "id": "length-limit",
+   "describe": "max_tokens is respected and reported",
+   "pass": true,
+   "detail": "ok",
+   "error": null,
+   "answer": "### The Journey of a",
+   "finish_reason": "length",
+   "completion_tokens": 5,
+   "seconds": 0.348
+  },
+  {
+   "id": "stop-sequence",
+   "describe": "generation ends at a stop sequence",
+   "pass": true,
+   "detail": "ok",
+   "error": null,
+   "answer": "Parcel delays can be frustrating for customers who are expecting timely deliveries, and they often result in increased stress and inconvenience",
+   "finish_reason": "stop",
+   "completion_tokens": 23,
+   "seconds": 1.311
+  },
+  {
+   "id": "repeatable",
+   "describe": "the same request at temperature 0 gives the same answer twice",
+   "pass": true,
+   "detail": "ok",
+   "error": null,
+   "answer": "One common reason a parcel can be delayed is due to customs clearance issues. When a package crosses international borders, it may need to go through customs inspection. Del",
+   "finish_reason": "length",
+   "completion_tokens": 32,
+   "seconds": 3.74
+  },
+  {
+   "id": "no-thinking-block",
+   "describe": "the answer carries no thinking block",
+   "pass": true,
+   "detail": "ok",
+   "error": null,
+   "answer": "The parcel is late due to unexpected delays at the sorting facility combined with recent increases in shipping volume that have overloaded the logistics network.",
+   "finish_reason": "stop",
+   "completion_tokens": 27,
+   "seconds": 1.538
+  },
+  {
+   "id": "stream-usage",
+   "describe": "a streamed answer has content chunks, a usage block when asked for, and ends with [DONE]",
+   "pass": true,
+   "detail": "ok",
+   "error": null,
+   "answer": "The parcel is late due to unexpected delays at the sorting facility combined with recent increases in shipping volume that have overloaded the logistics network.",
+   "completion_tokens": 27,
+   "seconds": 1.586
+  }
+ ]
+}

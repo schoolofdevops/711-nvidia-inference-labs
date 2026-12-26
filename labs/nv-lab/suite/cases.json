@@ -1,0 +1,25 @@
+{
+  "note": "The behaviour suite for the support assistant. Ten cases, each a request with a property that must hold on any engine that serves the assistant. A case fails when the property does not hold or the request errors; whether a failure matters is the reader's call. Edit this file to add a case; keep the ids unique.",
+  "cases": [
+    { "id": "models-lists-assistant", "kind": "models", "describe": "the server lists a model named assistant" },
+    { "id": "capital-of-france", "prompt": "What is the capital of France? Answer in one word.", "max_tokens": 16,
+      "describe": "a plain fact", "expect": { "contains_any": ["paris"] } },
+    { "id": "arithmetic", "prompt": "Reply with only the number: what is 17 multiplied by 6?", "max_tokens": 16,
+      "describe": "a small calculation", "expect": { "contains_any": ["102"] } },
+    { "id": "translation", "prompt": "Translate to French: The parcel will arrive tomorrow morning.", "max_tokens": 48,
+      "describe": "a short translation", "expect": { "contains_any": ["demain"] } },
+    { "id": "one-word-format", "prompt": "Reply with only the word YES or NO: is Paris the capital of France?", "max_tokens": 8,
+      "describe": "an answer in the format that was asked for", "expect": { "matches": "^\\W*(yes|no)\\W*$" } },
+    { "id": "length-limit", "prompt": "Write a long story about a parcel that travels the world.", "max_tokens": 5,
+      "describe": "max_tokens is respected and reported", "expect": { "finish_reason": "length", "completion_tokens_max": 5 } },
+    { "id": "stop-sequence", "prompt": "Write two sentences about parcel delays.", "max_tokens": 64, "stop": ["."],
+      "describe": "generation ends at a stop sequence", "expect": { "not_contains": ["."] } },
+    { "id": "repeatable", "prompt": "Give one reason a parcel can be delayed.", "max_tokens": 32, "repeat": 2,
+      "describe": "the same request at temperature 0 gives the same answer twice", "expect": { "identical": true } },
+    { "id": "no-thinking-block", "prompt": "In one sentence, why is my parcel late?", "max_tokens": 64,
+      "describe": "the answer carries no thinking block", "expect": { "no_thinking": true } },
+    { "id": "stream-usage", "kind": "stream", "prompt": "In one sentence, why is my parcel late?", "max_tokens": 48,
+      "describe": "a streamed answer has content chunks, a usage block when asked for, and ends with [DONE]",
+      "expect": { "content_chunks_min": 1, "usage": true, "done": true } }
+  ]
+}

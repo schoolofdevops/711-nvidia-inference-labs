@@ -1,0 +1,36 @@
+name: "search_pipeline"
+platform: "ensemble"
+max_batch_size: 0
+input [
+  { name: "query" data_type: TYPE_STRING dims: [ 1 ] }
+]
+output [
+  { name: "passage_ids" data_type: TYPE_INT64 dims: [ 8 ] },
+  { name: "scores" data_type: TYPE_FP32 dims: [ 8, 1 ] }
+]
+ensemble_scheduling {
+  step [
+    { model_name: "query_tokenizer" model_version: -1
+      input_map { key: "query" value: "query" }
+      output_map { key: "input_ids" value: "ids" }
+      output_map { key: "attention_mask" value: "mask" }
+    },
+    { model_name: "embedder_trt" model_version: -1
+      input_map { key: "input_ids" value: "ids" }
+      input_map { key: "attention_mask" value: "mask" }
+      output_map { key: "embedding" value: "qvec" }
+    },
+    { model_name: "index_lookup" model_version: -1
+      input_map { key: "query" value: "query" }
+      input_map { key: "embedding" value: "qvec" }
+      output_map { key: "passage_ids" value: "passage_ids" }
+      output_map { key: "pair_input_ids" value: "pair_ids" }
+      output_map { key: "pair_attention_mask" value: "pair_mask" }
+    },
+    { model_name: "reranker" model_version: -1
+      input_map { key: "pair_input_ids" value: "pair_ids" }
+      input_map { key: "pair_attention_mask" value: "pair_mask" }
+      output_map { key: "score" value: "scores" }
+    }
+  ]
+}

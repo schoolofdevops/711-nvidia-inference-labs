@@ -1,0 +1,76 @@
+{
+  "checks": [
+    {
+      "id": "m2-preflight-cpu",
+      "describe": "the host is ready for the CPU path",
+      "run": "labs/nv-lab/scripts/preflight.sh --path cpu",
+      "assert": {
+        "exit": 0
+      },
+      "hint": "Read the FAIL lines: each names what is missing. The Setup page has the install and pull commands."
+    },
+    {
+      "id": "m2-repository-layout",
+      "describe": "both models have a folder, a config.pbtxt and a version folder with the model file",
+      "run": "labs/m2/checks/repository-layout.sh",
+      "assert": {
+        "contains": "PASS m2-repository-layout"
+      },
+      "hint": "Read the FAIL line: it names the missing file. Rerun scripts/prepare-embedder.sh for the encoder's file, or copy data/classifier/xgboost.json into models/delay_classifier/1."
+    },
+    {
+      "id": "m2-config-classifier",
+      "describe": "the classifier's config describes a tree model on the FIL backend",
+      "run": "labs/m2/checks/config-classifier.sh",
+      "assert": {
+        "contains": "PASS m2-config-classifier"
+      },
+      "hint": "The FAIL line names the field. Compare your file with the one in the lab page, or run scripts/restore.sh m2 --solution."
+    },
+    {
+      "id": "m2-config-embedder",
+      "describe": "the encoder's config describes an ONNX Runtime model with two integer inputs and one 384-wide output",
+      "run": "labs/m2/checks/config-embedder.sh",
+      "assert": {
+        "contains": "PASS m2-config-embedder"
+      },
+      "hint": "The FAIL line names the field. Compare your file with the one in the lab page, or run scripts/restore.sh m2 --solution."
+    },
+    {
+      "id": "m2-known-predictions",
+      "describe": "the 20 known predictions match within 0.0001",
+      "run": "labs/m2/checks/known-predictions.sh",
+      "assert": {
+        "contains": "PASS m2-known-predictions"
+      },
+      "hint": "Send the request again and run scripts/known-predictions.sh. If a row is off, check the model file against data/classifier/xgboost.json and that both configs are the repaired ones."
+    },
+    {
+      "id": "m2-embedding",
+      "describe": "the encoder returned 384-wide unit vectors",
+      "run": "labs/m2/checks/embedding.sh",
+      "assert": {
+        "contains": "PASS m2-embedding"
+      },
+      "hint": "Run data/embedder/embed.py against the running server again; if the encoder is not ready, load it and read the reason in the repository index."
+    },
+    {
+      "id": "m2-explicit-lifecycle",
+      "describe": "the server's log shows both loads, the failed load, the repair, and the classifier's unload and second load",
+      "run": "labs/m2/checks/explicit-lifecycle.sh",
+      "assert": {
+        "contains": "PASS m2-explicit-lifecycle"
+      },
+      "hint": "Run Part C step c3 before you remove the container; the log goes away with it. The FAIL line says which event is missing."
+    },
+    {
+      "id": "m2-server-stopped",
+      "describe": "the Triton container of this module is removed",
+      "run": "labs/m2/checks/server-stopped.sh",
+      "assert": {
+        "contains": "PASS m2-server-stopped"
+      },
+      "hint": "Run docker rm -f nv-triton so that ports 8000 to 8002 are free."
+    }
+  ]
+}

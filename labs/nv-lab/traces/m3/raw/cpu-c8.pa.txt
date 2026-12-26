@@ -1,0 +1,45 @@
+
+=================================
+== Triton Inference Server SDK ==
+=================================
+
+NVIDIA Release 26.12 (build 616608517)
+
+Copyright (c) 2018-2026, NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+*** Measurement Settings ***
+  Batch size: 1
+  Service Kind: TRITON
+  Using "time_windows" mode for stabilization
+  Stabilizing using average latency and throughput
+  Measurement window: 4000 msec
+  Using synchronous calls for inference
+
+Request concurrency: 8
+  Client: 
+    Request count: 12702
+    Throughput: 881.409 infer/sec
+    Avg latency: 9051 usec (standard deviation 11351 usec)
+    p50 latency: 5478 usec
+    p90 latency: 5646 usec
+    p95 latency: 45176 usec
+    p99 latency: 45349 usec
+    Avg HTTP time: 9048 usec (send/recv 61 usec + response wait 8987 usec)
+  Server: 
+    Inference count: 12702
+    Execution count: 1588
+    Successful request count: 12702
+    Avg request latency: 8737 usec (overhead 0 usec + queue 5046 usec + compute input 8 usec + compute infer 3629 usec + compute output 53 usec)
+Inferences/Second vs. Client Average Batch Latency
+Concurrency: 8, throughput: 881.409 infer/sec, latency 9051 usec

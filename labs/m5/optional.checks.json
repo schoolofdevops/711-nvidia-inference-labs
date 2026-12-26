@@ -1,0 +1,40 @@
+{
+  "checks": [
+    {
+      "id": "m5-real-verdict",
+      "describe": "the recorded 7B comparison recomputes and you wrote what it says",
+      "run": "labs/m5/checks/real-verdict.sh",
+      "assert": {
+        "contains": "PASS m5-real-verdict"
+      },
+      "hint": "The supplied trace is in traces/m5/real/. Write results/m5/real-verdict.md in your own words, at least three lines."
+    },
+    {
+      "id": "m5-reuse-comparison",
+      "describe": "TensorRT-LLM with KV cache reuse off against on, on the time to first token, recomputes",
+      "run": "labs/m5/checks/reuse-comparison.sh",
+      "assert": {
+        "contains": "PASS m5-reuse-comparison"
+      },
+      "hint": "Run the paired command of the section with --a trtllm-noreuse --b trtllm --mix b --measure ttft_ms --out results/m5/reuse-comparison.json, then write results/m5/reuse-notes.md."
+    },
+    {
+      "id": "m5-fp8-notes",
+      "describe": "you read the supplied low-precision runs and wrote down what they show",
+      "run": "labs/m5/checks/fp8-notes.sh",
+      "assert": {
+        "contains": "PASS m5-fp8-notes"
+      },
+      "hint": "Read traces/m5/real-fp8/ and write results/m5/fp8-notes.md, at least three lines of your own."
+    },
+    {
+      "id": "m5-speculative-comparison",
+      "describe": "TensorRT-LLM against the same server with the n-gram option recomputes",
+      "run": "labs/m5/checks/speculative-comparison.sh",
+      "assert": {
+        "contains": "PASS m5-speculative-comparison"
+      },
+      "hint": "If the server did not start with the option, read its log: the option file is a candidate and may need a different spelling. Then rerun the paired command."
+    }
+  ]
+}

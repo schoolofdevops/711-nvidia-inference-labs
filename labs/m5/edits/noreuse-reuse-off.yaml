@@ -1,0 +1,3 @@
+# CANDIDATE: written from the TensorRT-LLM option names; not run by the probe. If the server rejects it, read its error.
+kv_cache_config:
+  enable_block_reuse: false

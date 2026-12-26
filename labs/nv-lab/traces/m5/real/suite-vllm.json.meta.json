@@ -1,0 +1,15 @@
+{
+  "origin": "instructor-trace",
+  "path": "one-gpu",
+  "pins_sha": "d7b2429d41851616b356ee5dcd37d84750cb890ad3e594c56f7da173a1f71743",
+  "gpu": "NVIDIA L4",
+  "seed": 42,
+  "started_at": "2026-12-26T10:15:25Z",
+  "sample_size": 10,
+  "errors": 0,
+  "batch": "prove-a",
+  "stage": "t-m5-real",
+  "image": "vllm/vllm-openai@sha256:626d4b152473e627bf5e90e91e4e37a654e9e3701c27926e89acec55a6cc3c56 nvcr.io/nvidia/tensorrt-llm/release@sha256:f3b53b04cc781ddfe5c6918a95c6a1e1c85c22cbdc99dadd8949f8b10dee8c61",
+  "command": "bash bench/capture-m5-real.sh",
+  "track": "real"
+}

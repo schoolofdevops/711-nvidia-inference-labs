@@ -1,0 +1,3 @@
+# Engines are built on your GPU with your TensorRT build and are never committed or shared.
+*
+!.gitignore

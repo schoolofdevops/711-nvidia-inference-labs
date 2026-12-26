@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "id": "m3-model-analyzer-notes",
+      "describe": "Model Analyzer wrote results and your notes compare its pick with yours",
+      "run": "labs/m3/checks/model-analyzer-notes.sh",
+      "assert": {
+        "contains": "PASS m3-model-analyzer-notes"
+      },
+      "hint": "Run the profile and analyze commands of the section, then write results/m3/analyzer-notes.md."
+    },
+    {
+      "id": "m3-gpu-crossover",
+      "describe": "the crossover recomputed from the supplied trace agrees with your result file",
+      "run": "labs/m3/checks/gpu-crossover.sh",
+      "assert": {
+        "contains": "PASS m3-gpu-crossover"
+      },
+      "hint": "Run scripts/crossover.sh and write two lines in results/m3/gpu-crossover.md."
+    },
+    {
+      "id": "m3-delay-diagnosis",
+      "describe": "the flawed queue delay was measured, repaired and diagnosed",
+      "run": "labs/m3/checks/delay-diagnosis.sh",
+      "assert": {
+        "contains": "PASS m3-delay-diagnosis"
+      },
+      "hint": "Measure flawed-delay with the fault on, repair it, measure flawed-delay-repaired, turn the fault off and write results/m3/delay-diagnosis.md."
+    }
+  ]
+}

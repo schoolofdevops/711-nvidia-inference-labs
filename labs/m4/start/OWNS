@@ -1,0 +1,8 @@
+# The paths of nv-lab that module 4 starts from. restore.sh replaces each with this folder's copy.
+models/embedder_onnx/config.pbtxt
+models/query_tokenizer
+models/index_lookup
+models/reranker/config.pbtxt
+models/embedder_trt
+models/search_pipeline
+engines/build-manifest.json

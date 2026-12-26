@@ -1,0 +1,18 @@
+{
+  "origin": "instructor-trace",
+  "path": "one-gpu",
+  "pins_sha": "d7b2429d41851616b356ee5dcd37d84750cb890ad3e594c56f7da173a1f71743",
+  "gpu": "NVIDIA L4",
+  "seed": null,
+  "started_at": "2026-12-26T08:28:03Z",
+  "sample_size": 489792,
+  "errors": 0,
+  "batch": "prove-a",
+  "stage": "t-m3-gpu",
+  "image": "nvcr.io/nvidia/tritonserver@sha256:2de2cd8f09be251d1f26933b64f404e67dab1b479368a5dbfd8cd7e77654164e",
+  "command": "scripts/measure-config.sh --id <cpu|gpu>-c<N> --concurrency N, then data/triton/config_row.py (see calibration.md)",
+  "table": "gpu-configs.csv",
+  "rows": 8,
+  "p99_budget_ms": 25,
+  "cost_model_load": "concurrency 32"
+}

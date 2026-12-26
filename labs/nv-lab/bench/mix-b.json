@@ -1,0 +1,9 @@
+{
+  "mix": "b",
+  "describe": "Mix B: policy questions with a long shared prefix dominate. The same request rate costs far more prefill work than mix A.",
+  "classes": {
+    "A": { "describe": "quick status", "share": 0.30, "input_tokens": 128, "output_tokens": 64 },
+    "B": { "describe": "policy and tools, with a reusable prefix", "share": 0.55, "input_tokens": 2048, "output_tokens": 160, "shared_prefix": true },
+    "C": { "describe": "overnight work", "share": 0.15, "input_tokens": 1024, "output_tokens": 256 }
+  }
+}

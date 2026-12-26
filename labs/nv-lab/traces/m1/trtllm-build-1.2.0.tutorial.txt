@@ -1,0 +1,42 @@
+$ trtllm-build --checkpoint_dir ./tllm_checkpoint_1gpu_fp16 --output_dir ./trt_engines/fp16/1-gpu --gemm_plugin float16
+[TensorRT-LLM] TensorRT LLM version: 1.2.0
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.bert_attention_plugin to auto.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.gpt_attention_plugin to auto.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.gemm_plugin to float16.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.gemm_swiglu_plugin to None.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.fp8_rowwise_gemm_plugin to None.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.nccl_plugin to auto.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.lora_plugin to None.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.dora_plugin to False.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.moe_plugin to auto.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.mamba_conv1d_plugin to auto.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.low_latency_gemm_plugin to None.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.low_latency_gemm_swiglu_plugin to None.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.gemm_allreduce_plugin to None.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.context_fmha to True.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.bert_context_fmha_fp32_acc to False.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.remove_input_padding to True.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.norm_quant_fusion to False.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.reduce_fusion to False.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.user_buffer to False.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.tokens_per_block to 32.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.use_paged_context_fmha to True.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.use_fp8_context_fmha to True.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.fuse_fp4_quant to False.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.multiple_profiles to False.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.paged_state to True.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.streamingllm to False.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.use_fused_mlp to True.
+[12/24/2026-12:02:11] [TRT-LLM] [I] Set PluginConfig.pp_reduce_scatter to False.
+Traceback (most recent call last):
+  File "/usr/local/bin/trtllm-build", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/tensorrt_llm/commands/build.py", line 484, in main
+    model_config = PretrainedConfig.from_json_file(config_path)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/tensorrt_llm/models/modeling_utils.py", line 506, in from_json_file
+    with open(config_file) as f:
+         ^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: './tllm_checkpoint_1gpu_fp16/config.json'
+exit code: 1

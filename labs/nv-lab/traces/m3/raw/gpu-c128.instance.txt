@@ -1,0 +1,1 @@
+[{"name":"delay_classifier_0","count":1,"gpus":[0],"kind":"KIND_GPU","profile":[],"passive":false,"secondary_devices":[],"host_policy":""}]

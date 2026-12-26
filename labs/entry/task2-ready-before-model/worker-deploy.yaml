@@ -1,0 +1,27 @@
+# SYNTHETIC: written for this task. It is the part of the worker spec that matters here.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: assistant-worker
+spec:
+  replicas: 1
+  template:
+    spec:
+      containers:
+        - name: worker
+          image: vllm-runtime:1.8.0
+          args: ["python3", "-m", "dynamo.vllm", "--model", "Qwen/Qwen2.5-0.5B-Instruct", "--served-model-name", "assistant"]
+          ports:
+            - name: system
+              containerPort: 9090     # the worker's status server: /live, /health
+          readinessProbe:
+            tcpSocket:
+              port: system
+            initialDelaySeconds: 1
+            periodSeconds: 2
+          livenessProbe:
+            httpGet:
+              path: /live
+              port: system
+            periodSeconds: 10
+            failureThreshold: 3

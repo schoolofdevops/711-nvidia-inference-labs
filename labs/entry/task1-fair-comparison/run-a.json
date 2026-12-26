@@ -1,0 +1,47 @@
+{
+  "run": "run A",
+  "origin": "measured",
+  "source": "the course probe run on one NVIDIA L4, 2026-12-24 (engines-small stats files)",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "workload": "mix-a-small.jsonl, 300 requests, seed 42, same file for both engines",
+  "load_client": "AIPerf 0.15.0 --endpoint /v1/chat/completions --arrival-pattern constant --warmup-request-count 8",
+  "engines": [
+    {
+      "name": "vllm",
+      "version": "0.35.0",
+      "served_model_name": "assistant",
+      "server_started": "fresh container before block 1",
+      "blocks": [
+        {
+          "block": 1,
+          "requests_measured": 239,
+          "warmup_requests": 8,
+          "errors": 0,
+          "ttft_ms_median": 24.51,
+          "ttft_ms_p95": 35.41,
+          "itl_ms_median": 5.13
+        }
+      ]
+    },
+    {
+      "name": "tensorrt-llm",
+      "version": "1.4.0rc5",
+      "served_model_name": "assistant",
+      "kv_cache_free_gpu_memory_fraction": 0.85,
+      "server_started": "fresh container before block 1",
+      "blocks": [
+        {
+          "block": 1,
+          "requests_measured": 239,
+          "warmup_requests": 8,
+          "errors": 0,
+          "ttft_ms_median": 52.52,
+          "ttft_ms_p95": 59.5,
+          "itl_ms_median": 5.51
+        }
+      ]
+    }
+  ],
+  "blocks_discarded_before_reporting": [],
+  "reported_blocks": "block 1 of each engine"
+}

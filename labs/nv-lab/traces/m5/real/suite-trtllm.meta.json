@@ -1,0 +1,11 @@
+{
+  "origin": "instructor-trace",
+  "path": "one-gpu",
+  "track": "real",
+  "gpu": "NVIDIA L4",
+  "pins_sha": "d7b2429d41851616b356ee5dcd37d84750cb890ad3e594c56f7da173a1f71743",
+  "seed": null,
+  "started_at": "2026-12-26T10:20:30Z",
+  "sample_size": 10,
+  "errors": 0
+}

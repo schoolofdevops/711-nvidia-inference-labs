@@ -1,0 +1,15 @@
+{
+  "origin": "instructor-trace",
+  "path": "one-gpu",
+  "pins_sha": "ff09de55cd6e86527807983314e7ab7f4a80e921c2c6f8bd3fa2a823641629f7",
+  "gpu": "NVIDIA L4",
+  "seed": null,
+  "started_at": "2026-12-24T11:52:53Z",
+  "sample_size": 1,
+  "errors": 0,
+  "batch": "probe",
+  "stage": "trtllm-history",
+  "image": "nvcr.io/nvidia/tensorrt-llm/release:1.4.0rc5",
+  "image_digest": "sha256:f3b53b04cc781ddfe5c6918a95c6a1e1c85c22cbdc99dadd8949f8b10dee8c61",
+  "command": "list of the trtllm command-line tools, convert_checkpoint.py, the package version"
+}

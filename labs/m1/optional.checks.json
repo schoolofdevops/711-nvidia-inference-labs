@@ -1,0 +1,32 @@
+{
+  "checks": [
+    {
+      "id": "m1-answer-matches",
+      "describe": "the saved answer is the known prediction for the request",
+      "run": "labs/m1/checks/answer.sh",
+      "assert": { "contains": "PASS m1-answer-matches" },
+      "hint": "Send results/m1/request.json with shape [1, 8] to the running server and save the answer with tee, as in 'Send it and read the answer'."
+    },
+    {
+      "id": "m1-server-stopped",
+      "describe": "the lab's Triton container is removed, so ports 8000 to 8002 are free",
+      "run": "labs/m1/checks/server-stopped.sh",
+      "assert": { "contains": "PASS m1-server-stopped" },
+      "hint": "Run: docker rm -f nv-triton"
+    },
+    {
+      "id": "m1-old-command-gone",
+      "describe": "the older build command ends with exit code 127 on the pinned TensorRT-LLM release",
+      "run": "labs/m1/checks/old-command.sh",
+      "assert": { "contains": "PASS m1-old-command-gone" },
+      "hint": "A SKIP line means the TensorRT-LLM image is not pulled on this host; that image belongs to the one-GPU path."
+    },
+    {
+      "id": "m1-tutorial-note",
+      "describe": "the three-line note about the older tutorial exists",
+      "run": "labs/m1/checks/tutorial-note.sh",
+      "assert": { "contains": "PASS m1-tutorial-note" },
+      "hint": "Write results/m1/tutorial-check.md with three lines, as in 'Write down what you found'."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Model Analyzer: a search over a fixed list of configurations of the classifier, all on CPU instances.
+# Six configurations: three queue delays times one or two instances. The load is the one of the cost model.
+# __LAB__ and __TRITON_IMAGE__ are filled in by the command on the page. The 26.12 SDK image accepted every key
+# below (`profile` ran the six configurations and wrote the reports under export_path).
+model_repository: __LAB__/models
+checkpoint_directory: __LAB__/results/m3/model-analyzer/checkpoints
+output_model_repository_path: __LAB__/results/m3/model-analyzer/models
+export_path: __LAB__/results/m3/model-analyzer/results
+triton_launch_mode: docker
+triton_docker_image: __TRITON_IMAGE__
+run_config_search_disable: true
+profile_models:
+  delay_classifier:
+    parameters:
+      concurrency: [ 32 ]
+    model_config_parameters:
+      dynamic_batching:
+        max_queue_delay_microseconds: [ 1000, 5000, 20000 ]
+      instance_group:
+        - kind: KIND_CPU
+          count: [ 1, 2 ]

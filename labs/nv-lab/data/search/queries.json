@@ -1,0 +1,15 @@
+{
+  "note": "Ten fixed queries for the retrieval check. Each is written to be answered by one topic of corpus.jsonl; the pipeline is judged against the reference, not against the topic.",
+  "queries": [
+    {"id": "q01", "text": "my parcel has not arrived and the tracking page has said out for delivery since yesterday", "topic": "delayed-parcel"},
+    {"id": "q02", "text": "How do I change the delivery address for an order that has already shipped?", "topic": "address-change"},
+    {"id": "q03", "text": "Refund policy for damaged items", "topic": "refund-damaged"},
+    {"id": "q04", "text": "the tracking says lost, what do I get back", "topic": "lost-parcel"},
+    {"id": "q05", "text": "The courier left the package at the wrong door; what are my options for getting it replaced or refunded?", "topic": "wrong-door"},
+    {"id": "q06", "text": "how long is a parcel kept at the locker", "topic": "pickup-point"},
+    {"id": "q07", "text": "who pays import duties on an international parcel", "topic": "customs"},
+    {"id": "q08", "text": "return an item I changed my mind about", "topic": "return-item"},
+    {"id": "q09", "text": "parcel needs a signature but nobody is home", "topic": "signature"},
+    {"id": "q10", "text": "can the courier deliver on a Saturday", "topic": "business-hours"}
+  ]
+}

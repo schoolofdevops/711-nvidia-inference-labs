@@ -1,0 +1,25 @@
+{
+  "checks": [
+    {
+      "id": "m1-preflight-cpu",
+      "describe": "the host is ready for the CPU path",
+      "run": "labs/nv-lab/scripts/preflight.sh --path cpu",
+      "assert": { "exit": 0 },
+      "hint": "Read the FAIL lines: each names what is missing. The Setup page has the install and pull commands."
+    },
+    {
+      "id": "m1-prepared-repository",
+      "describe": "the prepared model repository and the known inputs are whole",
+      "run": "labs/m1/checks/repository.sh",
+      "assert": { "contains": "PASS m1-prepared-repository" },
+      "hint": "A supplied file was changed. Restore labs/m1/repository and labs/nv-lab/data/classifier from the labs repository (git checkout)."
+    },
+    {
+      "id": "m1-history-trace",
+      "describe": "the supplied TensorRT-LLM transcripts are whole and labelled as instructor traces",
+      "run": "labs/m1/checks/history-trace.sh",
+      "assert": { "contains": "PASS m1-history-trace" },
+      "hint": "A file under labs/nv-lab/traces/m1 is missing or changed. Restore the folder from the labs repository (git checkout)."
+    }
+  ]
+}

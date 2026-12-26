@@ -1,0 +1,94 @@
+{
+  "checks": [
+    {
+      "id": "m5-preflight-one-gpu",
+      "describe": "the host is ready for the one-GPU path",
+      "run": "labs/nv-lab/scripts/preflight.sh --path one-gpu",
+      "assert": {
+        "exit": 0
+      },
+      "hint": "Read the FAIL lines: each names what is missing. The Setup page has the install and pull commands."
+    },
+    {
+      "id": "m5-trtllm-start-file",
+      "describe": "your TensorRT-LLM start file serves the model as assistant on port 8200 with the same context limit as the vLLM file",
+      "run": "labs/m5/checks/trtllm-start-file.sh",
+      "assert": {
+        "contains": "PASS m5-trtllm-start-file"
+      },
+      "hint": "Compare llm/trtllm/start.sh with llm/vllm/start.sh: the served name, the port and the context limit line come from the same helpers. Or run scripts/restore.sh m5 --solution."
+    },
+    {
+      "id": "m5-suite-trtllm",
+      "describe": "the behaviour suite ran against TensorRT-LLM and left its result file",
+      "run": "labs/m5/checks/suite-trtllm.sh",
+      "assert": {
+        "contains": "PASS m5-suite-trtllm"
+      },
+      "hint": "Start the server (bash llm/trtllm/start.sh), then run the suite command again; the FAIL line says what is wrong with the file."
+    },
+    {
+      "id": "m5-suite-vllm",
+      "describe": "the behaviour suite ran against vLLM and left its result file",
+      "run": "labs/m5/checks/suite-vllm.sh",
+      "assert": {
+        "contains": "PASS m5-suite-vllm"
+      },
+      "hint": "Stop TensorRT-LLM, start vLLM (bash llm/vllm/start.sh), then run the suite command for port 8100 again."
+    },
+    {
+      "id": "m5-suite-same-cases",
+      "describe": "both suite results hold the same cases",
+      "run": "labs/m5/checks/suite-same-cases.sh",
+      "assert": {
+        "contains": "PASS m5-suite-same-cases"
+      },
+      "hint": "Both files must come from the same suite/cases.json; run the suite again for the engine whose file differs."
+    },
+    {
+      "id": "m5-unmatched-settings",
+      "describe": "you listed at least three settings that have no equal on the other engine, each with a reason",
+      "run": "labs/m5/checks/unmatched-settings.sh",
+      "assert": {
+        "contains": "PASS m5-unmatched-settings"
+      },
+      "hint": "Each entry needs setting, trtllm, vllm and why. The two settings lines in the server logs and the lesson's list are the place to start."
+    },
+    {
+      "id": "m5-comparison",
+      "describe": "the paired comparison file is complete: four blocks in the order a, b, b, a, warm-up recorded, the rule written before the run, both engines' settings",
+      "run": "labs/m5/checks/comparison.sh",
+      "assert": {
+        "contains": "PASS m5-comparison"
+      },
+      "hint": "The FAIL line names the field. Rerun bench/paired.sh with the command on the page; write results/m5/unmatched-settings.json before the run so it is copied in."
+    },
+    {
+      "id": "m5-verdict-reproducible",
+      "describe": "the verdict follows from the saved per-request file without a GPU",
+      "run": "labs/m5/checks/verdict-reproducible.sh",
+      "assert": {
+        "contains": "PASS m5-verdict-reproducible"
+      },
+      "hint": "Run bash bench/paired.sh --recompute results/m5/comparison.json and read the last lines: it prints both verdicts. Do not edit comparison.json or comparison.requests.jsonl by hand."
+    },
+    {
+      "id": "m5-decision-tensorrt-llm",
+      "describe": "decision/tensorrt-llm.md has its front matter, a Module 5 section and the verdict of the comparison",
+      "run": "labs/m5/checks/decision-tensorrt-llm.sh",
+      "assert": {
+        "contains": "PASS m5-decision-tensorrt-llm"
+      },
+      "hint": "Copy the record from the lab page, then add the Verdict line with the command that follows it."
+    },
+    {
+      "id": "m5-servers-stopped",
+      "describe": "no engine container is left, so the GPU is free for module 6",
+      "run": "labs/m5/checks/servers-stopped.sh",
+      "assert": {
+        "contains": "PASS m5-servers-stopped"
+      },
+      "hint": "Run scripts/reset.sh."
+    }
+  ]
+}

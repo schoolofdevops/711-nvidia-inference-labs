@@ -1,0 +1,16 @@
+{
+  "status": "calibrated on 2026-12-26 on a 16-vCPU host with the server limited to 4 CPUs; measure again on your own host",
+  "model": "delay_classifier",
+  "load": "concurrency 32",
+  "concurrency": 32,
+  "p99_budget_ms": 25,
+  "server_cpus": 4,
+  "currency": "USD",
+  "cpu_host_price_per_hour": 0.60,
+  "gpu_host_price_per_hour": 1.15,
+  "price_basis": {
+    "cpu": "assumed for this exercise: a round number for a small CPU-only server, not a quote. Replace it with the price of the host you would really run on and measure again",
+    "gpu": "the indicative on-demand price of the course's batch machine (one L4), as read from Google's pricing page on 2026-12-24; the region of that row is not named there"
+  },
+  "rule": "A configuration is accepted when its p99 latency is at or under p99_budget_ms and no request failed. cost_per_million_ok is host_price_per_hour divided by the inferences an hour at the measured throughput, times one million, for an accepted configuration; a rejected one has no cost."
+}

@@ -1,0 +1,28 @@
+# SYNTHETIC: written for this task. Times are aligned to the real worker.log in this folder.
+# Shape follows `kubectl describe pod assistant-worker-0` and `kubectl get pod -w` output.
+$ kubectl get pod assistant-worker-0 -w
+NAME                 READY   STATUS              RESTARTS   AGE
+assistant-worker-0   0/1     ContainerCreating   0          2s
+assistant-worker-0   0/1     Running             0          3m45s
+assistant-worker-0   1/1     Running             0          4m8s
+
+$ kubectl describe pod assistant-worker-0   (Conditions and Events, trimmed)
+Conditions:
+  Type                        Status   LastTransitionTime
+  PodScheduled                True     2026-12-24T14:07:56Z
+  Initialized                 True     2026-12-24T14:07:56Z
+  ContainersReady             True     2026-12-24T14:12:04Z
+  Ready                       True     2026-12-24T14:12:04Z
+Events:
+  Time (UTC)  Type    Reason     From               Message
+  ----------  ------  ------     ----               -------
+  14:07:56    Normal  Scheduled  default-scheduler  Successfully assigned inference/assistant-worker-0 to node-1
+  14:07:57    Normal  Pulling    kubelet            Pulling image "vllm-runtime:1.8.0"
+  14:11:41    Normal  Pulled     kubelet            Successfully pulled image "vllm-runtime:1.8.0" in 3m44.7s
+  14:11:41    Normal  Created    kubelet            Created container worker
+  14:11:41    Normal  Started    kubelet            Started container worker
+
+$ curl -s -o /dev/null -w '%{http_code}\n' http://assistant-frontend:8000/v1/chat/completions -d '{"model":"assistant", ...}'
+# 14:12:30 -> 404   (model "assistant" not found)
+# 14:13:20 -> 404
+# 14:13:50 -> 200

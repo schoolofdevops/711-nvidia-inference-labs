@@ -1,0 +1,64 @@
+# The ordered blocks of the module 3 lab page, for the batch. Not read by the learner.
+# Each entry names a block of site/docs/m3-*/lab.md by its id (the block=<id> word on the code fence).
+# One shell session runs the whole page from labs/nv-lab. Edit entries (e1 to e5, o-edits) are the files the page asks
+# the learner to create or change; they have no block id on the page. They come from labs/m3/edits as final content.
+# The edit that deletes the dynamic_batching line (e2) is a whole-file replacement with the no-batching configuration.
+module: m3
+page: site/docs/m3-triton-dynamic-batching-instance-groups-and-performance-analyzer/lab.md
+cwd: labs/nv-lab
+session: one-shell
+stages:
+  m3:
+    checks: [labs/m3/checks.json]
+    entries:
+      - { id: h-ens3, kind: harness, do: "ensure: shared cache linked, module 2 classifier present, network nv-net and the SDK image there", limit_s: 300 }
+      - { id: h-m3, kind: harness, do: "start from module 2's solution with no results of module 3 and nothing running", run: "scripts/restore.sh m2 --solution && scripts/restore.sh m3 && scripts/reset.sh; rm -rf results/m3 decision/triton.md" }
+      - { id: p1, kind: command }
+      - { id: e1, kind: edit, file: results/m3/prediction.md, from: labs/m3/edits/prediction.md }
+      - { id: a1, kind: command }
+      - { id: e2, kind: edit, file: models/delay_classifier/config.pbtxt, from: labs/m3/edits/classifier-config-nobatch.pbtxt }
+      - { id: a2, kind: command, note: "the first server start after reset; waits up to 120 s" }
+      - { id: a3, kind: command }
+      - { id: a4, kind: command }
+      - { id: a5, kind: command, limit_s: 600, note: "pulls the SDK image (about 14 GB) the first time; Performance Analyzer may report no stable measurement under a CPU limit" }
+      - { id: a6, kind: command }
+      - { id: e3, kind: edit, file: models/delay_classifier/config.pbtxt, from: labs/m3/edits/classifier-config-dyn-1x.pbtxt }
+      - { id: b1, kind: command }
+      - { id: b2, kind: command, limit_s: 600 }
+      - { id: b3, kind: command }
+      - { id: b4, kind: command, limit_s: 600 }
+      - { id: e4, kind: edit, file: models/delay_classifier/config.pbtxt, from: labs/m3/edits/classifier-config-dyn-2x.pbtxt }
+      - { id: c1, kind: command }
+      - { id: c2, kind: command, limit_s: 600 }
+      - { id: c3, kind: command }
+      - { id: d1, kind: command, limit_s: 600, note: "builds nv-reference:lab; downloads the xgboost-cpu wheel" }
+      - { id: d2, kind: command }
+      - { id: d3, kind: command }
+      - { id: d4, kind: command, limit_s: 600, note: "first time Performance Analyzer talks to the reference service; settle whether its protocol use is accepted" }
+      - { id: f1, kind: command }
+      - { id: e5, kind: edit, file: decision/triton.md, from: labs/m3/edits/decision-triton.md }
+      - { id: f2, kind: command }
+  t-m3-gpu:
+    checks: []
+    entries:
+      - { id: h-gpu, kind: harness, do: "the trace-capture stage on a one-L4 machine: the commands are in planning/lab-tests/m3.md, What the batch stage needs; it writes labs/nv-lab/traces/m3/", run: "mkdir -p traces/m3" }
+  m3-optional:
+    checks: [labs/m3/checks.json, labs/m3/optional.checks.json]
+    entries:
+      - { id: ho-ens3, kind: harness, do: "ensure: the core results and the GPU trace of t-m3-gpu are present", limit_s: 300 }
+      - { id: h-opt, kind: harness, do: "stage m3 ran first: the repository holds the dyn-1x configuration, results/m3/configs.csv exists and no container of this module is left", run: "scripts/restore.sh m3 --solution && docker rm -f nv-triton nv-reference nv-pa > /dev/null 2>&1; test -s results/m3/configs.csv" }
+      - { id: ma1, kind: command, limit_s: 1800, note: "profile also writes the summary and detailed reports to export_path (26.12 SDK: there is no separate analyze step; its --analysis-models flag is rejected)" }
+      - { id: ma2, kind: command }
+      - { id: ma-e1, kind: edit, file: results/m3/analyzer-notes.md, from: labs/m3/edits/analyzer-notes.md }
+      - { id: g1, kind: command, note: "needs labs/nv-lab/traces/m3/calibration.md from the t-m3-gpu stage" }
+      - { id: g2, kind: command }
+      - { id: g-e1, kind: edit, file: results/m3/gpu-crossover.md, from: labs/m3/edits/gpu-crossover.md }
+      - { id: q1, kind: command }
+      - { id: q2, kind: command }
+      - { id: q3, kind: command, limit_s: 600 }
+      - { id: q4, kind: command }
+      - { id: q5, kind: command }
+      - { id: q6, kind: command }
+      - { id: q7, kind: command, limit_s: 600 }
+      - { id: q8, kind: command }
+      - { id: q-e1, kind: edit, file: results/m3/delay-diagnosis.md, from: labs/m3/edits/delay-diagnosis.md }

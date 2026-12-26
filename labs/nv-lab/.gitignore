@@ -1,0 +1,6 @@
+# Generated on your machine; never committed.
+.faults/
+.cache/
+*.onnx
+data/embedder/tokenizer.json
+data/embedder/prepare.meta.json

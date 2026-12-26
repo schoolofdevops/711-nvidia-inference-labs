@@ -1,0 +1,25 @@
+{
+  "checks": [
+    {
+      "id": "entry-fair-comparison",
+      "describe": "answers/fair-comparison.md names the fair run and the reason, and cites the numbers that show it",
+      "run": "labs/entry/checks/fair-comparison.sh",
+      "assert": { "contains": "PASS entry-fair-comparison" },
+      "hint": "Read the FAIL line, then run compare.py on both run cards again. Look at what block 1 of each engine looks like next to block 2. If you still cannot say why, read labs/entry/remedial/fair-comparison.md and retry."
+    },
+    {
+      "id": "entry-ready-gap",
+      "describe": "answers/ready-gap.md gives the moment the pod was Ready, the moment the model could answer, the cause and the fix",
+      "run": "labs/entry/checks/ready-gap.sh",
+      "assert": { "contains": "PASS entry-ready-gap" },
+      "hint": "Read the FAIL line. The two times come from rollout-events.txt (Ready) and worker.log (model registered). The cause is in worker-deploy.yaml. If you are stuck, read labs/entry/remedial/ready-gap.md and retry."
+    },
+    {
+      "id": "entry-time-split",
+      "describe": "answers/time-split.md says which phase holds the time of request 10, with its two durations, and what more prefill workers would change",
+      "run": "labs/entry/checks/time-split.sh",
+      "assert": { "contains": "PASS entry-time-split" },
+      "hint": "Read the FAIL line, then run split.py on request 10 and compare the three phases. If you are stuck, read labs/entry/remedial/time-split.md and retry."
+    }
+  ]
+}

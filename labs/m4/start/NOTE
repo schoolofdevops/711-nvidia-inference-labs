@@ -1,0 +1,2 @@
+The model files are prepared, not stored. If scripts/prepare-search.sh has not run yet:
+  scripts/prepare-search.sh

@@ -1,0 +1,9 @@
+config_id,served_by,instance_kind,instance_count,max_batch_size,max_queue_delay_us,load,throughput_infer_per_s,achieved_batch,p50_ms,p95_ms,p99_ms,sample_size,errors,host_price_per_hour,cost_per_million_ok,verdict
+cpu-c1,triton,cpu,1,8192,5000,concurrency 1,188.00,1.00,5.305,5.374,5.470,2709,0,0.60,0.8865,accepted
+gpu-c1,triton,gpu,1,8192,5000,concurrency 1,186.26,1.00,5.357,5.416,5.457,2685,0,1.15,1.7150,accepted
+cpu-c8,triton,cpu,1,8192,5000,concurrency 8,881.41,8.00,5.478,45.176,45.349,12710,0,0.60,,rejected
+gpu-c8,triton,gpu,1,8192,5000,concurrency 8,1467.90,8.00,5.442,5.490,5.517,21184,0,1.15,0.2176,accepted
+cpu-c32,triton,cpu,1,8192,5000,concurrency 32,1303.21,28.30,6.143,83.393,91.200,18960,0,0.60,,rejected
+gpu-c32,triton,gpu,1,8192,5000,concurrency 32,5736.78,32.00,5.560,5.702,5.828,83264,0,1.15,0.0557,accepted
+cpu-c128,triton,cpu,1,8192,5000,concurrency 128,1933.51,56.54,86.046,108.122,183.264,28212,0,0.60,,rejected
+gpu-c128,triton,gpu,1,8192,5000,concurrency 128,21571.60,127.77,5.888,6.806,7.668,320068,0,1.15,0.0148,accepted

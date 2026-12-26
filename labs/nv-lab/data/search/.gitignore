@@ -1,0 +1,8 @@
+# Generated on your machine by scripts/prepare-search.sh; never committed.
+index.npy
+index.meta.json
+embedder-tokenizer.json
+reranker-tokenizer.json
+reranker.prepare.meta.json
+reference.json
+__pycache__/

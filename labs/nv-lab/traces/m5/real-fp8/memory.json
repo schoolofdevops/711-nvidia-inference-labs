@@ -1,0 +1,11 @@
+{
+  "origin": "instructor-trace",
+  "path": "one-gpu",
+  "track": "real",
+  "model": "RedHatAI/Qwen2.5-7B-Instruct-FP8-dynamic",
+  "unit": "MiB used on the card after the server answered",
+  "engines": {
+    "trtllm": 18854,
+    "vllm": 19444
+  }
+}
