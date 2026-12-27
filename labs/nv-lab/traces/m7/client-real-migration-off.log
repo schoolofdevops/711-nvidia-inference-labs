@@ -1,0 +1,565 @@
+# started 14:41:45 url=http://localhost:8300/v1/chat/completions mode=off max_tokens=1500 structured=False
++   0.053s WORKER-CHANGE now 6028572823884291
++   0.053s chunk    1 worker=6028572823884291 content="Tracking" finish=None
++   0.055s chunk    2 worker=6028572823884291 content=" delayed" finish=None
++   0.060s chunk    3 worker=6028572823884291 content=" shipments" finish=None
++   0.065s chunk    4 worker=6028572823884291 content=" is" finish=None
++   0.069s chunk    5 worker=6028572823884291 content=" crucial" finish=None
++   0.074s chunk    6 worker=6028572823884291 content=" for" finish=None
++   0.079s chunk    7 worker=6028572823884291 content=" logistics" finish=None
++   0.084s chunk    8 worker=6028572823884291 content=" professionals" finish=None
++   0.088s chunk    9 worker=6028572823884291 content=" to" finish=None
++   0.093s chunk   10 worker=6028572823884291 content=" ensure" finish=None
++   0.098s chunk   11 worker=6028572823884291 content=" that" finish=None
++   0.103s chunk   12 worker=6028572823884291 content=" their" finish=None
++   0.107s chunk   13 worker=6028572823884291 content=" operations" finish=None
++   0.112s chunk   14 worker=6028572823884291 content=" remain" finish=None
++   0.117s chunk   15 worker=6028572823884291 content=" efficient" finish=None
++   0.122s chunk   16 worker=6028572823884291 content=" and" finish=None
++   0.127s chunk   17 worker=6028572823884291 content=" effective" finish=None
++   0.132s chunk   18 worker=6028572823884291 content="." finish=None
++   0.137s chunk   19 worker=6028572823884291 content=" The" finish=None
++   0.142s chunk   20 worker=6028572823884291 content=" process" finish=None
++   0.146s chunk   21 worker=6028572823884291 content=" typically" finish=None
++   0.151s chunk   22 worker=6028572823884291 content=" involves" finish=None
++   0.156s chunk   23 worker=6028572823884291 content=" several" finish=None
++   0.161s chunk   24 worker=6028572823884291 content=" key" finish=None
++   0.166s chunk   25 worker=6028572823884291 content=" steps" finish=None
++   0.170s chunk   26 worker=6028572823884291 content=":\n\n" finish=None
++   0.175s chunk   27 worker=6028572823884291 content="1" finish=None
++   0.180s chunk   28 worker=6028572823884291 content="." finish=None
++   0.185s chunk   29 worker=6028572823884291 content=" **" finish=None
++   0.190s chunk   30 worker=6028572823884291 content="Data" finish=None
++   0.195s chunk   31 worker=6028572823884291 content=" Collection" finish=None
++   0.200s chunk   32 worker=6028572823884291 content="**:" finish=None
++   0.205s chunk   33 worker=6028572823884291 content=" The" finish=None
++   0.209s chunk   34 worker=6028572823884291 content=" first" finish=None
++   0.214s chunk   35 worker=6028572823884291 content=" step" finish=None
++   0.219s chunk   36 worker=6028572823884291 content=" in" finish=None
++   0.224s chunk   37 worker=6028572823884291 content=" tracking" finish=None
++   0.229s chunk   38 worker=6028572823884291 content=" delayed" finish=None
++   0.234s chunk   39 worker=6028572823884291 content=" shipments" finish=None
++   0.238s chunk   40 worker=6028572823884291 content=" is" finish=None
++   0.243s chunk   41 worker=6028572823884291 content=" data" finish=None
++   0.248s chunk   42 worker=6028572823884291 content=" collection" finish=None
++   0.253s chunk   43 worker=6028572823884291 content="." finish=None
++   0.258s chunk   44 worker=6028572823884291 content=" This" finish=None
++   0.263s chunk   45 worker=6028572823884291 content=" includes" finish=None
++   0.268s chunk   46 worker=6028572823884291 content=" collecting" finish=None
++   0.273s chunk   47 worker=6028572823884291 content=" information" finish=None
++   0.277s chunk   48 worker=6028572823884291 content=" about" finish=None
++   0.283s chunk   49 worker=6028572823884291 content=" the" finish=None
++   0.287s chunk   50 worker=6028572823884291 content=" delivery" finish=None
++   0.292s chunk   51 worker=6028572823884291 content=" status" finish=None
++   0.297s chunk   52 worker=6028572823884291 content=" from" finish=None
++   0.302s chunk   53 worker=6028572823884291 content=" various" finish=None
++   0.307s chunk   54 worker=6028572823884291 content=" sources" finish=None
++   0.312s chunk   55 worker=6028572823884291 content=" such" finish=None
++   0.316s chunk   56 worker=6028572823884291 content=" as" finish=None
++   0.321s chunk   57 worker=6028572823884291 content=" carriers" finish=None
++   0.326s chunk   58 worker=6028572823884291 content="," finish=None
++   0.331s chunk   59 worker=6028572823884291 content=" shipping" finish=None
++   0.336s chunk   60 worker=6028572823884291 content=" companies" finish=None
++   0.341s chunk   61 worker=6028572823884291 content="," finish=None
++   0.346s chunk   62 worker=6028572823884291 content=" and" finish=None
++   0.351s chunk   63 worker=6028572823884291 content=" third" finish=None
++   0.355s chunk   64 worker=6028572823884291 content="-party" finish=None
++   0.360s chunk   65 worker=6028572823884291 content=" logistics" finish=None
++   0.365s chunk   66 worker=6028572823884291 content=" providers" finish=None
++   0.370s chunk   67 worker=6028572823884291 content=".\n\n" finish=None
++   0.375s chunk   68 worker=6028572823884291 content="2" finish=None
++   0.380s chunk   69 worker=6028572823884291 content="." finish=None
++   0.385s chunk   70 worker=6028572823884291 content=" **" finish=None
++   0.390s chunk   71 worker=6028572823884291 content="Carrier" finish=None
++   0.394s chunk   72 worker=6028572823884291 content=" Tracking" finish=None
++   0.399s chunk   73 worker=6028572823884291 content="**:" finish=None
++   0.404s chunk   74 worker=6028572823884291 content=" Once" finish=None
++   0.409s chunk   75 worker=6028572823884291 content=" the" finish=None
++   0.414s chunk   76 worker=6028572823884291 content=" data" finish=None
++   0.419s chunk   77 worker=6028572823884291 content=" is" finish=None
++   0.424s chunk   78 worker=6028572823884291 content=" collected" finish=None
++   0.428s chunk   79 worker=6028572823884291 content="," finish=None
++   0.433s chunk   80 worker=6028572823884291 content=" it" finish=None
++   0.438s chunk   81 worker=6028572823884291 content="'s" finish=None
++   0.443s chunk   82 worker=6028572823884291 content=" sent" finish=None
++   0.448s chunk   83 worker=6028572823884291 content=" to" finish=None
++   0.453s chunk   84 worker=6028572823884291 content=" the" finish=None
++   0.458s chunk   85 worker=6028572823884291 content=" relevant" finish=None
++   0.463s chunk   86 worker=6028572823884291 content=" carriers" finish=None
++   0.468s chunk   87 worker=6028572823884291 content=" or" finish=None
++   0.472s chunk   88 worker=6028572823884291 content=" shipping" finish=None
++   0.477s chunk   89 worker=6028572823884291 content=" companies" finish=None
++   0.482s chunk   90 worker=6028572823884291 content="." finish=None
++   0.487s chunk   91 worker=6028572823884291 content=" Each" finish=None
++   0.492s chunk   92 worker=6028572823884291 content=" carrier" finish=None
++   0.497s chunk   93 worker=6028572823884291 content=" has" finish=None
++   0.501s chunk   94 worker=6028572823884291 content=" its" finish=None
++   0.506s chunk   95 worker=6028572823884291 content=" own" finish=None
++   0.511s chunk   96 worker=6028572823884291 content=" system" finish=None
++   0.516s chunk   97 worker=6028572823884291 content=" for" finish=None
++   0.521s chunk   98 worker=6028572823884291 content=" tracking" finish=None
++   0.526s chunk   99 worker=6028572823884291 content=" deliveries" finish=None
++   0.531s chunk  100 worker=6028572823884291 content="," finish=None
++   0.536s chunk  101 worker=6028572823884291 content=" which" finish=None
++   0.541s chunk  102 worker=6028572823884291 content=" can" finish=None
++   0.546s chunk  103 worker=6028572823884291 content=" be" finish=None
++   0.550s chunk  104 worker=6028572823884291 content=" either" finish=None
++   0.555s chunk  105 worker=6028572823884291 content=" manual" finish=None
++   0.560s chunk  106 worker=6028572823884291 content=" or" finish=None
++   0.565s chunk  107 worker=6028572823884291 content=" automated" finish=None
++   0.570s chunk  108 worker=6028572823884291 content="." finish=None
++   0.575s chunk  109 worker=6028572823884291 content=" Automated" finish=None
++   0.579s chunk  110 worker=6028572823884291 content=" systems" finish=None
++   0.584s chunk  111 worker=6028572823884291 content=" use" finish=None
++   0.589s chunk  112 worker=6028572823884291 content=" GPS" finish=None
++   0.594s chunk  113 worker=6028572823884291 content=" technology" finish=None
++   0.599s chunk  114 worker=6028572823884291 content="," finish=None
++   0.604s chunk  115 worker=6028572823884291 content=" RFID" finish=None
++   0.609s chunk  116 worker=6028572823884291 content=" tags" finish=None
++   0.614s chunk  117 worker=6028572823884291 content="," finish=None
++   0.618s chunk  118 worker=6028572823884291 content=" or" finish=None
++   0.623s chunk  119 worker=6028572823884291 content=" other" finish=None
++   0.628s chunk  120 worker=6028572823884291 content=" tracking" finish=None
++   0.633s chunk  121 worker=6028572823884291 content=" technologies" finish=None
++   0.638s chunk  122 worker=6028572823884291 content=" to" finish=None
++   0.643s chunk  123 worker=6028572823884291 content=" monitor" finish=None
++   0.648s chunk  124 worker=6028572823884291 content=" the" finish=None
++   0.652s chunk  125 worker=6028572823884291 content=" movement" finish=None
++   0.657s chunk  126 worker=6028572823884291 content=" of" finish=None
++   0.662s chunk  127 worker=6028572823884291 content=" packages" finish=None
++   0.667s chunk  128 worker=6028572823884291 content=" through" finish=None
++   0.672s chunk  129 worker=6028572823884291 content=" the" finish=None
++   0.677s chunk  130 worker=6028572823884291 content=" distribution" finish=None
++   0.682s chunk  131 worker=6028572823884291 content=" network" finish=None
++   0.686s chunk  132 worker=6028572823884291 content=".\n\n" finish=None
++   0.691s chunk  133 worker=6028572823884291 content="3" finish=None
++   0.696s chunk  134 worker=6028572823884291 content="." finish=None
++   0.701s chunk  135 worker=6028572823884291 content=" **" finish=None
++   0.706s chunk  136 worker=6028572823884291 content="Carrier" finish=None
++   0.711s chunk  137 worker=6028572823884291 content=" Response" finish=None
++   0.716s chunk  138 worker=6028572823884291 content="**:" finish=None
++   0.721s chunk  139 worker=6028572823884291 content=" When" finish=None
++   0.725s chunk  140 worker=6028572823884291 content=" a" finish=None
++   0.730s chunk  141 worker=6028572823884291 content=" package" finish=None
++   0.735s chunk  142 worker=6028572823884291 content=" arrives" finish=None
++   0.740s chunk  143 worker=6028572823884291 content=" at" finish=None
++   0.745s chunk  144 worker=6028572823884291 content=" a" finish=None
++   0.750s chunk  145 worker=6028572823884291 content=" carrier" finish=None
++   0.755s chunk  146 worker=6028572823884291 content="'s" finish=None
++   0.760s chunk  147 worker=6028572823884291 content=" location" finish=None
++   0.765s chunk  148 worker=6028572823884291 content="," finish=None
++   0.769s chunk  149 worker=6028572823884291 content=" they" finish=None
++   0.774s chunk  150 worker=6028572823884291 content=" will" finish=None
++   0.779s chunk  151 worker=6028572823884291 content=" send" finish=None
++   0.784s chunk  152 worker=6028572823884291 content=" a" finish=None
++   0.789s chunk  153 worker=6028572823884291 content=" response" finish=None
++   0.794s chunk  154 worker=6028572823884291 content=" back" finish=None
++   0.799s chunk  155 worker=6028572823884291 content=" to" finish=None
++   0.803s chunk  156 worker=6028572823884291 content=" the" finish=None
++   0.808s chunk  157 worker=6028572823884291 content=" originating" finish=None
++   0.813s chunk  158 worker=6028572823884291 content=" carrier" finish=None
++   0.818s chunk  159 worker=6028572823884291 content="." finish=None
++   0.823s chunk  160 worker=6028572823884291 content=" This" finish=None
++   0.828s chunk  161 worker=6028572823884291 content=" response" finish=None
++   0.833s chunk  162 worker=6028572823884291 content=" may" finish=None
++   0.838s chunk  163 worker=6028572823884291 content=" include" finish=None
++   0.842s chunk  164 worker=6028572823884291 content=" details" finish=None
++   0.847s chunk  165 worker=6028572823884291 content=" about" finish=None
++   0.852s chunk  166 worker=6028572823884291 content=" the" finish=None
++   0.857s chunk  167 worker=6028572823884291 content=" delay" finish=None
++   0.862s chunk  168 worker=6028572823884291 content="," finish=None
++   0.867s chunk  169 worker=6028572823884291 content=" if" finish=None
++   0.872s chunk  170 worker=6028572823884291 content=" any" finish=None
++   0.877s chunk  171 worker=6028572823884291 content="," finish=None
++   0.881s chunk  172 worker=6028572823884291 content=" and" finish=None
++   0.886s chunk  173 worker=6028572823884291 content=" whether" finish=None
++   0.891s chunk  174 worker=6028572823884291 content=" the" finish=None
++   0.896s chunk  175 worker=6028572823884291 content=" shipment" finish=None
++   0.901s chunk  176 worker=6028572823884291 content=" was" finish=None
++   0.906s chunk  177 worker=6028572823884291 content=" successfully" finish=None
++   0.911s chunk  178 worker=6028572823884291 content=" delivered" finish=None
++   0.916s chunk  179 worker=6028572823884291 content=" or" finish=None
++   0.921s chunk  180 worker=6028572823884291 content=" not" finish=None
++   0.926s chunk  181 worker=6028572823884291 content=".\n\n" finish=None
++   0.931s chunk  182 worker=6028572823884291 content="4" finish=None
++   0.936s chunk  183 worker=6028572823884291 content="." finish=None
++   0.941s chunk  184 worker=6028572823884291 content=" **" finish=None
++   0.946s chunk  185 worker=6028572823884291 content="Carrier" finish=None
++   0.951s chunk  186 worker=6028572823884291 content=" Action" finish=None
++   0.956s chunk  187 worker=6028572823884291 content="**:" finish=None
++   0.961s chunk  188 worker=6028572823884291 content=" Based" finish=None
++   0.966s chunk  189 worker=6028572823884291 content=" on" finish=None
++   0.971s chunk  190 worker=6028572823884291 content=" the" finish=None
++   0.976s chunk  191 worker=6028572823884291 content=" carrier" finish=None
++   0.981s chunk  192 worker=6028572823884291 content="'s" finish=None
++   0.985s chunk  193 worker=6028572823884291 content=" response" finish=None
++   0.990s chunk  194 worker=6028572823884291 content="," finish=None
++   0.995s chunk  195 worker=6028572823884291 content=" the" finish=None
++   1.000s chunk  196 worker=6028572823884291 content=" next" finish=None
++   1.005s chunk  197 worker=6028572823884291 content=" step" finish=None
++   1.010s chunk  198 worker=6028572823884291 content=" is" finish=None
++   1.015s chunk  199 worker=6028572823884291 content=" to" finish=None
++   1.020s chunk  200 worker=6028572823884291 content=" take" finish=None
++   1.025s chunk  201 worker=6028572823884291 content=" action" finish=None
++   1.030s chunk  202 worker=6028572823884291 content="." finish=None
++   1.035s chunk  203 worker=6028572823884291 content=" If" finish=None
++   1.040s chunk  204 worker=6028572823884291 content=" the" finish=None
++   1.045s chunk  205 worker=6028572823884291 content=" carrier" finish=None
++   1.050s chunk  206 worker=6028572823884291 content=" confirms" finish=None
++   1.055s chunk  207 worker=6028572823884291 content=" that" finish=None
++   1.060s chunk  208 worker=6028572823884291 content=" the" finish=None
++   1.065s chunk  209 worker=6028572823884291 content=" shipment" finish=None
++   1.070s chunk  210 worker=6028572823884291 content=" was" finish=None
++   1.074s chunk  211 worker=6028572823884291 content=" indeed" finish=None
++   1.080s chunk  212 worker=6028572823884291 content=" delayed" finish=None
++   1.084s chunk  213 worker=6028572823884291 content="," finish=None
++   1.089s chunk  214 worker=6028572823884291 content=" they" finish=None
++   1.094s chunk  215 worker=6028572823884291 content=" will" finish=None
++   1.099s chunk  216 worker=6028572823884291 content=" notify" finish=None
++   1.104s chunk  217 worker=6028572823884291 content=" the" finish=None
++   1.109s chunk  218 worker=6028572823884291 content=" customer" finish=None
++   1.114s chunk  219 worker=6028572823884291 content=" via" finish=None
++   1.119s chunk  220 worker=6028572823884291 content=" email" finish=None
++   1.124s chunk  221 worker=6028572823884291 content="," finish=None
++   1.129s chunk  222 worker=6028572823884291 content=" SMS" finish=None
++   1.134s chunk  223 worker=6028572823884291 content="," finish=None
++   1.139s chunk  224 worker=6028572823884291 content=" or" finish=None
++   1.144s chunk  225 worker=6028572823884291 content=" phone" finish=None
++   1.149s chunk  226 worker=6028572823884291 content=" call" finish=None
++   1.154s chunk  227 worker=6028572823884291 content="." finish=None
++   1.159s chunk  228 worker=6028572823884291 content=" They" finish=None
++   1.164s chunk  229 worker=6028572823884291 content=" may" finish=None
++   1.169s chunk  230 worker=6028572823884291 content=" also" finish=None
++   1.174s chunk  231 worker=6028572823884291 content=" provide" finish=None
++   1.178s chunk  232 worker=6028572823884291 content=" additional" finish=None
++   1.183s chunk  233 worker=6028572823884291 content=" information" finish=None
++   1.188s chunk  234 worker=6028572823884291 content=" about" finish=None
++   1.193s chunk  235 worker=6028572823884291 content=" the" finish=None
++   1.198s chunk  236 worker=6028572823884291 content=" reason" finish=None
++   1.203s chunk  237 worker=6028572823884291 content=" for" finish=None
++   1.208s chunk  238 worker=6028572823884291 content=" the" finish=None
++   1.213s chunk  239 worker=6028572823884291 content=" delay" finish=None
++   1.218s chunk  240 worker=6028572823884291 content="," finish=None
++   1.223s chunk  241 worker=6028572823884291 content=" such" finish=None
++   1.228s chunk  242 worker=6028572823884291 content=" as" finish=None
++   1.233s chunk  243 worker=6028572823884291 content=" weather" finish=None
++   1.238s chunk  244 worker=6028572823884291 content=" conditions" finish=None
++   1.243s chunk  245 worker=6028572823884291 content=" affecting" finish=None
++   1.248s chunk  246 worker=6028572823884291 content=" the" finish=None
++   1.253s chunk  247 worker=6028572823884291 content=" route" finish=None
++   1.258s chunk  248 worker=6028572823884291 content="," finish=None
++   1.263s chunk  249 worker=6028572823884291 content=" or" finish=None
++   1.268s chunk  250 worker=6028572823884291 content=" issues" finish=None
++   1.272s chunk  251 worker=6028572823884291 content=" with" finish=None
++   1.277s chunk  252 worker=6028572823884291 content=" the" finish=None
++   1.282s chunk  253 worker=6028572823884291 content=" carrier" finish=None
++   1.287s chunk  254 worker=6028572823884291 content="'s" finish=None
++   1.292s chunk  255 worker=6028572823884291 content=" equipment" finish=None
++   1.297s chunk  256 worker=6028572823884291 content=".\n\n" finish=None
++   1.302s chunk  257 worker=6028572823884291 content="5" finish=None
++   1.307s chunk  258 worker=6028572823884291 content="." finish=None
++   1.312s chunk  259 worker=6028572823884291 content=" **" finish=None
++   1.317s chunk  260 worker=6028572823884291 content="Customer" finish=None
++   1.321s chunk  261 worker=6028572823884291 content=" Communication" finish=None
++   1.326s chunk  262 worker=6028572823884291 content="**:" finish=None
++   1.331s chunk  263 worker=6028572823884291 content=" After" finish=None
++   1.336s chunk  264 worker=6028572823884291 content=" confirming" finish=None
++   1.341s chunk  265 worker=6028572823884291 content=" the" finish=None
++   1.346s chunk  266 worker=6028572823884291 content=" delay" finish=None
++   1.351s chunk  267 worker=6028572823884291 content="," finish=None
++   1.356s chunk  268 worker=6028572823884291 content=" the" finish=None
++   1.361s chunk  269 worker=6028572823884291 content=" customer" finish=None
++   1.366s chunk  270 worker=6028572823884291 content=" should" finish=None
++   1.370s chunk  271 worker=6028572823884291 content=" receive" finish=None
++   1.375s chunk  272 worker=6028572823884291 content=" an" finish=None
++   1.380s chunk  273 worker=6028572823884291 content=" update" finish=None
++   1.385s chunk  274 worker=6028572823884291 content=" from" finish=None
++   1.390s chunk  275 worker=6028572823884291 content=" the" finish=None
++   1.395s chunk  276 worker=6028572823884291 content=" carrier" finish=None
++   1.400s chunk  277 worker=6028572823884291 content=" regarding" finish=None
++   1.405s chunk  278 worker=6028572823884291 content=" the" finish=None
++   1.410s chunk  279 worker=6028572823884291 content=" situation" finish=None
++   1.415s chunk  280 worker=6028572823884291 content="." finish=None
++   1.419s chunk  281 worker=6028572823884291 content=" They" finish=None
++   1.424s chunk  282 worker=6028572823884291 content=" might" finish=None
++   1.429s chunk  283 worker=6028572823884291 content=" need" finish=None
++   1.434s chunk  284 worker=6028572823884291 content=" to" finish=None
++   1.439s chunk  285 worker=6028572823884291 content=" contact" finish=None
++   1.444s chunk  286 worker=6028572823884291 content=" the" finish=None
++   1.449s chunk  287 worker=6028572823884291 content=" carrier" finish=None
++   1.453s chunk  288 worker=6028572823884291 content=" directly" finish=None
++   1.458s chunk  289 worker=6028572823884291 content=" to" finish=None
++   1.463s chunk  290 worker=6028572823884291 content=" discuss" finish=None
++   1.468s chunk  291 worker=6028572823884291 content=" the" finish=None
++   1.473s chunk  292 worker=6028572823884291 content=" issue" finish=None
++   1.478s chunk  293 worker=6028572823884291 content=" further" finish=None
++   1.483s chunk  294 worker=6028572823884291 content="," finish=None
++   1.488s chunk  295 worker=6028572823884291 content=" or" finish=None
++   1.493s chunk  296 worker=6028572823884291 content=" they" finish=None
++   1.498s chunk  297 worker=6028572823884291 content=" could" finish=None
++   1.502s chunk  298 worker=6028572823884291 content=" choose" finish=None
++   1.507s chunk  299 worker=6028572823884291 content=" to" finish=None
++   1.512s chunk  300 worker=6028572823884291 content=" cancel" finish=None
++   1.517s chunk  301 worker=6028572823884291 content=" the" finish=None
++   1.522s chunk  302 worker=6028572823884291 content=" order" finish=None
++   1.527s chunk  303 worker=6028572823884291 content=" if" finish=None
++   1.532s chunk  304 worker=6028572823884291 content=" necessary" finish=None
++   1.537s chunk  305 worker=6028572823884291 content=".\n\n" finish=None
++   1.541s chunk  306 worker=6028572823884291 content="6" finish=None
++   1.546s chunk  307 worker=6028572823884291 content="." finish=None
++   1.551s chunk  308 worker=6028572823884291 content=" **" finish=None
++   1.556s chunk  309 worker=6028572823884291 content="Carrier" finish=None
++   1.561s chunk  310 worker=6028572823884291 content=" Follow" finish=None
++   1.566s chunk  311 worker=6028572823884291 content="-Up" finish=None
++   1.571s chunk  312 worker=6028572823884291 content="**:" finish=None
++   1.576s chunk  313 worker=6028572823884291 content=" Depending" finish=None
++   1.580s chunk  314 worker=6028572823884291 content=" on" finish=None
++   1.585s chunk  315 worker=6028572823884291 content=" the" finish=None
++   1.590s chunk  316 worker=6028572823884291 content=" carrier" finish=None
++   1.595s chunk  317 worker=6028572823884291 content="'s" finish=None
++   1.600s chunk  318 worker=6028572823884291 content=" policy" finish=None
++   1.605s chunk  319 worker=6028572823884291 content="," finish=None
++   1.610s chunk  320 worker=6028572823884291 content=" there" finish=None
++   1.615s chunk  321 worker=6028572823884291 content=" may" finish=None
++   1.620s chunk  322 worker=6028572823884291 content=" be" finish=None
++   1.624s chunk  323 worker=6028572823884291 content=" follow" finish=None
++   1.629s chunk  324 worker=6028572823884291 content="-up" finish=None
++   1.634s chunk  325 worker=6028572823884291 content=" actions" finish=None
++   1.639s chunk  326 worker=6028572823884291 content=" required" finish=None
++   1.644s chunk  327 worker=6028572823884291 content="." finish=None
++   1.649s chunk  328 worker=6028572823884291 content=" For" finish=None
++   1.654s chunk  329 worker=6028572823884291 content=" example" finish=None
++   1.659s chunk  330 worker=6028572823884291 content="," finish=None
++   1.664s chunk  331 worker=6028572823884291 content=" some" finish=None
++   1.669s chunk  332 worker=6028572823884291 content=" carriers" finish=None
++   1.673s chunk  333 worker=6028572823884291 content=" require" finish=None
++   1.678s chunk  334 worker=6028572823884291 content=" customers" finish=None
++   1.683s chunk  335 worker=6028572823884291 content=" to" finish=None
++   1.688s chunk  336 worker=6028572823884291 content=" pay" finish=None
++   1.693s chunk  337 worker=6028572823884291 content=" a" finish=None
++   1.698s chunk  338 worker=6028572823884291 content=" fee" finish=None
++   1.703s chunk  339 worker=6028572823884291 content=" before" finish=None
++   1.708s chunk  340 worker=6028572823884291 content=" res" finish=None
++   1.713s chunk  341 worker=6028572823884291 content="cheduling" finish=None
++   1.717s chunk  342 worker=6028572823884291 content=" the" finish=None
++   1.722s chunk  343 worker=6028572823884291 content=" shipment" finish=None
++   1.727s chunk  344 worker=6028572823884291 content="," finish=None
++   1.732s chunk  345 worker=6028572823884291 content=" while" finish=None
++   1.737s chunk  346 worker=6028572823884291 content=" others" finish=None
++   1.742s chunk  347 worker=6028572823884291 content=" may" finish=None
++   1.747s chunk  348 worker=6028572823884291 content=" offer" finish=None
++   1.752s chunk  349 worker=6028572823884291 content=" exped" finish=None
++   1.756s chunk  350 worker=6028572823884291 content="ited" finish=None
++   1.761s chunk  351 worker=6028572823884291 content=" service" finish=None
++   1.766s chunk  352 worker=6028572823884291 content=" options" finish=None
++   1.771s chunk  353 worker=6028572823884291 content=".\n\n" finish=None
++   1.776s chunk  354 worker=6028572823884291 content="7" finish=None
++   1.781s chunk  355 worker=6028572823884291 content="." finish=None
++   1.786s chunk  356 worker=6028572823884291 content=" **" finish=None
++   1.791s chunk  357 worker=6028572823884291 content="Documentation" finish=None
++   1.796s chunk  358 worker=6028572823884291 content="**:" finish=None
++   1.800s chunk  359 worker=6028572823884291 content=" It" finish=None
++   1.805s chunk  360 worker=6028572823884291 content="'s" finish=None
++   1.810s chunk  361 worker=6028572823884291 content=" important" finish=None
++   1.815s chunk  362 worker=6028572823884291 content=" to" finish=None
++   1.820s chunk  363 worker=6028572823884291 content=" keep" finish=None
++   1.825s chunk  364 worker=6028572823884291 content=" all" finish=None
++   1.830s chunk  365 worker=6028572823884291 content=" communication" finish=None
++   1.835s chunk  366 worker=6028572823884291 content=" channels" finish=None
++   1.840s chunk  367 worker=6028572823884291 content=" open" finish=None
++   1.845s chunk  368 worker=6028572823884291 content=" and" finish=None
++   1.850s chunk  369 worker=6028572823884291 content=" document" finish=None
++   1.854s chunk  370 worker=6028572823884291 content=" every" finish=None
++   1.859s chunk  371 worker=6028572823884291 content=" interaction" finish=None
++   1.864s chunk  372 worker=6028572823884291 content="." finish=None
++   1.869s chunk  373 worker=6028572823884291 content=" This" finish=None
++   1.874s chunk  374 worker=6028572823884291 content=" documentation" finish=None
++   1.879s chunk  375 worker=6028572823884291 content=" helps" finish=None
++   1.884s chunk  376 worker=6028572823884291 content=" in" finish=None
++   1.889s chunk  377 worker=6028572823884291 content=" maintaining" finish=None
++   1.894s chunk  378 worker=6028572823884291 content=" records" finish=None
++   1.899s chunk  379 worker=6028572823884291 content=" of" finish=None
++   1.904s chunk  380 worker=6028572823884291 content=" delays" finish=None
++   1.909s chunk  381 worker=6028572823884291 content="," finish=None
++   1.914s chunk  382 worker=6028572823884291 content=" cancell" finish=None
++   1.919s chunk  383 worker=6028572823884291 content="ations" finish=None
++   1.924s chunk  384 worker=6028572823884291 content="," finish=None
++   1.929s chunk  385 worker=6028572823884291 content=" and" finish=None
++   1.933s chunk  386 worker=6028572823884291 content=" other" finish=None
++   1.938s chunk  387 worker=6028572823884291 content=" events" finish=None
++   1.944s chunk  388 worker=6028572823884291 content=" related" finish=None
++   1.948s chunk  389 worker=6028572823884291 content=" to" finish=None
++   1.953s chunk  390 worker=6028572823884291 content=" the" finish=None
++   1.958s chunk  391 worker=6028572823884291 content=" shipment" finish=None
++   1.963s chunk  392 worker=6028572823884291 content=".\n\n" finish=None
++   1.968s chunk  393 worker=6028572823884291 content="8" finish=None
++   1.973s chunk  394 worker=6028572823884291 content="." finish=None
++   1.978s chunk  395 worker=6028572823884291 content=" **" finish=None
++   1.993s chunk  396 worker=6028572823884291 content="Post" finish=None
++   1.993s chunk  397 worker=6028572823884291 content="-" finish=None
++   1.996s chunk  398 worker=6028572823884291 content="shipment" finish=None
++   2.000s chunk  399 worker=6028572823884291 content=" Monitoring" finish=None
++   2.003s chunk  400 worker=6028572823884291 content="**:" finish=None
++   2.008s chunk  401 worker=6028572823884291 content=" After" finish=None
++   2.013s chunk  402 worker=6028572823884291 content=" the" finish=None
++   2.018s chunk  403 worker=6028572823884291 content=" shipment" finish=None
++   2.023s chunk  404 worker=6028572823884291 content=" is" finish=None
++   2.027s chunk  405 worker=6028572823884291 content=" completed" finish=None
++   2.032s chunk  406 worker=6028572823884291 content="," finish=None
++   2.037s chunk  407 worker=6028572823884291 content=" carriers" finish=None
++   2.042s chunk  408 worker=6028572823884291 content=" often" finish=None
++   2.047s chunk  409 worker=6028572823884291 content=" maintain" finish=None
++   2.052s chunk  410 worker=6028572823884291 content=" monitoring" finish=None
++   2.057s chunk  411 worker=6028572823884291 content=" systems" finish=None
++   2.062s chunk  412 worker=6028572823884291 content=" to" finish=None
++   2.067s chunk  413 worker=6028572823884291 content=" track" finish=None
++   2.072s chunk  414 worker=6028572823884291 content=" the" finish=None
++   2.077s chunk  415 worker=6028572823884291 content=" performance" finish=None
++   2.082s chunk  416 worker=6028572823884291 content=" of" finish=None
++   2.087s chunk  417 worker=6028572823884291 content=" the" finish=None
++   2.092s chunk  418 worker=6028572823884291 content=" delivery" finish=None
++   2.097s chunk  419 worker=6028572823884291 content=" team" finish=None
++   2.102s chunk  420 worker=6028572823884291 content=" and" finish=None
++   2.107s chunk  421 worker=6028572823884291 content=" identify" finish=None
++   2.112s chunk  422 worker=6028572823884291 content=" areas" finish=None
++   2.117s chunk  423 worker=6028572823884291 content=" where" finish=None
++   2.121s chunk  424 worker=6028572823884291 content=" improvements" finish=None
++   2.126s chunk  425 worker=6028572823884291 content=" can" finish=None
++   2.132s chunk  426 worker=6028572823884291 content=" be" finish=None
++   2.136s chunk  427 worker=6028572823884291 content=" made" finish=None
++   2.141s chunk  428 worker=6028572823884291 content=".\n\n" finish=None
++   2.146s chunk  429 worker=6028572823884291 content="9" finish=None
++   2.151s chunk  430 worker=6028572823884291 content="." finish=None
++   2.156s chunk  431 worker=6028572823884291 content=" **" finish=None
++   2.161s chunk  432 worker=6028572823884291 content="Feedback" finish=None
++   2.166s chunk  433 worker=6028572823884291 content=" Loop" finish=None
++   2.171s chunk  434 worker=6028572823884291 content="**:" finish=None
++   2.176s chunk  435 worker=6028572823884291 content=" To" finish=None
++   2.181s chunk  436 worker=6028572823884291 content=" continuously" finish=None
++   2.186s chunk  437 worker=6028572823884291 content=" improve" finish=None
++   2.191s chunk  438 worker=6028572823884291 content=" the" finish=None
++   2.196s chunk  439 worker=6028572823884291 content=" tracking" finish=None
++   2.201s chunk  440 worker=6028572823884291 content=" and" finish=None
++   2.206s chunk  441 worker=6028572823884291 content=" management" finish=None
++   2.211s chunk  442 worker=6028572823884291 content=" of" finish=None
++   2.216s chunk  443 worker=6028572823884291 content=" delayed" finish=None
++   2.221s chunk  444 worker=6028572823884291 content=" shipments" finish=None
++   2.225s chunk  445 worker=6028572823884291 content="," finish=None
++   2.230s chunk  446 worker=6028572823884291 content=" carriers" finish=None
++   2.235s chunk  447 worker=6028572823884291 content=" may" finish=None
++   2.240s chunk  448 worker=6028572823884291 content=" incorporate" finish=None
++   2.245s chunk  449 worker=6028572823884291 content=" real" finish=None
++   2.250s chunk  450 worker=6028572823884291 content="-time" finish=None
++   2.255s chunk  451 worker=6028572823884291 content=" tracking" finish=None
++   2.260s chunk  452 worker=6028572823884291 content=" features" finish=None
++   2.265s chunk  453 worker=6028572823884291 content=" into" finish=None
++   2.270s chunk  454 worker=6028572823884291 content=" their" finish=None
++   2.275s chunk  455 worker=6028572823884291 content=" systems" finish=None
++   2.280s chunk  456 worker=6028572823884291 content="." finish=None
++   2.285s chunk  457 worker=6028572823884291 content=" These" finish=None
++   2.290s chunk  458 worker=6028572823884291 content=" features" finish=None
++   2.294s chunk  459 worker=6028572823884291 content=" allow" finish=None
++   2.299s chunk  460 worker=6028572823884291 content=" carriers" finish=None
++   2.304s chunk  461 worker=6028572823884291 content=" to" finish=None
++   2.309s chunk  462 worker=6028572823884291 content=" see" finish=None
++   2.314s chunk  463 worker=6028572823884291 content=" the" finish=None
++   2.319s chunk  464 worker=6028572823884291 content=" current" finish=None
++   2.324s chunk  465 worker=6028572823884291 content=" status" finish=None
++   2.329s chunk  466 worker=6028572823884291 content=" of" finish=None
++   2.334s chunk  467 worker=6028572823884291 content=" each" finish=None
++   2.339s chunk  468 worker=6028572823884291 content=" shipment" finish=None
++   2.343s chunk  469 worker=6028572823884291 content="," finish=None
++   2.348s chunk  470 worker=6028572823884291 content=" including" finish=None
++   2.353s chunk  471 worker=6028572823884291 content=" delays" finish=None
++   2.358s chunk  472 worker=6028572823884291 content="," finish=None
++   2.363s chunk  473 worker=6028572823884291 content=" and" finish=None
++   2.368s chunk  474 worker=6028572823884291 content=" adjust" finish=None
++   2.373s chunk  475 worker=6028572823884291 content=" their" finish=None
++   2.378s chunk  476 worker=6028572823884291 content=" strategies" finish=None
++   2.382s chunk  477 worker=6028572823884291 content=" accordingly" finish=None
++   2.387s chunk  478 worker=6028572823884291 content=".\n\n" finish=None
++   2.392s chunk  479 worker=6028572823884291 content="1" finish=None
++   2.397s chunk  480 worker=6028572823884291 content="0" finish=None
++   2.402s chunk  481 worker=6028572823884291 content="." finish=None
++   2.407s chunk  482 worker=6028572823884291 content=" **" finish=None
++   2.412s chunk  483 worker=6028572823884291 content="Technology" finish=None
++   2.417s chunk  484 worker=6028572823884291 content=" Integration" finish=None
++   2.422s chunk  485 worker=6028572823884291 content="**:" finish=None
++   2.427s chunk  486 worker=6028572823884291 content=" In" finish=None
++   2.431s chunk  487 worker=6028572823884291 content=" many" finish=None
++   2.436s chunk  488 worker=6028572823884291 content=" cases" finish=None
++   2.441s chunk  489 worker=6028572823884291 content="," finish=None
++   2.446s chunk  490 worker=6028572823884291 content=" carriers" finish=None
++   2.451s chunk  491 worker=6028572823884291 content=" integrate" finish=None
++   2.456s chunk  492 worker=6028572823884291 content=" tracking" finish=None
++   2.461s chunk  493 worker=6028572823884291 content=" systems" finish=None
++   2.466s chunk  494 worker=6028572823884291 content=" with" finish=None
++   2.471s chunk  495 worker=6028572823884291 content=" other" finish=None
++   2.476s chunk  496 worker=6028572823884291 content=" logistics" finish=None
++   2.480s chunk  497 worker=6028572823884291 content=" tools" finish=None
++   2.486s chunk  498 worker=6028572823884291 content=" like" finish=None
++   2.490s chunk  499 worker=6028572823884291 content=" inventory" finish=None
++   2.495s chunk  500 worker=6028572823884291 content=" management" finish=None
++   2.500s chunk  501 worker=6028572823884291 content=" software" finish=None
++   2.505s chunk  502 worker=6028572823884291 content="," finish=None
++   2.510s chunk  503 worker=6028572823884291 content=" warehouse" finish=None
++   2.515s chunk  504 worker=6028572823884291 content=" management" finish=None
++   2.520s chunk  505 worker=6028572823884291 content=" systems" finish=None
++   2.525s chunk  506 worker=6028572823884291 content="," finish=None
++   2.530s chunk  507 worker=6028572823884291 content=" and" finish=None
++   2.535s chunk  508 worker=6028572823884291 content=" even" finish=None
++   2.540s chunk  509 worker=6028572823884291 content=" payment" finish=None
++   2.544s chunk  510 worker=6028572823884291 content=" processing" finish=None
++   2.549s chunk  511 worker=6028572823884291 content=" platforms" finish=None
++   2.554s chunk  512 worker=6028572823884291 content="." finish=None
++   2.559s chunk  513 worker=6028572823884291 content=" This" finish=None
++   2.564s chunk  514 worker=6028572823884291 content=" integration" finish=None
++   2.569s chunk  515 worker=6028572823884291 content=" ensures" finish=None
++   2.574s chunk  516 worker=6028572823884291 content=" that" finish=None
++   2.579s chunk  517 worker=6028572823884291 content=" all" finish=None
++   2.584s chunk  518 worker=6028572823884291 content=" stakeholders" finish=None
++   2.589s chunk  519 worker=6028572823884291 content=" have" finish=None
++   2.593s chunk  520 worker=6028572823884291 content=" access" finish=None
++   2.598s chunk  521 worker=6028572823884291 content=" to" finish=None
++   2.603s chunk  522 worker=6028572823884291 content=" accurate" finish=None
++   2.608s chunk  523 worker=6028572823884291 content=" and" finish=None
++   2.613s chunk  524 worker=6028572823884291 content=" up" finish=None
++   2.618s chunk  525 worker=6028572823884291 content="-to" finish=None
++   2.623s chunk  526 worker=6028572823884291 content="-date" finish=None
++   2.628s chunk  527 worker=6028572823884291 content=" information" finish=None
++   2.633s chunk  528 worker=6028572823884291 content=" about" finish=None
++   2.637s chunk  529 worker=6028572823884291 content=" the" finish=None
++   2.643s chunk  530 worker=6028572823884291 content=" status" finish=None
++   2.647s chunk  531 worker=6028572823884291 content=" of" finish=None
++   2.652s chunk  532 worker=6028572823884291 content=" their" finish=None
++   2.657s chunk  533 worker=6028572823884291 content=" shipments" finish=None
++   2.662s chunk  534 worker=6028572823884291 content=".\n\n" finish=None
++   2.667s chunk  535 worker=6028572823884291 content="By" finish=None
++   2.672s chunk  536 worker=6028572823884291 content=" following" finish=None
++   2.677s chunk  537 worker=6028572823884291 content=" these" finish=None
++   2.682s chunk  538 worker=6028572823884291 content=" steps" finish=None
++   2.687s chunk  539 worker=6028572823884291 content="," finish=None
++   2.692s chunk  540 worker=6028572823884291 content=" parcel" finish=None
++   2.696s chunk  541 worker=6028572823884291 content=" carriers" finish=None
++   2.702s chunk  542 worker=6028572823884291 content=" can" finish=None
++   2.707s chunk  543 worker=6028572823884291 content=" effectively" finish=None
++   2.712s chunk  544 worker=6028572823884291 content=" manage" finish=None
++   2.717s chunk  545 worker=6028572823884291 content=" and" finish=None
++   2.722s chunk  546 worker=6028572823884291 content=" respond" finish=None
++   2.727s chunk  547 worker=6028572823884291 content=" to" finish=None
++   2.731s chunk  548 worker=6028572823884291 content=" delayed" finish=None
++   2.736s chunk  549 worker=6028572823884291 content=" shipments" finish=None
++   2.741s chunk  550 worker=6028572823884291 content="," finish=None
++   2.746s chunk  551 worker=6028572823884291 content=" ensuring" finish=None
++   2.751s chunk  552 worker=6028572823884291 content=" that" finish=None
++   2.756s chunk  553 worker=6028572823884291 content=" their" finish=None
++   2.761s chunk  554 worker=6028572823884291 content=" operations" finish=None
++   2.765s chunk  555 worker=6028572823884291 content=" remain" finish=None
++   2.770s chunk  556 worker=6028572823884291 content=" smooth" finish=None
++   2.775s chunk  557 worker=6028572823884291 content=" and" finish=None
++   2.780s chunk  558 worker=6028572823884291 content=" efficient" finish=None
++   2.785s chunk  559 worker=6028572823884291 content="." finish=None
++   2.790s meta  {"id": "chatcmpl-5d4c4acd-d6c3-4351-aa77-7cab1f83d833", "choices": [{"index": 0, "delta": {}, "finish_reason": "stop", "logprobs": null}], "created": 1798382505, "model": "assistant", "object": "chat.completion.chunk", "nvext": {"worker_id": {"prefill_worker_id": 6028572823884291, "decode_worker_id"
++   2.791s meta  {"id": "chatcmpl-5d4c4acd-d6c3-4351-aa77-7cab1f83d833", "choices": [], "created": 1798382505, "model": "assistant", "object": "chat.completion.chunk", "usage": {"prompt_tokens": 44, "completion_tokens": 560, "total_tokens": 604, "prompt_tokens_details": {"cached_tokens": 0}}}
+# status=200 error=None
+SUMMARY {"mode": "off", "status": 200, "error": null, "request_id": "d84b735a-d176-4de5-9e17-80751a60f16c", "n_content_chunks": 559, "expected_tokens": 1500, "finish_reason": "stop", "done_seen": true, "usage": {"prompt_tokens": 44, "completion_tokens": 560, "total_tokens": 604, "prompt_tokens_details": {"cached_tokens": 0}}, "ttft_s": 0.052570343017578125, "total_s": 2.7906439304351807, "workers_in_order": ["6028572823884291"], "longest_gap_s": 0.052570343017578125, "identical_consecutive_chunks": 0}

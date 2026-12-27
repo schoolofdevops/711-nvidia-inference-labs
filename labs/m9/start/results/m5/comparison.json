@@ -1,0 +1,153 @@
+{
+ "origin": "instructor-trace",
+ "path": "one-gpu",
+ "track": "small",
+ "gpu": "NVIDIA L4",
+ "pins_sha": "d7b2429d41851616b356ee5dcd37d84750cb890ad3e594c56f7da173a1f71743",
+ "seed": 42,
+ "started_at": "2026-12-26T08:39:52Z",
+ "a": "vllm",
+ "b": "trtllm",
+ "mix": "a",
+ "rate": 4,
+ "duration_s": 45,
+ "warmup_s": 30,
+ "measure": "itl_ms",
+ "min_diff": 5,
+ "min_samples": 100,
+ "schedule": "abba",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+ "settings_a": {
+  "served_model_name": "assistant",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "port": "8100",
+  "context_limit_tokens": "4096",
+  "gpu_memory_utilization": "0.85"
+ },
+ "settings_b": {
+  "served_model_name": "assistant",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "port": "8200",
+  "context_limit_tokens": "4096",
+  "kv_cache_free_gpu_memory_fraction": "0.85",
+  "max_batch_size": "64",
+  "max_num_tokens": "8192"
+ },
+ "unmatched_settings": [
+  {
+   "setting": "chunked prefill (long prompts split across steps)",
+   "trtllm": "False in the server's own log line",
+   "vllm": "True in the server's own log line",
+   "why": "A long prompt is processed in one piece on one engine and in slices on the other, which changes what a short request waits behind."
+  },
+  {
+   "setting": "memory share for the KV cache",
+   "trtllm": "0.85 of the memory left after the weights (kv_cache_free_gpu_memory_fraction)",
+   "vllm": "0.85 of the whole card (gpu_memory_utilization)",
+   "why": "The same number means a different amount of memory, so the two caches are not the same size."
+  },
+  {
+   "setting": "largest batch the scheduler forms",
+   "trtllm": "64 (max_batch_size, set by the start file)",
+   "vllm": "the engine's own default, not set by the start file",
+   "why": "Under load the number of requests decoded together decides the time between tokens; one engine is capped by us and the other by its default."
+  },
+  {
+   "setting": "CUDA graphs",
+   "trtllm": "captured for small batches only; the log warns that larger batches run without them",
+   "vllm": "captured for the engine's own list of batch sizes",
+   "why": "A batch the graphs do not cover pays launch overhead on every step."
+  }
+ ],
+ "sample_size": 717,
+ "errors": 0,
+ "blocks": [
+  {
+   "block": 1,
+   "engine": "vllm",
+   "role": "a",
+   "restarted": true,
+   "start_s": 88,
+   "seed": 42,
+   "warmup_ttft_ms_median": 24.9482555,
+   "warmup_itl_ms_median": 5.067769567034313,
+   "requests": 180,
+   "errors": 0,
+   "samples": 180,
+   "mean_output_tokens": 94.56666666666666,
+   "median": 5.063280480835486,
+   "ttft_ms_median": 23.723788,
+   "itl_ms_median": 5.063280480835486,
+   "valid": false,
+   "reasons": [
+    "mean output length 94.6 tokens differs from the other engine's 89.2 by 6.1 percent, more than 5 percent"
+   ]
+  },
+  {
+   "block": 2,
+   "engine": "trtllm",
+   "role": "b",
+   "restarted": true,
+   "start_s": 210,
+   "seed": 42,
+   "warmup_ttft_ms_median": 50.332795999999995,
+   "warmup_itl_ms_median": 5.395316382113821,
+   "requests": 179,
+   "errors": 0,
+   "samples": 179,
+   "mean_output_tokens": 84.06703910614524,
+   "median": 5.334710396825396,
+   "ttft_ms_median": 48.543524999999995,
+   "itl_ms_median": 5.334710396825396,
+   "valid": false,
+   "reasons": [
+    "mean output length 84.1 tokens differs from the other engine's 98.0 by 14.3 percent, more than 5 percent"
+   ]
+  },
+  {
+   "block": 3,
+   "engine": "trtllm",
+   "role": "b",
+   "restarted": false,
+   "start_s": 0,
+   "seed": 43,
+   "warmup_ttft_ms_median": null,
+   "warmup_itl_ms_median": null,
+   "requests": 179,
+   "errors": 0,
+   "samples": 179,
+   "mean_output_tokens": 94.26815642458101,
+   "median": 5.408627238095238,
+   "ttft_ms_median": 48.975713999999996,
+   "itl_ms_median": 5.408627238095238,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "block": 4,
+   "engine": "vllm",
+   "role": "a",
+   "restarted": true,
+   "start_s": 98,
+   "seed": 43,
+   "warmup_ttft_ms_median": 26.345672,
+   "warmup_itl_ms_median": 5.094196142857142,
+   "requests": 179,
+   "errors": 0,
+   "samples": 179,
+   "mean_output_tokens": 101.54189944134079,
+   "median": 5.159540817610062,
+   "ttft_ms_median": 24.025281,
+   "itl_ms_median": 5.159540817610062,
+   "valid": false,
+   "reasons": [
+    "mean output length 101.5 tokens differs from the other engine's 89.2 by 13.9 percent, more than 5 percent"
+   ]
+  }
+ ],
+ "verdict": "inconclusive",
+ "verdict_reason": "block 1 (vllm) mean output length 94.6 tokens differs from the other engine's 89.2 by 6.1 percent, more than 5 percent; block 2 (trtllm) mean output length 84.1 tokens differs from the other engine's 98.0 by 14.3 percent, more than 5 percent; block 4 (vllm) mean output length 101.5 tokens differs from the other engine's 89.2 by 13.9 percent, more than 5 percent",
+ "requests_file": "comparison.requests.jsonl",
+ "supplied_from": "prove-a batch, stage m5"
+}

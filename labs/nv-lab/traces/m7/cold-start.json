@@ -1,0 +1,24 @@
+{
+  "pull_s": 210.0,
+  "load_s": 112.2,
+  "warmup_s": 0.18,
+  "total_s": 323.3,
+  "definitions": {
+    "pull_s": "Pulling to Pulled event of the worker pod",
+    "load_s": "worker container startedAt to the model listed at /v1/models",
+    "warmup_s": "the first request after listing, sent to answered",
+    "total_s": "kubectl apply to the first answer"
+  },
+  "graph": "dynamo/k8s/real-worker.yaml",
+  "namespace": "inference",
+  "origin": "instructor-trace",
+  "path": "multi-gpu",
+  "track": "small",
+  "workers": "real",
+  "gpu": "NVIDIA L4",
+  "pins_sha": "0ae4182f62d373a11d6392033d449a556e8061897beb0c62edadaa8753edd2ea",
+  "seed": null,
+  "started_at": "2026-12-27T14:34:07Z",
+  "sample_size": 1,
+  "errors": 0
+}

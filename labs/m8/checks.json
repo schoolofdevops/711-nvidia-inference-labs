@@ -1,0 +1,85 @@
+{
+  "checks": [
+    {
+      "id": "m8-trace",
+      "describe": "the request trace was generated from the two mixes and holds both",
+      "run": "labs/m8/checks/trace.sh",
+      "assert": {
+        "contains": "PASS m8-trace"
+      },
+      "hint": "Run the generator again: uv run --no-project python dynamo/planner/gen_trace.py --seed 711 --out traces/m8/request-trace.jsonl"
+    },
+    {
+      "id": "m8-planner-config",
+      "describe": "planner.yaml puts the planner in latency-target mode, with a budget above the starting size and a reason above every setting",
+      "run": "labs/m8/checks/planner-config.sh",
+      "assert": {
+        "contains": "PASS m8-planner-config"
+      },
+      "hint": "Read the FAIL line. The reasons are comments directly above each setting. Or run scripts/restore.sh m8 --solution."
+    },
+    {
+      "id": "m8-replay-planner",
+      "describe": "the planner replay ran",
+      "run": "labs/m8/checks/replay-planner.sh",
+      "assert": {
+        "contains": "PASS m8-replay-planner"
+      },
+      "hint": "Run the planner replay again with --capture-per-request; a config error names the key the simulator did not accept."
+    },
+    {
+      "id": "m8-replay-pool",
+      "describe": "the fixed pool replay ran on the same trace",
+      "run": "labs/m8/checks/replay-pool.sh",
+      "assert": {
+        "contains": "PASS m8-replay-pool"
+      },
+      "hint": "Run the fixed pool replay again; both replays read traces/m8/request-trace.jsonl."
+    },
+    {
+      "id": "m8-timeline",
+      "describe": "results/m8/planner-timeline.csv has the contract columns",
+      "run": "labs/m8/checks/timeline.sh",
+      "assert": {
+        "contains": "PASS m8-timeline"
+      },
+      "hint": "Run dynamo/planner/report.py again."
+    },
+    {
+      "id": "m8-goodput",
+      "describe": "results/m8/goodput.json holds both runs under both mixes",
+      "run": "labs/m8/checks/goodput.sh",
+      "assert": {
+        "contains": "PASS m8-goodput"
+      },
+      "hint": "Run dynamo/planner/report.py again; it needs both replays."
+    },
+    {
+      "id": "m8-budget-respected",
+      "describe": "the timeline never exceeds the GPU budget in the config",
+      "run": "labs/m8/checks/budget-respected.sh",
+      "assert": {
+        "contains": "PASS m8-budget-respected"
+      },
+      "hint": "The timeline and planner.yaml come from different runs: replay and report again."
+    },
+    {
+      "id": "m8-diagnoses",
+      "describe": "both flawed runs are explained and each names its setting",
+      "run": "labs/m8/checks/diagnoses.sh",
+      "assert": {
+        "contains": "PASS m8-diagnoses"
+      },
+      "hint": "Diff the config.yaml of each flawed run against your planner.yaml: one setting differs in each."
+    },
+    {
+      "id": "m8-decision-dynamo",
+      "describe": "the decision record has a dated Module 8 paragraph with the rejection criterion",
+      "run": "labs/m8/checks/decision-dynamo.sh",
+      "assert": {
+        "contains": "PASS m8-decision-dynamo"
+      },
+      "hint": "Add the Module 8 section as the lab shows, with a Date line and a Rejection criterion line."
+    }
+  ]
+}

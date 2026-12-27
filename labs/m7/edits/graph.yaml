@@ -1,0 +1,37 @@
+# The graph of module 7: a frontend and two mock workers, request migration written out and OFF.
+apiVersion: nvidia.com/v1beta1
+kind: DynamoGraphDeployment
+metadata:
+  name: assistant-graph
+spec:
+  components:
+  - name: Frontend
+    type: frontend
+    runtimeVersionOverride: "1.8.0"
+    replicas: 1
+    podTemplate:
+      spec:
+        containers:
+        - name: main
+          image: nvcr.io/nvidia/ai-dynamo/dynamo-planner@sha256:1f6c827021567426d73c8ce2a78d9dff2b5facd85d110222df20ff159e8015e3
+          env:
+          - name: DYN_MIGRATION_LIMIT
+            value: "0"
+  - name: decode
+    type: decode
+    runtimeVersionOverride: "1.8.0"
+    replicas: 2
+    podTemplate:
+      spec:
+        containers:
+        - name: main
+          image: nvcr.io/nvidia/ai-dynamo/dynamo-planner@sha256:1f6c827021567426d73c8ce2a78d9dff2b5facd85d110222df20ff159e8015e3
+          workingDir: /workspace
+          command: [python3, -m, dynamo.mocker]
+          args:
+          - --model-path
+          - Qwen/Qwen2.5-0.5B-Instruct
+          - --model-name
+          - assistant
+          - --speedup-ratio
+          - "0.25"

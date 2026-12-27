@@ -1,0 +1,72 @@
+{
+  "origin": "simulation",
+  "path": "replay",
+  "track": "none",
+  "workers": "mock",
+  "gpu": "none",
+  "pins_sha": "0ae4182f62d373a11d6392033d449a556e8061897beb0c62edadaa8753edd2ea",
+  "seed": 711,
+  "started_at": "2026-12-27T18:35:54Z",
+  "sample_size": 1151,
+  "errors": 0,
+  "simulated": {
+    "hardware": "l40s",
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "why": "the simulator has no L4 performance data"
+  },
+  "targets": {
+    "ttft_ms": 500.0,
+    "itl_ms": 50.0
+  },
+  "window_s": {
+    "A": 300.0,
+    "B": 300.0
+  },
+  "runs": {
+    "planner": {
+      "gpu_hours": 0.4834,
+      "failed_requests": 0,
+      "by_mix": {
+        "A": {
+          "requests": 581,
+          "met": 569,
+          "failed": 0,
+          "attainment": 0.9793,
+          "goodput_rps": 1.8967
+        },
+        "B": {
+          "requests": 570,
+          "met": 570,
+          "failed": 0,
+          "attainment": 1.0,
+          "goodput_rps": 1.9
+        }
+      },
+      "start_gpus": 2,
+      "scaling_events": 1
+    },
+    "fixed_pool": {
+      "gpu_hours": 0.6777,
+      "failed_requests": 0,
+      "by_mix": {
+        "A": {
+          "requests": 581,
+          "met": 581,
+          "failed": 0,
+          "attainment": 1.0,
+          "goodput_rps": 1.9367
+        },
+        "B": {
+          "requests": 570,
+          "met": 570,
+          "failed": 0,
+          "attainment": 1.0,
+          "goodput_rps": 1.9
+        }
+      },
+      "start_gpus": 4,
+      "scaling_events": 0
+    }
+  },
+  "supplied_from": "prove-b batch, stage m8"
+}

@@ -1,0 +1,39 @@
+NAME                                               READY   BACKEND   AGE
+dynamographdeployment.nvidia.com/assistant-graph   True              11s
+
+NAME                                                                   AVAILABLE   BACKEND   AGE
+dynamocomponentdeployment.nvidia.com/assistant-graph-decode-9f30080c   True                  11s
+dynamocomponentdeployment.nvidia.com/assistant-graph-frontend          True                  11s
+
+NAME                                                                               AGE
+dynamoworkermetadata.nvidia.com/assistant-graph-decode-9f30080c-7cff646d68-5nxtz   8s
+dynamoworkermetadata.nvidia.com/assistant-graph-decode-9f30080c-7cff646d68-8kch7   8s
+NAME                                              READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/assistant-graph-decode-9f30080c   2/2     2            2           11s
+deployment.apps/assistant-graph-frontend          1/1     1            1           11s
+
+NAME                                                         DESIRED   CURRENT   READY   AGE
+replicaset.apps/assistant-graph-decode-9f30080c-7cff646d68   2         2         2       11s
+replicaset.apps/assistant-graph-frontend-78b8c787f5          1         1         1       11s
+
+NAME                                                   READY   STATUS    RESTARTS   AGE
+pod/assistant-graph-decode-9f30080c-7cff646d68-5nxtz   1/1     Running   0          11s
+pod/assistant-graph-decode-9f30080c-7cff646d68-8kch7   1/1     Running   0          11s
+pod/assistant-graph-frontend-78b8c787f5-clm6b          1/1     Running   0          11s
+
+NAME                                      TYPE        CLUSTER-IP     EXTERNAL-IP   PORT(S)    AGE
+service/assistant-graph-decode-9f30080c   ClusterIP   10.43.83.64    <none>        9090/TCP   11s
+service/assistant-graph-frontend          ClusterIP   10.43.160.90   <none>        8000/TCP   11s
+
+NAME                                        ENDPOINTS                         AGE
+endpoints/assistant-graph-decode-9f30080c   10.42.0.52:9090,10.42.0.53:9090   12s
+endpoints/assistant-graph-frontend          10.42.0.51:8000                   12s
+
+NAME                                                   AGE
+serviceaccount/assistant-graph-k8s-service-discovery   12s
+serviceaccount/default                                 86m
+serviceaccount/planner-serviceaccount                  79m
+
+NAME                                                                                  ROLE                                                  AGE
+rolebinding.rbac.authorization.k8s.io/assistant-graph-k8s-service-discovery-binding   Role/assistant-graph-k8s-service-discovery-role       12s
+rolebinding.rbac.authorization.k8s.io/planner-serviceaccount-binding                  ClusterRole/dynamo-platform-dynamo-operator-planner   79m

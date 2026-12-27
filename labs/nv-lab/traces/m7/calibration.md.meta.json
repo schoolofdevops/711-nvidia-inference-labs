@@ -1,0 +1,16 @@
+{
+  "origin": "instructor-trace",
+  "path": "multi-gpu",
+  "pins_sha": "0ae4182f62d373a11d6392033d449a556e8061897beb0c62edadaa8753edd2ea",
+  "gpu": "NVIDIA L4",
+  "seed": null,
+  "started_at": "2026-12-27T14:34:07Z",
+  "sample_size": 1,
+  "errors": 0,
+  "batch": "shared",
+  "stage": "t-m7-cold-start",
+  "image": "nvcr.io/nvidia/ai-dynamo/vllm-runtime@sha256:1f14c8c30c9d67b1d34ffd9df2b56749280c3387614360c5a83105b56788f315",
+  "command": "see calibration.md",
+  "track": "small",
+  "workers": "real"
+}

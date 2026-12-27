@@ -1,0 +1,85 @@
+{
+  "checks": [
+    {
+      "id": "m6-preflight-m6",
+      "describe": "the host is ready for the Dynamo labs on the one-GPU path",
+      "run": "labs/nv-lab/scripts/preflight.sh --path one-gpu --through m6",
+      "assert": {
+        "exit": 0
+      },
+      "hint": "Read the FAIL lines: each names what is missing. The Setup page has the commands that pull the four Dynamo images."
+    },
+    {
+      "id": "m6-frontend-start-file",
+      "describe": "your frontend start file serves port 8300 with file discovery and a router mode written out",
+      "run": "labs/m6/checks/frontend-start-file.sh",
+      "assert": {
+        "contains": "PASS m6-frontend-start-file"
+      },
+      "hint": "Compare dynamo/local/frontend.sh with the file on the lab page: --http-port 8300, --discovery-backend file and --router-mode must all be on the python3 -m dynamo.frontend command. Or run scripts/restore.sh m6 --solution."
+    },
+    {
+      "id": "m6-first-request",
+      "describe": "the first request went through the frontend to a real worker and its hops were saved",
+      "run": "labs/m6/checks/first-request.sh",
+      "assert": {
+        "contains": "PASS m6-first-request"
+      },
+      "hint": "Start the frontend and the vLLM worker, run bash dynamo/local/ask.sh lab-first-1, then bash dynamo/local/hops.sh lab-first-1 --save results/m6."
+    },
+    {
+      "id": "m6-swap-same-client",
+      "describe": "the same client was answered by a TensorRT-LLM worker after the swap, from a different worker",
+      "run": "labs/m6/checks/swap-request.sh",
+      "assert": {
+        "contains": "PASS m6-swap-same-client"
+      },
+      "hint": "Stop the vLLM worker (bash dynamo/local/stop.sh worker), start the TensorRT-LLM worker, and run bash dynamo/local/ask.sh lab-swap-1 again."
+    },
+    {
+      "id": "m6-trace-annotated",
+      "describe": "results/m6/trace.md annotates the first request hop by hop",
+      "run": "labs/m6/checks/trace-annotated.sh",
+      "assert": {
+        "contains": "PASS m6-trace-annotated"
+      },
+      "hint": "Copy the template from the lab page and write a line under every heading from the hops printed by hops.sh."
+    },
+    {
+      "id": "m6-routing",
+      "describe": "results/m6/routing.json holds a prediction written before the run, what was observed, the worker ids and the prefix",
+      "run": "labs/m6/checks/routing.sh",
+      "assert": {
+        "contains": "PASS m6-routing"
+      },
+      "hint": "Run bash dynamo/local/route.sh with --router-mode kv and --predict, and do not edit the file by hand: the FAIL line says what disagrees."
+    },
+    {
+      "id": "m6-routing-control",
+      "describe": "the round-robin control ran on the same prefix and differs from the KV-aware run",
+      "run": "labs/m6/checks/routing-control.sh",
+      "assert": {
+        "contains": "PASS m6-routing-control"
+      },
+      "hint": "Stop everything, start the frontend with --router-mode round-robin and both mock workers, and run route.sh --control --into results/m6/routing.json."
+    },
+    {
+      "id": "m6-decision-dynamo",
+      "describe": "decision/dynamo.md has its front matter, a Module 6 section and the outcome of the prediction",
+      "run": "labs/m6/checks/decision-dynamo.sh",
+      "assert": {
+        "contains": "PASS m6-decision-dynamo"
+      },
+      "hint": "Copy the record from the lab page, then add the Prediction line with the command that follows it."
+    },
+    {
+      "id": "m6-containers-stopped",
+      "describe": "no Dynamo container is left, so the GPU and port 8300 are free for module 7",
+      "run": "labs/m6/checks/containers-stopped.sh",
+      "assert": {
+        "contains": "PASS m6-containers-stopped"
+      },
+      "hint": "Run bash dynamo/local/stop.sh all."
+    }
+  ]
+}

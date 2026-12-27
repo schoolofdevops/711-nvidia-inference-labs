@@ -1,0 +1,35 @@
+# Optional section of module 7: one real vLLM worker (small model) behind a frontend, on the one-GPU path. Needs the GPU exposed to the
+# cluster (Setup page, optional GPU step). The images are the pins of pins.env (DYNAMO_VLLM_IMAGE).
+# The images are pinned by digest, so each component declares its runtime version (DYNAMO_VERSION) in runtimeVersionOverride.
+apiVersion: nvidia.com/v1beta1
+kind: DynamoGraphDeployment
+metadata:
+  name: assistant-real
+spec:
+  components:
+  - name: Frontend
+    type: frontend
+    runtimeVersionOverride: "1.8.0"
+    replicas: 1
+    podTemplate:
+      spec:
+        containers:
+        - name: main
+          image: nvcr.io/nvidia/ai-dynamo/vllm-runtime@sha256:1f14c8c30c9d67b1d34ffd9df2b56749280c3387614360c5a83105b56788f315
+  - name: worker
+    type: worker
+    runtimeVersionOverride: "1.8.0"
+    replicas: 1
+    podTemplate:
+      spec:
+        containers:
+        - name: main
+          image: nvcr.io/nvidia/ai-dynamo/vllm-runtime@sha256:1f14c8c30c9d67b1d34ffd9df2b56749280c3387614360c5a83105b56788f315
+          workingDir: /workspace/examples/backends/vllm
+          command: [python3, -m, dynamo.vllm]
+          args: [--model, Qwen/Qwen2.5-0.5B-Instruct, --served-model-name, assistant, --gpu-memory-utilization, "0.5", --max-model-len, "4096"]
+          resources:
+            limits:
+              nvidia.com/gpu: "1"
+            requests:
+              ephemeral-storage: 2Gi

@@ -1,0 +1,69 @@
+# The ordered blocks of the module 6 lab page, for the batch. Not read by the learner.
+# Each entry names a block of site/docs/m6-*/lab.md by its id (the block=<id> word on the code fence).
+# One shell session runs the whole page from labs/nv-lab. Edit entries (e1 to e3, o-e1, sr-e1, sr-e2) are the files the page asks
+# the learner to create; they come from labs/m6/edits as final content.
+# Three stages: the core path (m6), the live optional section (m6-optional) and the two optional sections that read the supplied
+# traces of the shared batch (m6-optional-shared).
+module: m6
+page: site/docs/m6-nvidia-dynamo-architecture-frontend-router-and-workers/lab.md
+cwd: labs/nv-lab
+session: one-shell
+stages:
+  m6:
+    checks: [labs/m6/checks.json]
+    entries:
+      - { id: h-ens6, kind: harness, do: "ensure: shared cache linked and writable for uid 1000, the small model cached, the four Dynamo images present, no container left", limit_s: 1800 }
+      - { id: hm0, kind: harness, do: "put module 6 at its start, free the GPU and remove earlier results, the record and the discovery folder", run: "scripts/restore.sh m6 && scripts/reset.sh && rm -rf results/m6 decision/dynamo.md dynamo/local/state" }
+      - { id: p1, kind: command }
+      - { id: p2, kind: command }
+      - { id: a1, kind: command }
+      - { id: e1, kind: edit, file: dynamo/local/frontend.sh, from: labs/m6/edits/frontend.sh }
+      - { id: a2, kind: command, limit_s: 300 }
+      - { id: a3, kind: command }
+      - { id: a4, kind: command, limit_s: 900, note: "starts the vLLM worker; waits until it has registered, about 2 minutes" }
+      - { id: a5, kind: command }
+      - { id: a6, kind: command }
+      - { id: a7, kind: command }
+      - { id: a8, kind: command }
+      - { id: e2, kind: edit, file: results/m6/trace.md, from: labs/m6/edits/trace.md }
+      - { id: s1, kind: command, limit_s: 300, note: "waits until the frontend stops listing the model (about 10 seconds) and the GPU is free" }
+      - { id: s2, kind: command, limit_s: 1200, note: "starts the TensorRT-LLM worker; about 3 minutes" }
+      - { id: s3, kind: command }
+      - { id: s4, kind: command }
+      - { id: s5, kind: command }
+      - { id: c1, kind: command }
+      - { id: c2, kind: command, limit_s: 600 }
+      - { id: c3, kind: command }
+      - { id: c4, kind: command }
+      - { id: c5, kind: command }
+      - { id: c6, kind: command }
+      - { id: c7, kind: command, limit_s: 600 }
+      - { id: c8, kind: command }
+      - { id: e3, kind: edit, file: decision/dynamo.md, from: labs/m6/edits/decision-dynamo.md }
+      - { id: c9, kind: command }
+      - { id: c10, kind: command }
+  m6-optional:
+    checks: [labs/m6/checks.json, labs/m6/optional.checks.json#m6-worker-loss]
+    entries:
+      - { id: ho-ens6, kind: harness, do: "ensure: the cache is writable for uid 1000, the planner and frontend images are present, no container left" }
+      - { id: ho0, kind: harness, do: "put module 6 at its solution (the finished frontend file) and free the machine", run: "scripts/restore.sh m6 --solution && scripts/reset.sh && rm -rf dynamo/local/state" }
+      - { id: l1, kind: command }
+      - { id: l2, kind: command, limit_s: 600 }
+      - { id: l3, kind: command, limit_s: 300, note: "25 requests at one a second; worker a is removed after 8 seconds" }
+      - { id: l4, kind: command }
+      - { id: l5, kind: command }
+      - { id: o-e1, kind: edit, file: results/m6/worker-loss.md, from: labs/m6/edits/worker-loss.md }
+      - { id: l6, kind: command }
+  m6-optional-shared:
+    checks: [labs/m6/optional.checks.json#m6-trace-reading]
+    entries:
+      - { id: hs-ens6, kind: harness, do: "ensure: the supplied traces of the shared batch are in traces/m6 (nothing here makes them)", limit_s: 120 }
+      - { id: r1, kind: command }
+      - { id: r2, kind: command }
+      - { id: sr-e1, kind: edit, file: results/m6/trace-reading.md, from: labs/m6/edits/trace-reading.md }
+  m6-optional-split:
+    checks: [labs/m6/optional.checks.json#m6-split-reading]
+    entries:
+      - { id: hd-ens6, kind: harness, do: "ensure: the aggregated and split traces of the shared batch are in traces/m6 (nothing here makes them)", limit_s: 120 }
+      - { id: g1, kind: command }
+      - { id: sr-e2, kind: edit, file: results/m6/split-notes.md, from: labs/m6/edits/split-notes.md }

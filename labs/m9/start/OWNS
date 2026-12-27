@@ -1,0 +1,4 @@
+# The files module 9 owns: restore.sh puts these back at the start (removed) or at the end (the finished copy).
+decision/upgrade-drill.md
+decision/ownership.md
+results/m9

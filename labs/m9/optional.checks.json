@@ -1,0 +1,32 @@
+{
+  "checks": [
+    {
+      "id": "m9-clean-rerun",
+      "describe": "one measurement was rerun from a clean checkout and its result is beside the original",
+      "run": "labs/m9/checks/clean-rerun.sh",
+      "assert": {
+        "contains": "PASS m9-clean-rerun"
+      },
+      "hint": "Rerun one measurement in a second checkout and write results/m9/clean-rerun.json."
+    },
+    {
+      "id": "m9-nim-notes",
+      "skipped_stage": "m9-optional-nim",
+      "describe": "the NIM comparison notes exist (SKIP without an NGC key)",
+      "run": "labs/m9/checks/nim-notes.sh",
+      "assert": {
+        "contains": "PASS m9-nim-notes"
+      },
+      "hint": "Set NGC_API_KEY in your shell by name, run the section, write results/m9/nim-notes.md."
+    },
+    {
+      "id": "m9-version-compatible",
+      "describe": "the version-compatible route was tried and written up",
+      "run": "labs/m9/checks/version-compatible.sh",
+      "assert": {
+        "contains": "PASS m9-version-compatible"
+      },
+      "hint": "Write results/m9/version-compatible.md with what you built, how you served it and what you saw."
+    }
+  ]
+}

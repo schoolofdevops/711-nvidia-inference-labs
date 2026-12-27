@@ -1,0 +1,16 @@
+{
+  "origin": "instructor-trace",
+  "path": "multi-gpu",
+  "pins_sha": "0ae4182f62d373a11d6392033d449a556e8061897beb0c62edadaa8753edd2ea",
+  "gpu": "NVIDIA L4",
+  "seed": 711,
+  "started_at": "2026-12-27T14:16:14Z",
+  "sample_size": 40,
+  "errors": 0,
+  "batch": "shared",
+  "stage": "t-m6-routing",
+  "image": "nvcr.io/nvidia/ai-dynamo/dynamo-frontend@sha256:5076ba9adca051e464ad28778695be124a89fad318d467c9a5aedf67b13385eb",
+  "command": "see calibration.md",
+  "track": "small",
+  "workers": "real"
+}

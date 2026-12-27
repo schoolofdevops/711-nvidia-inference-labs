@@ -1,0 +1,32 @@
+{
+  "checks": [
+    {
+      "id": "m8-itl-vs-tpot",
+      "describe": "one streamed response measured as tpot_ms and itl_ms, with your note",
+      "run": "labs/m8/checks/itl-vs-tpot.sh",
+      "assert": {
+        "contains": "PASS m8-itl-vs-tpot"
+      },
+      "hint": "Start the module 6 frontend and a mock worker, then run stream_itl.py again."
+    },
+    {
+      "id": "m8-tight-ttft",
+      "describe": "the planner replayed against a tighter first-token target",
+      "run": "labs/m8/checks/tight-ttft.sh",
+      "assert": {
+        "contains": "PASS m8-tight-ttft"
+      },
+      "hint": "Replay with --set evaluation.sla.ttft_ms=250 into results/m8/runs/tight, then run report.py with --out results/m8/tight."
+    },
+    {
+      "id": "m8-live-compare",
+      "skipped_stage": "m8-optional-shared",
+      "describe": "the live run compared with the replay (needs the supplied live traces)",
+      "run": "labs/m8/checks/live-compare.sh",
+      "assert": {
+        "contains": "PASS m8-live-compare"
+      },
+      "hint": "The live traces come from the shared batch; until they are in traces/m8 this check skips."
+    }
+  ]
+}

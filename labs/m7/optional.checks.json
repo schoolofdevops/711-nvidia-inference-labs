@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "id": "m7-structured-output-log",
+      "describe": "the structured-output stream was logged across a worker loss",
+      "run": "labs/m7/checks/structured-output-log.sh",
+      "assert": {
+        "contains": "PASS m7-structured-output-log"
+      },
+      "hint": "bash dynamo/k8s/stream.sh structured in one terminal, bash dynamo/k8s/lose-worker.sh structured in another, with the graph in inference."
+    },
+    {
+      "id": "m7-real-worker",
+      "describe": "one real worker on the cluster answered a request",
+      "run": "labs/m7/checks/real-worker.sh",
+      "assert": {
+        "contains": "PASS m7-real-worker"
+      },
+      "hint": "The GPU must be exposed to the cluster (Setup optional step); apply dynamo/k8s/real-worker.yaml and ask through the port-forward."
+    },
+    {
+      "id": "m7-cold-start-reading",
+      "describe": "the supplied cold-start trace splits into pull, load and warm-up",
+      "run": "labs/m7/checks/cold-start-reading.sh",
+      "assert": {
+        "contains": "PASS m7-cold-start-reading"
+      },
+      "hint": "traces/m7/cold-start.json is supplied by the instructor batch."
+    }
+  ]
+}

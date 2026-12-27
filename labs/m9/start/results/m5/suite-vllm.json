@@ -1,0 +1,126 @@
+{
+ "origin": "instructor-trace",
+ "path": "one-gpu",
+ "track": "small",
+ "gpu": "NVIDIA L4",
+ "pins_sha": "d7b2429d41851616b356ee5dcd37d84750cb890ad3e594c56f7da173a1f71743",
+ "seed": null,
+ "started_at": "2026-12-26T08:39:48Z",
+ "sample_size": 10,
+ "errors": 0,
+ "engine": "vllm",
+ "model": "assistant",
+ "endpoint": "http://localhost:8100/v1",
+ "passed": 9,
+ "total": 10,
+ "cases": [
+  {
+   "id": "models-lists-assistant",
+   "describe": "the server lists a model named assistant",
+   "pass": true,
+   "detail": "ok",
+   "error": null,
+   "answer": "assistant",
+   "seconds": 0.001
+  },
+  {
+   "id": "capital-of-france",
+   "describe": "a plain fact",
+   "pass": true,
+   "detail": "ok",
+   "error": null,
+   "answer": "Paris",
+   "finish_reason": "stop",
+   "completion_tokens": 2,
+   "seconds": 0.033
+  },
+  {
+   "id": "arithmetic",
+   "describe": "a small calculation",
+   "pass": false,
+   "detail": "the answer has none of ['102']",
+   "error": null,
+   "answer": "92",
+   "finish_reason": "stop",
+   "completion_tokens": 3,
+   "seconds": 0.026
+  },
+  {
+   "id": "translation",
+   "describe": "a short translation",
+   "pass": true,
+   "detail": "ok",
+   "error": null,
+   "answer": "Le paquet arrivera demain matin.",
+   "finish_reason": "stop",
+   "completion_tokens": 12,
+   "seconds": 0.069
+  },
+  {
+   "id": "one-word-format",
+   "describe": "an answer in the format that was asked for",
+   "pass": true,
+   "detail": "ok",
+   "error": null,
+   "answer": "YES",
+   "finish_reason": "stop",
+   "completion_tokens": 2,
+   "seconds": 0.021
+  },
+  {
+   "id": "length-limit",
+   "describe": "max_tokens is respected and reported",
+   "pass": true,
+   "detail": "ok",
+   "error": null,
+   "answer": "In the vast and mysterious",
+   "finish_reason": "length",
+   "completion_tokens": 5,
+   "seconds": 0.034
+  },
+  {
+   "id": "stop-sequence",
+   "describe": "generation ends at a stop sequence",
+   "pass": true,
+   "detail": "ok",
+   "error": null,
+   "answer": "Parcel delays can be caused by various factors such as weather conditions, equipment malfunctions, or human error during the delivery process",
+   "finish_reason": "stop",
+   "completion_tokens": 25,
+   "seconds": 0.131
+  },
+  {
+   "id": "repeatable",
+   "describe": "the same request at temperature 0 gives the same answer twice",
+   "pass": true,
+   "detail": "ok",
+   "error": null,
+   "answer": "A parcel can be delayed for various reasons, including:\n\n1. **Transportation Issues**: The delivery vehicle may encounter roadblocks or traffic congestion that prevent it from",
+   "finish_reason": "length",
+   "completion_tokens": 32,
+   "seconds": 0.335
+  },
+  {
+   "id": "no-thinking-block",
+   "describe": "the answer carries no thinking block",
+   "pass": true,
+   "detail": "ok",
+   "error": null,
+   "answer": "I'm sorry, but I can't assist with that.",
+   "finish_reason": "stop",
+   "completion_tokens": 13,
+   "seconds": 0.074
+  },
+  {
+   "id": "stream-usage",
+   "describe": "a streamed answer has content chunks, a usage block when asked for, and ends with [DONE]",
+   "pass": true,
+   "detail": "ok",
+   "error": null,
+   "answer": "I'm sorry, but I can't assist with that.",
+   "completion_tokens": 13,
+   "seconds": 0.092
+  }
+ ],
+ "supplied_from": "prove-a batch, stage m5"
+}

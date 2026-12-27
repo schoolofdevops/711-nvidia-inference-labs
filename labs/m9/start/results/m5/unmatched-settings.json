@@ -1,0 +1,26 @@
+[
+ {
+  "setting": "chunked prefill (long prompts split across steps)",
+  "trtllm": "False in the server's own log line",
+  "vllm": "True in the server's own log line",
+  "why": "A long prompt is processed in one piece on one engine and in slices on the other, which changes what a short request waits behind."
+ },
+ {
+  "setting": "memory share for the KV cache",
+  "trtllm": "0.85 of the memory left after the weights (kv_cache_free_gpu_memory_fraction)",
+  "vllm": "0.85 of the whole card (gpu_memory_utilization)",
+  "why": "The same number means a different amount of memory, so the two caches are not the same size."
+ },
+ {
+  "setting": "largest batch the scheduler forms",
+  "trtllm": "64 (max_batch_size, set by the start file)",
+  "vllm": "the engine's own default, not set by the start file",
+  "why": "Under load the number of requests decoded together decides the time between tokens; one engine is capped by us and the other by its default."
+ },
+ {
+  "setting": "CUDA graphs",
+  "trtllm": "captured for small batches only; the log warns that larger batches run without them",
+  "vllm": "captured for the engine's own list of batch sizes",
+  "why": "A batch the graphs do not cover pays launch overhead on every step."
+ }
+]

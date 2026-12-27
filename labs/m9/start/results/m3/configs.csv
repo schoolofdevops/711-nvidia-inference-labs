@@ -1,0 +1,6 @@
+config_id,served_by,instance_kind,instance_count,max_batch_size,max_queue_delay_us,load,throughput_infer_per_s,achieved_batch,p50_ms,p95_ms,p99_ms,sample_size,errors,host_price_per_hour,cost_per_million_ok,verdict
+single-nobatch,triton,cpu,1,8192,0,concurrency 32,35583.40,1.00,0.617,1.213,1.709,538646,0,0.60,0.0047,accepted
+dyn-1x,triton,cpu,1,8192,5000,concurrency 32,1198.55,27.76,6.278,87.057,95.670,17403,0,0.60,,rejected
+dyn-1x-alone,triton,cpu,1,8192,5000,concurrency 1,187.98,1.00,5.308,5.364,5.415,2709,0,0.60,0.8866,accepted
+dyn-2x,triton,cpu,2,8192,5000,concurrency 32,5552.87,32.00,5.740,5.875,5.983,80603,0,0.60,0.0300,accepted
+reference,reference,cpu,1,8192,0,concurrency 32,766.18,1.00,41.960,43.004,44.035,11101,0,0.60,,rejected

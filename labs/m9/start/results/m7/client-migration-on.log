@@ -1,0 +1,1507 @@
+# started 18:26:22 url=http://localhost:8300/v1/chat/completions mode=on max_tokens=1500 structured=False
++   0.105s WORKER-CHANGE now 6124037030487145
++   0.105s chunk    1 worker=6124037030487145 content="');\n" finish=None
++   0.128s chunk    2 worker=6124037030487145 content=" found" finish=None
++   0.151s chunk    3 worker=6124037030487145 content="    \n" finish=None
++   0.174s chunk    4 worker=6124037030487145 content="from" finish=None
++   0.197s chunk    5 worker=6124037030487145 content="_S" finish=None
++   0.220s chunk    6 worker=6124037030487145 content=" other" finish=None
++   0.243s chunk    7 worker=6124037030487145 content="-m" finish=None
++   0.266s chunk    8 worker=6124037030487145 content=" run" finish=None
++   0.289s chunk    9 worker=6124037030487145 content=" call" finish=None
++   0.312s chunk   10 worker=6124037030487145 content="De" finish=None
++   0.335s chunk   11 worker=6124037030487145 content=" %" finish=None
++   0.358s chunk   12 worker=6124037030487145 content="itle" finish=None
++   0.381s chunk   13 worker=6124037030487145 content="    \n" finish=None
++   0.404s chunk   14 worker=6124037030487145 content="');\n" finish=None
++   0.427s chunk   15 worker=6124037030487145 content="lose" finish=None
++   0.450s chunk   16 worker=6124037030487145 content="ole" finish=None
++   0.473s chunk   17 worker=6124037030487145 content="php" finish=None
++   0.495s chunk   18 worker=6124037030487145 content=" own" finish=None
++   0.518s chunk   19 worker=6124037030487145 content=" print" finish=None
++   0.542s chunk   20 worker=6124037030487145 content=" De" finish=None
++   0.564s chunk   21 worker=6124037030487145 content="amespace" finish=None
++   0.587s chunk   22 worker=6124037030487145 content="Data" finish=None
++   0.610s chunk   23 worker=6124037030487145 content=" where" finish=None
++   0.633s chunk   24 worker=6124037030487145 content=" support" finish=None
++   0.656s chunk   25 worker=6124037030487145 content=".L" finish=None
++   0.679s chunk   26 worker=6124037030487145 content="En" finish=None
++   0.702s chunk   27 worker=6124037030487145 content="\tf" finish=None
++   0.725s chunk   28 worker=6124037030487145 content="uring" finish=None
++   0.748s chunk   29 worker=6124037030487145 content=" back" finish=None
++   0.771s chunk   30 worker=6124037030487145 content="clud" finish=None
++   0.794s chunk   31 worker=6124037030487145 content=".log" finish=None
++   0.817s chunk   32 worker=6124037030487145 content="            " finish=None
++   0.840s chunk   33 worker=6124037030487145 content="miss" finish=None
++   0.863s chunk   34 worker=6124037030487145 content="uff" finish=None
++   0.886s chunk   35 worker=6124037030487145 content="ins" finish=None
++   0.909s chunk   36 worker=6124037030487145 content=".B" finish=None
++   0.932s chunk   37 worker=6124037030487145 content=".W" finish=None
++   0.955s chunk   38 worker=6124037030487145 content="_P" finish=None
++   0.978s chunk   39 worker=6124037030487145 content=" current" finish=None
++   1.001s chunk   40 worker=6124037030487145 content="stance" finish=None
++   1.024s chunk   41 worker=6124037030487145 content="PE" finish=None
++   1.047s chunk   42 worker=6124037030487145 content="yn" finish=None
++   1.070s chunk   43 worker=6124037030487145 content=" same" finish=None
++   1.093s chunk   44 worker=6124037030487145 content="gram" finish=None
++   1.116s chunk   45 worker=6124037030487145 content="arr" finish=None
++   1.139s chunk   46 worker=6124037030487145 content=" print" finish=None
++   1.162s chunk   47 worker=6124037030487145 content=" NULL" finish=None
++   1.185s chunk   48 worker=6124037030487145 content=" It" finish=None
++   1.208s chunk   49 worker=6124037030487145 content=" open" finish=None
++   1.231s chunk   50 worker=6124037030487145 content="ues" finish=None
++   1.254s chunk   51 worker=6124037030487145 content="ures" finish=None
++   1.277s chunk   52 worker=6124037030487145 content="raw" finish=None
++   1.300s chunk   53 worker=6124037030487145 content="ache" finish=None
++   1.323s chunk   54 worker=6124037030487145 content=" here" finish=None
++   1.346s chunk   55 worker=6124037030487145 content=" support" finish=None
++   1.369s chunk   56 worker=6124037030487145 content=" comm" finish=None
++   1.392s chunk   57 worker=6124037030487145 content="='" finish=None
++   1.415s chunk   58 worker=6124037030487145 content="_M" finish=None
++   1.438s chunk   59 worker=6124037030487145 content=".w" finish=None
++   1.460s chunk   60 worker=6124037030487145 content="amp" finish=None
++   1.484s chunk   61 worker=6124037030487145 content="rror" finish=None
++   1.507s chunk   62 worker=6124037030487145 content="ement" finish=None
++   1.530s chunk   63 worker=6124037030487145 content="rough" finish=None
++   1.553s chunk   64 worker=6124037030487145 content=" mark" finish=None
++   1.575s chunk   65 worker=6124037030487145 content="ector" finish=None
++   1.598s chunk   66 worker=6124037030487145 content="AN" finish=None
++   1.621s chunk   67 worker=6124037030487145 content="AN" finish=None
++   1.644s chunk   68 worker=6124037030487145 content="ms" finish=None
++   1.667s chunk   69 worker=6124037030487145 content="ful" finish=None
++   1.690s chunk   70 worker=6124037030487145 content="_S" finish=None
++   1.713s chunk   71 worker=6124037030487145 content="olum" finish=None
++   1.736s chunk   72 worker=6124037030487145 content=" cal" finish=None
++   1.759s chunk   73 worker=6124037030487145 content="rol" finish=None
++   1.782s chunk   74 worker=6124037030487145 content=" List" finish=None
++   1.805s chunk   75 worker=6124037030487145 content="ush" finish=None
++   1.828s chunk   76 worker=6124037030487145 content="AS" finish=None
++   1.851s chunk   77 worker=6124037030487145 content="ident" finish=None
++   1.874s chunk   78 worker=6124037030487145 content="\t\n" finish=None
++   1.897s chunk   79 worker=6124037030487145 content="url" finish=None
++   1.920s chunk   80 worker=6124037030487145 content="_M" finish=None
++   1.943s chunk   81 worker=6124037030487145 content="oken" finish=None
++   1.966s chunk   82 worker=6124037030487145 content=" __" finish=None
++   1.989s chunk   83 worker=6124037030487145 content=" free" finish=None
++   2.012s chunk   84 worker=6124037030487145 content="mer" finish=None
++   2.035s chunk   85 worker=6124037030487145 content="sg" finish=None
++   2.058s chunk   86 worker=6124037030487145 content=" Z" finish=None
++   2.081s chunk   87 worker=6124037030487145 content="word" finish=None
++   2.104s chunk   88 worker=6124037030487145 content=" group" finish=None
++   2.127s chunk   89 worker=6124037030487145 content="ience" finish=None
++   2.150s chunk   90 worker=6124037030487145 content="less" finish=None
++   2.173s chunk   91 worker=6124037030487145 content="ience" finish=None
++   2.196s chunk   92 worker=6124037030487145 content="\n\n\n" finish=None
++   2.219s chunk   93 worker=6124037030487145 content="ui" finish=None
++   2.242s chunk   94 worker=6124037030487145 content=" arg" finish=None
++   2.265s chunk   95 worker=6124037030487145 content=" Int" finish=None
++   2.288s chunk   96 worker=6124037030487145 content="_w" finish=None
++   2.311s chunk   97 worker=6124037030487145 content=" play" finish=None
++   2.334s chunk   98 worker=6124037030487145 content="()." finish=None
++   2.357s chunk   99 worker=6124037030487145 content="Date" finish=None
++   2.380s chunk  100 worker=6124037030487145 content="ale" finish=None
++   2.403s chunk  101 worker=6124037030487145 content="thing" finish=None
++   2.426s chunk  102 worker=6124037030487145 content="print" finish=None
++   2.449s chunk  103 worker=6124037030487145 content="uto" finish=None
++   2.472s chunk  104 worker=6124037030487145 content=" ||" finish=None
++   2.495s chunk  105 worker=6124037030487145 content="ann" finish=None
++   2.518s chunk  106 worker=6124037030487145 content="To" finish=None
++   2.541s chunk  107 worker=6124037030487145 content=" place" finish=None
++   2.564s chunk  108 worker=6124037030487145 content="amespace" finish=None
++   2.587s chunk  109 worker=6124037030487145 content=" had" finish=None
++   2.610s chunk  110 worker=6124037030487145 content="\u0430" finish=None
++   2.633s chunk  111 worker=6124037030487145 content="ify" finish=None
++   2.656s chunk  112 worker=6124037030487145 content="-c" finish=None
++   2.679s chunk  113 worker=6124037030487145 content="ian" finish=None
++   2.702s chunk  114 worker=6124037030487145 content="ott" finish=None
++   2.725s chunk  115 worker=6124037030487145 content="')\n" finish=None
++   2.748s chunk  116 worker=6124037030487145 content="search" finish=None
++   2.771s chunk  117 worker=6124037030487145 content="ush" finish=None
++   2.794s chunk  118 worker=6124037030487145 content=" expect" finish=None
++   2.817s chunk  119 worker=6124037030487145 content="ular" finish=None
++   2.840s chunk  120 worker=6124037030487145 content="[]" finish=None
++   2.863s chunk  121 worker=6124037030487145 content="lete" finish=None
++   2.886s chunk  122 worker=6124037030487145 content="ife" finish=None
++   2.909s chunk  123 worker=6124037030487145 content="urs" finish=None
++   2.932s chunk  124 worker=6124037030487145 content="db" finish=None
++   2.955s chunk  125 worker=6124037030487145 content=" includ" finish=None
++   2.978s chunk  126 worker=6124037030487145 content="ott" finish=None
++   3.001s meta  {"id": "chatcmpl-4834c3d8-75c0-48a1-82fa-434615ed0094", "choices": [{"index": 0, "delta": {}, "finish_reason": null, "logprobs": null}], "created": 1798395982, "model": "assistant", "object": "chat.completion.chunk", "nvext": {"worker_id": {"prefill_worker_id": 6124037030487145, "decode_worker_id": 
++   3.024s chunk  127 worker=6124037030487145 content=" \ufffd person" finish=None
++   3.047s chunk  128 worker=6124037030487145 content=".Add" finish=None
++   3.070s chunk  129 worker=6124037030487145 content="[]" finish=None
++   3.093s chunk  130 worker=6124037030487145 content=" });\n" finish=None
++   3.116s chunk  131 worker=6124037030487145 content=" style" finish=None
++   3.139s chunk  132 worker=6124037030487145 content="],\n" finish=None
++   3.162s chunk  133 worker=6124037030487145 content="OM" finish=None
++   3.185s chunk  134 worker=6124037030487145 content="ager" finish=None
++   3.208s chunk  135 worker=6124037030487145 content=" que" finish=None
++   3.231s chunk  136 worker=6124037030487145 content="This" finish=None
++   3.254s chunk  137 worker=6124037030487145 content="elp" finish=None
++   3.277s chunk  138 worker=6124037030487145 content="itt" finish=None
++   3.300s chunk  139 worker=6124037030487145 content=" mov" finish=None
++   3.323s chunk  140 worker=6124037030487145 content="ified" finish=None
++   3.346s chunk  141 worker=6124037030487145 content="itle" finish=None
++   3.369s chunk  142 worker=6124037030487145 content=" ent" finish=None
++   3.392s chunk  143 worker=6124037030487145 content="ann" finish=None
++   3.415s chunk  144 worker=6124037030487145 content=" ap" finish=None
++   3.438s chunk  145 worker=6124037030487145 content=" list" finish=None
++   3.461s chunk  146 worker=6124037030487145 content="_in" finish=None
++   3.484s chunk  147 worker=6124037030487145 content="iss" finish=None
++   3.507s chunk  148 worker=6124037030487145 content="Class" finish=None
++   3.530s chunk  149 worker=6124037030487145 content="ood" finish=None
++   3.553s chunk  150 worker=6124037030487145 content=" each" finish=None
++   3.576s chunk  151 worker=6124037030487145 content="ined" finish=None
++   3.599s chunk  152 worker=6124037030487145 content="(int" finish=None
++   3.622s chunk  153 worker=6124037030487145 content="order" finish=None
++   3.645s chunk  154 worker=6124037030487145 content="()." finish=None
++   3.668s chunk  155 worker=6124037030487145 content=" bl" finish=None
++   3.691s chunk  156 worker=6124037030487145 content="================" finish=None
++   3.714s meta  {"id": "chatcmpl-4834c3d8-75c0-48a1-82fa-434615ed0094", "choices": [{"index": 0, "delta": {}, "finish_reason": null, "logprobs": null}], "created": 1798395982, "model": "assistant", "object": "chat.completion.chunk", "nvext": {"worker_id": {"prefill_worker_id": 6124037030487145, "decode_worker_id": 
++   3.737s chunk  157 worker=6124037030487145 content=" \ufffd_name" finish=None
++   3.760s chunk  158 worker=6124037030487145 content="of" finish=None
++   3.783s chunk  159 worker=6124037030487145 content="rite" finish=None
++   3.806s chunk  160 worker=6124037030487145 content="class" finish=None
++   3.829s chunk  161 worker=6124037030487145 content=" main" finish=None
++   3.852s chunk  162 worker=6124037030487145 content="right" finish=None
++   3.875s chunk  163 worker=6124037030487145 content="itial" finish=None
++   3.898s chunk  164 worker=6124037030487145 content="Man" finish=None
++   3.921s chunk  165 worker=6124037030487145 content="px" finish=None
++   3.944s chunk  166 worker=6124037030487145 content=" Pro" finish=None
++   3.967s chunk  167 worker=6124037030487145 content=" static" finish=None
++   3.990s chunk  168 worker=6124037030487145 content="sole" finish=None
++   4.013s chunk  169 worker=6124037030487145 content=" best" finish=None
++   4.036s chunk  170 worker=6124037030487145 content=" col" finish=None
++   4.059s chunk  171 worker=6124037030487145 content="co" finish=None
++   4.082s chunk  172 worker=6124037030487145 content=" last" finish=None
++   4.105s chunk  173 worker=6124037030487145 content="iness" finish=None
++   4.128s chunk  174 worker=6124037030487145 content="ends" finish=None
++   4.151s chunk  175 worker=6124037030487145 content=" final" finish=None
++   4.174s chunk  176 worker=6124037030487145 content=" report" finish=None
++   4.197s chunk  177 worker=6124037030487145 content="ache" finish=None
++   4.220s chunk  178 worker=6124037030487145 content=" did" finish=None
++   4.243s chunk  179 worker=6124037030487145 content=" day" finish=None
++   4.266s chunk  180 worker=6124037030487145 content="ments" finish=None
++   4.289s chunk  181 worker=6124037030487145 content=" its" finish=None
++   4.312s chunk  182 worker=6124037030487145 content=" her" finish=None
++   4.335s chunk  183 worker=6124037030487145 content="arn" finish=None
++   4.358s chunk  184 worker=6124037030487145 content="\u043e" finish=None
++   4.381s chunk  185 worker=6124037030487145 content="pre" finish=None
++   4.404s chunk  186 worker=6124037030487145 content=" input" finish=None
++   4.427s chunk  187 worker=6124037030487145 content=" test" finish=None
++   4.450s chunk  188 worker=6124037030487145 content="ED" finish=None
++   4.473s chunk  189 worker=6124037030487145 content=" comple" finish=None
++   4.496s chunk  190 worker=6124037030487145 content="td" finish=None
++   4.519s chunk  191 worker=6124037030487145 content=" method" finish=None
++   4.542s chunk  192 worker=6124037030487145 content="ush" finish=None
++   4.565s chunk  193 worker=6124037030487145 content="sub" finish=None
++   4.588s chunk  194 worker=6124037030487145 content="fr" finish=None
++   4.611s chunk  195 worker=6124037030487145 content="';\n" finish=None
++   4.634s chunk  196 worker=6124037030487145 content="atter" finish=None
++   4.657s chunk  197 worker=6124037030487145 content="ough" finish=None
++   4.680s chunk  198 worker=6124037030487145 content="(n" finish=None
++   4.703s chunk  199 worker=6124037030487145 content="itial" finish=None
++   4.726s chunk  200 worker=6124037030487145 content="          " finish=None
++   4.749s chunk  201 worker=6124037030487145 content="ouse" finish=None
++   4.772s chunk  202 worker=6124037030487145 content=" ob" finish=None
++   4.795s chunk  203 worker=6124037030487145 content="anc" finish=None
++   4.818s chunk  204 worker=6124037030487145 content=" sur" finish=None
++   4.841s chunk  205 worker=6124037030487145 content="erty" finish=None
++   4.864s chunk  206 worker=6124037030487145 content="not" finish=None
++   4.887s chunk  207 worker=6124037030487145 content=" pos" finish=None
++   4.910s chunk  208 worker=6124037030487145 content=" NULL" finish=None
++   4.933s chunk  209 worker=6124037030487145 content="itor" finish=None
++   4.956s chunk  210 worker=6124037030487145 content="AG" finish=None
++   4.979s chunk  211 worker=6124037030487145 content="load" finish=None
++   5.002s chunk  212 worker=6124037030487145 content="(s" finish=None
++   5.025s chunk  213 worker=6124037030487145 content="ik" finish=None
++   5.048s chunk  214 worker=6124037030487145 content="reak" finish=None
++   5.071s chunk  215 worker=6124037030487145 content="_A" finish=None
++   5.094s chunk  216 worker=6124037030487145 content="(n" finish=None
++   5.117s chunk  217 worker=6124037030487145 content=" sur" finish=None
++   5.140s chunk  218 worker=6124037030487145 content=" she" finish=None
++   5.163s chunk  219 worker=6124037030487145 content="aj" finish=None
++   5.186s chunk  220 worker=6124037030487145 content="date" finish=None
++   5.209s chunk  221 worker=6124037030487145 content=" sub" finish=None
++   5.232s chunk  222 worker=6124037030487145 content=" good" finish=None
++   5.255s chunk  223 worker=6124037030487145 content="define" finish=None
++   5.278s chunk  224 worker=6124037030487145 content="true" finish=None
++   5.301s chunk  225 worker=6124037030487145 content="Field" finish=None
++   5.324s chunk  226 worker=6124037030487145 content=" cor" finish=None
++   5.347s chunk  227 worker=6124037030487145 content="\tpublic" finish=None
++   5.370s chunk  228 worker=6124037030487145 content=" mon" finish=None
++   5.393s chunk  229 worker=6124037030487145 content="aking" finish=None
++   5.416s chunk  230 worker=6124037030487145 content=" log" finish=None
++   5.439s meta  {"id": "chatcmpl-4834c3d8-75c0-48a1-82fa-434615ed0094", "choices": [{"index": 0, "delta": {}, "finish_reason": null, "logprobs": null}], "created": 1798395982, "model": "assistant", "object": "chat.completion.chunk", "nvext": {"worker_id": {"prefill_worker_id": 6124037030487145, "decode_worker_id": 
++   5.462s chunk  231 worker=6124037030487145 content=" \ufffd right" finish=None
++   5.485s chunk  232 worker=6124037030487145 content="static" finish=None
++   5.508s chunk  233 worker=6124037030487145 content="\u2019t" finish=None
++   5.531s chunk  234 worker=6124037030487145 content="Pro" finish=None
++   5.554s chunk  235 worker=6124037030487145 content="cess" finish=None
++   5.578s chunk  236 worker=6124037030487145 content="indows" finish=None
++   5.601s chunk  237 worker=6124037030487145 content=" say" finish=None
++   5.624s chunk  238 worker=6124037030487145 content="rite" finish=None
++   5.647s chunk  239 worker=6124037030487145 content="ting" finish=None
++   5.670s chunk  240 worker=6124037030487145 content="Form" finish=None
++   5.693s chunk  241 worker=6124037030487145 content="uthor" finish=None
++   5.716s chunk  242 worker=6124037030487145 content=" \u2014" finish=None
++   5.739s chunk  243 worker=6124037030487145 content=" Un" finish=None
++   5.762s chunk  244 worker=6124037030487145 content=" sc" finish=None
++   5.785s chunk  245 worker=6124037030487145 content=" ->" finish=None
++   5.808s chunk  246 worker=6124037030487145 content="):" finish=None
++   5.831s chunk  247 worker=6124037030487145 content="ined" finish=None
++   5.854s chunk  248 worker=6124037030487145 content="AG" finish=None
++   5.877s chunk  249 worker=6124037030487145 content="UT" finish=None
++   5.900s chunk  250 worker=6124037030487145 content="_g" finish=None
++   5.923s chunk  251 worker=6124037030487145 content="urs" finish=None
++   5.946s chunk  252 worker=6124037030487145 content=" see" finish=None
++   5.969s chunk  253 worker=6124037030487145 content=" pass" finish=None
++   5.992s chunk  254 worker=6124037030487145 content="ler" finish=None
++   6.017s chunk  255 worker=6124037030487145 content="itt" finish=None
++   6.040s chunk  256 worker=6124037030487145 content="uto" finish=None
++   6.062s chunk  257 worker=6124037030487145 content=".M" finish=None
++   6.084s chunk  258 worker=6124037030487145 content="query" finish=None
++   6.107s chunk  259 worker=6124037030487145 content="iss" finish=None
++   6.130s chunk  260 worker=6124037030487145 content="DE" finish=None
++   6.153s chunk  261 worker=6124037030487145 content=" like" finish=None
++   6.176s chunk  262 worker=6124037030487145 content="sole" finish=None
++   6.199s chunk  263 worker=6124037030487145 content="rows" finish=None
++   6.222s chunk  264 worker=6124037030487145 content=" next" finish=None
++   6.245s chunk  265 worker=6124037030487145 content="            " finish=None
++   6.268s chunk  266 worker=6124037030487145 content="Field" finish=None
++   6.291s chunk  267 worker=6124037030487145 content="Man" finish=None
++   6.314s chunk  268 worker=6124037030487145 content="uf" finish=None
++   6.338s chunk  269 worker=6124037030487145 content="ek" finish=None
++   6.360s chunk  270 worker=6124037030487145 content=" error" finish=None
++   6.384s chunk  271 worker=6124037030487145 content=" mov" finish=None
++   6.406s chunk  272 worker=6124037030487145 content="ather" finish=None
++   6.429s chunk  273 worker=6124037030487145 content="struct" finish=None
++   6.453s chunk  274 worker=6124037030487145 content=" __" finish=None
++   6.476s chunk  275 worker=6124037030487145 content="du" finish=None
++   6.499s chunk  276 worker=6124037030487145 content="ute" finish=None
++   6.522s chunk  277 worker=6124037030487145 content="},\n" finish=None
++   6.545s chunk  278 worker=6124037030487145 content=" \"\"" finish=None
++   6.568s chunk  279 worker=6124037030487145 content="]," finish=None
++   6.591s chunk  280 worker=6124037030487145 content="br" finish=None
++   6.614s chunk  281 worker=6124037030487145 content=" current" finish=None
++   6.637s chunk  282 worker=6124037030487145 content=" first" finish=None
++   6.660s chunk  283 worker=6124037030487145 content="orld" finish=None
++   6.683s chunk  284 worker=6124037030487145 content="********************************" finish=None
++   6.706s chunk  285 worker=6124037030487145 content="action" finish=None
++   6.729s chunk  286 worker=6124037030487145 content="its" finish=None
++   6.752s chunk  287 worker=6124037030487145 content="rid" finish=None
++   6.775s chunk  288 worker=6124037030487145 content="UT" finish=None
++   6.798s chunk  289 worker=6124037030487145 content="IL" finish=None
++   6.821s chunk  290 worker=6124037030487145 content="Box" finish=None
++   6.844s chunk  291 worker=6124037030487145 content=" ind" finish=None
++   6.867s chunk  292 worker=6124037030487145 content="action" finish=None
++   6.890s chunk  293 worker=6124037030487145 content="AD" finish=None
++   6.913s chunk  294 worker=6124037030487145 content="ason" finish=None
++   6.936s chunk  295 worker=6124037030487145 content=" must" finish=None
++   6.959s chunk  296 worker=6124037030487145 content="icon" finish=None
++   6.982s chunk  297 worker=6124037030487145 content=" most" finish=None
++   7.005s chunk  298 worker=6124037030487145 content="valid" finish=None
++   7.028s chunk  299 worker=6124037030487145 content="ines" finish=None
++   7.051s chunk  300 worker=6124037030487145 content=" sub" finish=None
++   7.074s chunk  301 worker=6124037030487145 content="AM" finish=None
++   7.097s chunk  302 worker=6124037030487145 content="by" finish=None
++   7.120s chunk  303 worker=6124037030487145 content="')\n" finish=None
++   7.143s chunk  304 worker=6124037030487145 content=" message" finish=None
++   7.166s chunk  305 worker=6124037030487145 content=" high" finish=None
++   7.189s chunk  306 worker=6124037030487145 content="uck" finish=None
++   7.212s chunk  307 worker=6124037030487145 content="uc" finish=None
++   7.235s chunk  308 worker=6124037030487145 content=" sign" finish=None
++   7.258s chunk  309 worker=6124037030487145 content="ward" finish=None
++   7.281s chunk  310 worker=6124037030487145 content=" co" finish=None
++   7.304s chunk  311 worker=6124037030487145 content="loat" finish=None
++   7.328s chunk  312 worker=6124037030487145 content="co" finish=None
++   7.351s chunk  313 worker=6124037030487145 content="Image" finish=None
++   7.374s chunk  314 worker=6124037030487145 content=" free" finish=None
++   7.397s chunk  315 worker=6124037030487145 content=".in" finish=None
++   7.420s chunk  316 worker=6124037030487145 content="');\n" finish=None
++   7.443s chunk  317 worker=6124037030487145 content="ollow" finish=None
++   7.466s chunk  318 worker=6124037030487145 content="rint" finish=None
++   7.489s chunk  319 worker=6124037030487145 content=" take" finish=None
++   7.512s chunk  320 worker=6124037030487145 content=" used" finish=None
++   7.535s chunk  321 worker=6124037030487145 content=",\r\n" finish=None
++   7.558s chunk  322 worker=6124037030487145 content=" best" finish=None
++   7.581s chunk  323 worker=6124037030487145 content="ware" finish=None
++   7.604s chunk  324 worker=6124037030487145 content="play" finish=None
++   7.627s chunk  325 worker=6124037030487145 content="LO" finish=None
++   7.650s chunk  326 worker=6124037030487145 content=" must" finish=None
++   7.673s chunk  327 worker=6124037030487145 content="elp" finish=None
++   7.696s chunk  328 worker=6124037030487145 content=" user" finish=None
++   7.719s chunk  329 worker=6124037030487145 content="_N" finish=None
++   7.742s chunk  330 worker=6124037030487145 content=" key" finish=None
++   7.765s chunk  331 worker=6124037030487145 content="ared" finish=None
++   7.788s chunk  332 worker=6124037030487145 content="\t\t\t\t\t\t" finish=None
++   7.811s chunk  333 worker=6124037030487145 content="from" finish=None
++   7.834s chunk  334 worker=6124037030487145 content="itt" finish=None
++   7.857s chunk  335 worker=6124037030487145 content=" day" finish=None
++   7.880s chunk  336 worker=6124037030487145 content="ene" finish=None
++   7.987s WORKER-CHANGE now 6763964997124756
++   7.987s chunk  337 worker=6763964997124756 content="span" finish=None
++   8.010s chunk  338 worker=6763964997124756 content="arch" finish=None
++   8.033s chunk  339 worker=6763964997124756 content="air" finish=None
++   8.057s chunk  340 worker=6763964997124756 content="sum" finish=None
++   8.079s chunk  341 worker=6763964997124756 content=" many" finish=None
++   8.102s chunk  342 worker=6763964997124756 content=" val" finish=None
++   8.125s chunk  343 worker=6763964997124756 content=" such" finish=None
++   8.148s chunk  344 worker=6763964997124756 content="../" finish=None
++   8.171s chunk  345 worker=6763964997124756 content="vert" finish=None
++   8.194s chunk  346 worker=6763964997124756 content=" Con" finish=None
++   8.217s chunk  347 worker=6763964997124756 content=" differ" finish=None
++   8.240s chunk  348 worker=6763964997124756 content=" className" finish=None
++   8.263s chunk  349 worker=6763964997124756 content="als" finish=None
++   8.286s chunk  350 worker=6763964997124756 content=" fr" finish=None
++   8.309s chunk  351 worker=6763964997124756 content="At" finish=None
++   8.332s chunk  352 worker=6763964997124756 content="lease" finish=None
++   8.355s chunk  353 worker=6763964997124756 content="ouble" finish=None
++   8.379s chunk  354 worker=6763964997124756 content=".e" finish=None
++   8.402s chunk  355 worker=6763964997124756 content="image" finish=None
++   8.425s chunk  356 worker=6763964997124756 content="label" finish=None
++   8.448s chunk  357 worker=6763964997124756 content=" App" finish=None
++   8.471s chunk  358 worker=6763964997124756 content="uff" finish=None
++   8.494s chunk  359 worker=6763964997124756 content="aj" finish=None
++   8.517s chunk  360 worker=6763964997124756 content="rg" finish=None
++   8.540s chunk  361 worker=6763964997124756 content=" high" finish=None
++   8.563s chunk  362 worker=6763964997124756 content=" best" finish=None
++   8.586s chunk  363 worker=6763964997124756 content="ollection" finish=None
++   8.609s chunk  364 worker=6763964997124756 content="round" finish=None
++   8.632s chunk  365 worker=6763964997124756 content="opy" finish=None
++   8.655s chunk  366 worker=6763964997124756 content="Info" finish=None
++   8.678s chunk  367 worker=6763964997124756 content=" For" finish=None
++   8.701s chunk  368 worker=6763964997124756 content="mon" finish=None
++   8.724s chunk  369 worker=6763964997124756 content=" current" finish=None
++   8.747s chunk  370 worker=6763964997124756 content=" Re" finish=None
++   8.770s chunk  371 worker=6763964997124756 content=" does" finish=None
++   8.793s chunk  372 worker=6763964997124756 content=" Re" finish=None
++   8.816s chunk  373 worker=6763964997124756 content=" X" finish=None
++   8.839s chunk  374 worker=6763964997124756 content="lient" finish=None
++   8.862s chunk  375 worker=6763964997124756 content=" our" finish=None
++   8.885s chunk  376 worker=6763964997124756 content="UN" finish=None
++   8.909s chunk  377 worker=6763964997124756 content="der" finish=None
++   8.932s chunk  378 worker=6763964997124756 content="DE" finish=None
++   8.955s chunk  379 worker=6763964997124756 content=" )\n" finish=None
++   8.978s chunk  380 worker=6763964997124756 content=".w" finish=None
++   9.001s chunk  381 worker=6763964997124756 content=" person" finish=None
++   9.024s chunk  382 worker=6763964997124756 content="struct" finish=None
++   9.047s chunk  383 worker=6763964997124756 content="Image" finish=None
++   9.070s chunk  384 worker=6763964997124756 content=" cr" finish=None
++   9.093s chunk  385 worker=6763964997124756 content="cent" finish=None
++   9.116s chunk  386 worker=6763964997124756 content=" \u2013" finish=None
++   9.139s chunk  387 worker=6763964997124756 content="Index" finish=None
++   9.162s chunk  388 worker=6763964997124756 content=" /**\n" finish=None
++   9.185s chunk  389 worker=6763964997124756 content="face" finish=None
++   9.208s chunk  390 worker=6763964997124756 content="\"]" finish=None
++   9.231s chunk  391 worker=6763964997124756 content=" does" finish=None
++   9.254s chunk  392 worker=6763964997124756 content=" mem" finish=None
++   9.277s chunk  393 worker=6763964997124756 content="yp" finish=None
++   9.300s chunk  394 worker=6763964997124756 content="FF" finish=None
++   9.323s chunk  395 worker=6763964997124756 content="aph" finish=None
++   9.346s chunk  396 worker=6763964997124756 content=");" finish=None
++   9.370s chunk  397 worker=6763964997124756 content="ative" finish=None
++   9.393s chunk  398 worker=6763964997124756 content="wn" finish=None
++   9.416s chunk  399 worker=6763964997124756 content="itch" finish=None
++   9.439s chunk  400 worker=6763964997124756 content="round" finish=None
++   9.462s chunk  401 worker=6763964997124756 content=".id" finish=None
++   9.485s chunk  402 worker=6763964997124756 content=" \u201c" finish=None
++   9.508s chunk  403 worker=6763964997124756 content="                                   " finish=None
++   9.531s chunk  404 worker=6763964997124756 content=";\r\n\r\n" finish=None
++   9.554s chunk  405 worker=6763964997124756 content="ars" finish=None
++   9.577s chunk  406 worker=6763964997124756 content="-s" finish=None
++   9.600s chunk  407 worker=6763964997124756 content="){\n" finish=None
++   9.623s chunk  408 worker=6763964997124756 content=" contin" finish=None
++   9.646s chunk  409 worker=6763964997124756 content="#define" finish=None
++   9.669s chunk  410 worker=6763964997124756 content="Service" finish=None
++   9.692s chunk  411 worker=6763964997124756 content="ument" finish=None
++   9.715s chunk  412 worker=6763964997124756 content="par" finish=None
++   9.738s chunk  413 worker=6763964997124756 content=" being" finish=None
++   9.761s chunk  414 worker=6763964997124756 content=" et" finish=None
++   9.784s chunk  415 worker=6763964997124756 content="velop" finish=None
++   9.807s chunk  416 worker=6763964997124756 content=" number" finish=None
++   9.831s chunk  417 worker=6763964997124756 content="On" finish=None
++   9.854s chunk  418 worker=6763964997124756 content="),\n" finish=None
++   9.877s chunk  419 worker=6763964997124756 content="State" finish=None
++   9.900s chunk  420 worker=6763964997124756 content="less" finish=None
++   9.923s chunk  421 worker=6763964997124756 content="uch" finish=None
++   9.946s chunk  422 worker=6763964997124756 content=" find" finish=None
++   9.969s chunk  423 worker=6763964997124756 content=" method" finish=None
++   9.992s chunk  424 worker=6763964997124756 content=" than" finish=None
++  10.015s chunk  425 worker=6763964997124756 content="url" finish=None
++  10.038s chunk  426 worker=6763964997124756 content=" includ" finish=None
++  10.061s chunk  427 worker=6763964997124756 content="_B" finish=None
++  10.084s chunk  428 worker=6763964997124756 content=" es" finish=None
++  10.107s chunk  429 worker=6763964997124756 content="uff" finish=None
++  10.130s chunk  430 worker=6763964997124756 content="Data" finish=None
++  10.153s meta  {"id": "chatcmpl-4834c3d8-75c0-48a1-82fa-434615ed0094", "choices": [{"index": 0, "delta": {}, "finish_reason": null, "logprobs": null}], "created": 1798395982, "model": "assistant", "object": "chat.completion.chunk", "nvext": {"worker_id": {"prefill_worker_id": 6763964997124756, "decode_worker_id": 
++  10.176s chunk  431 worker=6763964997124756 content="\ufffdche" finish=None
++  10.199s chunk  432 worker=6763964997124756 content="File" finish=None
++  10.222s chunk  433 worker=6763964997124756 content=" report" finish=None
++  10.245s chunk  434 worker=6763964997124756 content=" fin" finish=None
++  10.269s chunk  435 worker=6763964997124756 content="..." finish=None
++  10.292s chunk  436 worker=6763964997124756 content="AG" finish=None
++  10.315s chunk  437 worker=6763964997124756 content="rint" finish=None
++  10.338s chunk  438 worker=6763964997124756 content=".re" finish=None
++  10.361s chunk  439 worker=6763964997124756 content="                                   " finish=None
++  10.384s chunk  440 worker=6763964997124756 content="lish" finish=None
++  10.407s chunk  441 worker=6763964997124756 content=" two" finish=None
++  10.430s chunk  442 worker=6763964997124756 content=".Form" finish=None
++  10.453s chunk  443 worker=6763964997124756 content="////////////////" finish=None
++  10.476s chunk  444 worker=6763964997124756 content="uck" finish=None
++  10.499s chunk  445 worker=6763964997124756 content="mon" finish=None
++  10.522s chunk  446 worker=6763964997124756 content="input" finish=None
++  10.545s chunk  447 worker=6763964997124756 content="On" finish=None
++  10.569s chunk  448 worker=6763964997124756 content="_D" finish=None
++  10.592s chunk  449 worker=6763964997124756 content="oot" finish=None
++  10.615s chunk  450 worker=6763964997124756 content=" because" finish=None
++  10.638s chunk  451 worker=6763964997124756 content="Ch" finish=None
++  10.661s chunk  452 worker=6763964997124756 content=" two" finish=None
++  10.684s chunk  453 worker=6763964997124756 content="olumn" finish=None
++  10.707s chunk  454 worker=6763964997124756 content=" very" finish=None
++  10.730s chunk  455 worker=6763964997124756 content=" said" finish=None
++  10.753s chunk  456 worker=6763964997124756 content=" before" finish=None
++  10.776s chunk  457 worker=6763964997124756 content=" main" finish=None
++  10.799s meta  {"id": "chatcmpl-4834c3d8-75c0-48a1-82fa-434615ed0094", "choices": [{"index": 0, "delta": {}, "finish_reason": null, "logprobs": null}], "created": 1798395982, "model": "assistant", "object": "chat.completion.chunk", "nvext": {"worker_id": {"prefill_worker_id": 6763964997124756, "decode_worker_id": 
++  10.822s chunk  458 worker=6763964997124756 content="\ufffdrib" finish=None
++  10.845s chunk  459 worker=6763964997124756 content=" try" finish=None
++  10.868s chunk  460 worker=6763964997124756 content=" while" finish=None
++  10.891s chunk  461 worker=6763964997124756 content="},\n" finish=None
++  10.914s chunk  462 worker=6763964997124756 content="play" finish=None
++  10.937s chunk  463 worker=6763964997124756 content="ponent" finish=None
++  10.960s chunk  464 worker=6763964997124756 content=".w" finish=None
++  10.983s chunk  465 worker=6763964997124756 content=" most" finish=None
++  11.007s chunk  466 worker=6763964997124756 content=" good" finish=None
++  11.030s chunk  467 worker=6763964997124756 content="ward" finish=None
++  11.053s chunk  468 worker=6763964997124756 content="erson" finish=None
++  11.076s chunk  469 worker=6763964997124756 content="arget" finish=None
++  11.099s chunk  470 worker=6763964997124756 content="Path" finish=None
++  11.122s chunk  471 worker=6763964997124756 content="ution" finish=None
++  11.145s chunk  472 worker=6763964997124756 content=" Al" finish=None
++  11.168s chunk  473 worker=6763964997124756 content="On" finish=None
++  11.191s chunk  474 worker=6763964997124756 content=" }\r\n" finish=None
++  11.214s chunk  475 worker=6763964997124756 content="ced" finish=None
++  11.237s chunk  476 worker=6763964997124756 content=" sign" finish=None
++  11.260s chunk  477 worker=6763964997124756 content="sole" finish=None
++  11.283s chunk  478 worker=6763964997124756 content=".st" finish=None
++  11.306s chunk  479 worker=6763964997124756 content=" way" finish=None
++  11.329s chunk  480 worker=6763964997124756 content=" static" finish=None
++  11.353s chunk  481 worker=6763964997124756 content="arr" finish=None
++  11.376s chunk  482 worker=6763964997124756 content="_D" finish=None
++  11.399s chunk  483 worker=6763964997124756 content="wo" finish=None
++  11.422s chunk  484 worker=6763964997124756 content=" fl" finish=None
++  11.445s chunk  485 worker=6763964997124756 content=" long" finish=None
++  11.468s chunk  486 worker=6763964997124756 content="ense" finish=None
++  11.491s chunk  487 worker=6763964997124756 content="air" finish=None
++  11.514s chunk  488 worker=6763964997124756 content="orld" finish=None
++  11.537s chunk  489 worker=6763964997124756 content="co" finish=None
++  11.560s chunk  490 worker=6763964997124756 content="raph" finish=None
++  11.584s chunk  491 worker=6763964997124756 content="_type" finish=None
++  11.607s chunk  492 worker=6763964997124756 content=";\r\n\r\n" finish=None
++  11.630s chunk  493 worker=6763964997124756 content="ors" finish=None
++  11.653s chunk  494 worker=6763964997124756 content=" start" finish=None
++  11.676s chunk  495 worker=6763964997124756 content="wn" finish=None
++  11.699s chunk  496 worker=6763964997124756 content="ily" finish=None
++  11.722s chunk  497 worker=6763964997124756 content=" look" finish=None
++  11.745s chunk  498 worker=6763964997124756 content="                                   " finish=None
++  11.768s chunk  499 worker=6763964997124756 content=" model" finish=None
++  11.791s chunk  500 worker=6763964997124756 content="indows" finish=None
++  11.814s chunk  501 worker=6763964997124756 content=" been" finish=None
++  11.837s chunk  502 worker=6763964997124756 content="oun" finish=None
++  11.860s chunk  503 worker=6763964997124756 content="function" finish=None
++  11.883s chunk  504 worker=6763964997124756 content=" ed" finish=None
++  11.906s chunk  505 worker=6763964997124756 content="wo" finish=None
++  11.929s chunk  506 worker=6763964997124756 content="til" finish=None
++  11.952s chunk  507 worker=6763964997124756 content="pany" finish=None
++  11.976s chunk  508 worker=6763964997124756 content="ner" finish=None
++  11.999s chunk  509 worker=6763964997124756 content="ains" finish=None
++  12.022s chunk  510 worker=6763964997124756 content="ature" finish=None
++  12.045s chunk  511 worker=6763964997124756 content=" De" finish=None
++  12.068s chunk  512 worker=6763964997124756 content=" open" finish=None
++  12.091s chunk  513 worker=6763964997124756 content="cause" finish=None
++  12.114s chunk  514 worker=6763964997124756 content=" color" finish=None
++  12.137s chunk  515 worker=6763964997124756 content="ified" finish=None
++  12.160s chunk  516 worker=6763964997124756 content=" array" finish=None
++  12.183s chunk  517 worker=6763964997124756 content="////////" finish=None
++  12.206s chunk  518 worker=6763964997124756 content="enu" finish=None
++  12.229s chunk  519 worker=6763964997124756 content=" child" finish=None
++  12.253s chunk  520 worker=6763964997124756 content="nc" finish=None
++  12.276s chunk  521 worker=6763964997124756 content="ook" finish=None
++  12.299s chunk  522 worker=6763964997124756 content=" Le" finish=None
++  12.322s chunk  523 worker=6763964997124756 content=" col" finish=None
++  12.345s chunk  524 worker=6763964997124756 content=" own" finish=None
++  12.368s chunk  525 worker=6763964997124756 content=" support" finish=None
++  12.391s chunk  526 worker=6763964997124756 content="der" finish=None
++  12.414s chunk  527 worker=6763964997124756 content=" than" finish=None
++  12.437s chunk  528 worker=6763964997124756 content=" Le" finish=None
++  12.460s chunk  529 worker=6763964997124756 content="olog" finish=None
++  12.483s chunk  530 worker=6763964997124756 content="IC" finish=None
++  12.506s chunk  531 worker=6763964997124756 content="ride" finish=None
++  12.529s chunk  532 worker=6763964997124756 content="(n" finish=None
++  12.552s chunk  533 worker=6763964997124756 content=".e" finish=None
++  12.576s chunk  534 worker=6763964997124756 content=" look" finish=None
++  12.599s chunk  535 worker=6763964997124756 content="-d" finish=None
++  12.622s chunk  536 worker=6763964997124756 content="\tc" finish=None
++  12.645s chunk  537 worker=6763964997124756 content="rg" finish=None
++  12.668s chunk  538 worker=6763964997124756 content=" http" finish=None
++  12.691s chunk  539 worker=6763964997124756 content="code" finish=None
++  12.714s chunk  540 worker=6763964997124756 content="):" finish=None
++  12.737s chunk  541 worker=6763964997124756 content="_in" finish=None
++  12.760s chunk  542 worker=6763964997124756 content="());\n" finish=None
++  12.783s chunk  543 worker=6763964997124756 content="Text" finish=None
++  12.807s chunk  544 worker=6763964997124756 content=" current" finish=None
++  12.830s chunk  545 worker=6763964997124756 content=" break" finish=None
++  12.853s chunk  546 worker=6763964997124756 content="alth" finish=None
++  12.876s chunk  547 worker=6763964997124756 content="Data" finish=None
++  12.899s chunk  548 worker=6763964997124756 content=" rem" finish=None
++  12.922s chunk  549 worker=6763964997124756 content="ues" finish=None
++  12.945s chunk  550 worker=6763964997124756 content=" cons" finish=None
++  12.968s chunk  551 worker=6763964997124756 content=" am" finish=None
++  12.991s chunk  552 worker=6763964997124756 content="yn" finish=None
++  13.014s chunk  553 worker=6763964997124756 content=" call" finish=None
++  13.037s chunk  554 worker=6763964997124756 content="><" finish=None
++  13.060s chunk  555 worker=6763964997124756 content=" way" finish=None
++  13.083s chunk  556 worker=6763964997124756 content=".Add" finish=None
++  13.107s chunk  557 worker=6763964997124756 content="ule" finish=None
++  13.130s chunk  558 worker=6763964997124756 content="By" finish=None
++  13.153s chunk  559 worker=6763964997124756 content=" open" finish=None
++  13.176s chunk  560 worker=6763964997124756 content="work" finish=None
++  13.199s chunk  561 worker=6763964997124756 content="Exception" finish=None
++  13.222s chunk  562 worker=6763964997124756 content=" style" finish=None
++  13.245s chunk  563 worker=6763964997124756 content="ner" finish=None
++  13.268s chunk  564 worker=6763964997124756 content="let" finish=None
++  13.291s chunk  565 worker=6763964997124756 content="Im" finish=None
++  13.314s chunk  566 worker=6763964997124756 content="ier" finish=None
++  13.337s chunk  567 worker=6763964997124756 content=" people" finish=None
++  13.360s chunk  568 worker=6763964997124756 content="uring" finish=None
++  13.384s chunk  569 worker=6763964997124756 content="of" finish=None
++  13.407s chunk  570 worker=6763964997124756 content="package" finish=None
++  13.430s chunk  571 worker=6763964997124756 content="ypes" finish=None
++  13.453s chunk  572 worker=6763964997124756 content="arr" finish=None
++  13.476s chunk  573 worker=6763964997124756 content=" sup" finish=None
++  13.499s chunk  574 worker=6763964997124756 content="lock" finish=None
++  13.522s chunk  575 worker=6763964997124756 content=" col" finish=None
++  13.545s chunk  576 worker=6763964997124756 content=".\"" finish=None
++  13.568s chunk  577 worker=6763964997124756 content="als" finish=None
++  13.591s chunk  578 worker=6763964997124756 content=" ter" finish=None
++  13.614s chunk  579 worker=6763964997124756 content=" say" finish=None
++  13.638s chunk  580 worker=6763964997124756 content="_S" finish=None
++  13.661s chunk  581 worker=6763964997124756 content="...." finish=None
++  13.684s chunk  582 worker=6763964997124756 content=" into" finish=None
++  13.707s chunk  583 worker=6763964997124756 content="                 " finish=None
++  13.730s chunk  584 worker=6763964997124756 content=" think" finish=None
++  13.753s chunk  585 worker=6763964997124756 content=" echo" finish=None
++  13.776s chunk  586 worker=6763964997124756 content="vice" finish=None
++  13.799s chunk  587 worker=6763964997124756 content="Button" finish=None
++  13.822s chunk  588 worker=6763964997124756 content="-c" finish=None
++  13.845s chunk  589 worker=6763964997124756 content=" day" finish=None
++  13.868s chunk  590 worker=6763964997124756 content=" inst" finish=None
++  13.892s chunk  591 worker=6763964997124756 content="ified" finish=None
++  13.915s chunk  592 worker=6763964997124756 content=" while" finish=None
++  13.938s chunk  593 worker=6763964997124756 content="ps" finish=None
++  13.961s chunk  594 worker=6763964997124756 content=" This" finish=None
++  13.984s chunk  595 worker=6763964997124756 content="mon" finish=None
++  14.007s chunk  596 worker=6763964997124756 content=" We" finish=None
++  14.030s chunk  597 worker=6763964997124756 content=">\r\n" finish=None
++  14.053s chunk  598 worker=6763964997124756 content="ULL" finish=None
++  14.076s chunk  599 worker=6763964997124756 content=";\r\n\r\n" finish=None
++  14.099s chunk  600 worker=6763964997124756 content=".\"" finish=None
++  14.122s chunk  601 worker=6763964997124756 content=" att" finish=None
++  14.145s chunk  602 worker=6763964997124756 content="ople" finish=None
++  14.169s chunk  603 worker=6763964997124756 content=" game" finish=None
++  14.192s chunk  604 worker=6763964997124756 content=" std" finish=None
++  14.215s chunk  605 worker=6763964997124756 content="itle" finish=None
++  14.238s chunk  606 worker=6763964997124756 content=" med" finish=None
++  14.261s chunk  607 worker=6763964997124756 content="function" finish=None
++  14.284s chunk  608 worker=6763964997124756 content="uthor" finish=None
++  14.307s chunk  609 worker=6763964997124756 content="ational" finish=None
++  14.330s chunk  610 worker=6763964997124756 content="Request" finish=None
++  14.353s chunk  611 worker=6763964997124756 content="--------------------------------" finish=None
++  14.376s chunk  612 worker=6763964997124756 content="(this" finish=None
++  14.400s chunk  613 worker=6763964997124756 content="ask" finish=None
++  14.423s chunk  614 worker=6763964997124756 content="arget" finish=None
++  14.446s chunk  615 worker=6763964997124756 content="reak" finish=None
++  14.469s chunk  616 worker=6763964997124756 content="cess" finish=None
++  14.492s chunk  617 worker=6763964997124756 content=" other" finish=None
++  14.515s chunk  618 worker=6763964997124756 content="her" finish=None
++  14.538s chunk  619 worker=6763964997124756 content="wn" finish=None
++  14.561s chunk  620 worker=6763964997124756 content=" *\n" finish=None
++  14.584s chunk  621 worker=6763964997124756 content="plate" finish=None
++  14.608s chunk  622 worker=6763964997124756 content="    \n" finish=None
++  14.631s chunk  623 worker=6763964997124756 content="time" finish=None
++  14.654s chunk  624 worker=6763964997124756 content=" object" finish=None
++  14.677s chunk  625 worker=6763964997124756 content="Node" finish=None
++  14.700s chunk  626 worker=6763964997124756 content="pace" finish=None
++  14.723s chunk  627 worker=6763964997124756 content=" sign" finish=None
++  14.746s chunk  628 worker=6763964997124756 content="image" finish=None
++  14.769s chunk  629 worker=6763964997124756 content=" He" finish=None
++  14.792s chunk  630 worker=6763964997124756 content=" spec" finish=None
++  14.815s chunk  631 worker=6763964997124756 content="-d" finish=None
++  14.838s chunk  632 worker=6763964997124756 content="very" finish=None
++  14.861s chunk  633 worker=6763964997124756 content="olum" finish=None
++  14.885s chunk  634 worker=6763964997124756 content=" di" finish=None
++  14.908s chunk  635 worker=6763964997124756 content="erty" finish=None
++  14.931s chunk  636 worker=6763964997124756 content=" On" finish=None
++  14.954s chunk  637 worker=6763964997124756 content=" inv" finish=None
++  14.977s chunk  638 worker=6763964997124756 content="cess" finish=None
++  15.000s chunk  639 worker=6763964997124756 content=".\"" finish=None
++  15.024s chunk  640 worker=6763964997124756 content="Info" finish=None
++  15.047s chunk  641 worker=6763964997124756 content=" group" finish=None
++  15.070s chunk  642 worker=6763964997124756 content=" comm" finish=None
++  15.094s chunk  643 worker=6763964997124756 content="ven" finish=None
++  15.116s chunk  644 worker=6763964997124756 content=" ob" finish=None
++  15.139s chunk  645 worker=6763964997124756 content="bs" finish=None
++  15.163s chunk  646 worker=6763964997124756 content=" fr" finish=None
++  15.185s chunk  647 worker=6763964997124756 content="Button" finish=None
++  15.208s chunk  648 worker=6763964997124756 content="mary" finish=None
++  15.231s chunk  649 worker=6763964997124756 content="uf" finish=None
++  15.254s chunk  650 worker=6763964997124756 content=" system" finish=None
++  15.277s chunk  651 worker=6763964997124756 content="Model" finish=None
++  15.300s chunk  652 worker=6763964997124756 content=" only" finish=None
++  15.323s chunk  653 worker=6763964997124756 content="\t\t\t\t\t" finish=None
++  15.347s chunk  654 worker=6763964997124756 content="cription" finish=None
++  15.370s chunk  655 worker=6763964997124756 content=" ass" finish=None
++  15.393s chunk  656 worker=6763964997124756 content=" et" finish=None
++  15.416s chunk  657 worker=6763964997124756 content="ient" finish=None
++  15.439s chunk  658 worker=6763964997124756 content="ession" finish=None
++  15.462s chunk  659 worker=6763964997124756 content="\"]" finish=None
++  15.485s chunk  660 worker=6763964997124756 content="ayer" finish=None
++  15.508s chunk  661 worker=6763964997124756 content="Int" finish=None
++  15.531s chunk  662 worker=6763964997124756 content=" what" finish=None
++  15.555s chunk  663 worker=6763964997124756 content=" down" finish=None
++  15.578s chunk  664 worker=6763964997124756 content=" De" finish=None
++  15.601s chunk  665 worker=6763964997124756 content="ession" finish=None
++  15.624s chunk  666 worker=6763964997124756 content="ager" finish=None
++  15.647s chunk  667 worker=6763964997124756 content="ins" finish=None
++  15.670s chunk  668 worker=6763964997124756 content=" href" finish=None
++  15.693s chunk  669 worker=6763964997124756 content="Object" finish=None
++  15.716s chunk  670 worker=6763964997124756 content=" test" finish=None
++  15.740s chunk  671 worker=6763964997124756 content="-c" finish=None
++  15.763s chunk  672 worker=6763964997124756 content=" pe" finish=None
++  15.786s chunk  673 worker=6763964997124756 content="ats" finish=None
++  15.809s chunk  674 worker=6763964997124756 content="ender" finish=None
++  15.832s chunk  675 worker=6763964997124756 content="Key" finish=None
++  15.855s chunk  676 worker=6763964997124756 content=" /*" finish=None
++  15.878s chunk  677 worker=6763964997124756 content="ature" finish=None
++  15.902s chunk  678 worker=6763964997124756 content=" years" finish=None
++  15.925s chunk  679 worker=6763964997124756 content="\u2019t" finish=None
++  15.948s chunk  680 worker=6763964997124756 content="(s" finish=None
++  15.971s chunk  681 worker=6763964997124756 content=" import" finish=None
++  15.994s chunk  682 worker=6763964997124756 content=" object" finish=None
++  16.017s chunk  683 worker=6763964997124756 content=" ass" finish=None
++  16.040s chunk  684 worker=6763964997124756 content="User" finish=None
++  16.063s chunk  685 worker=6763964997124756 content=" mem" finish=None
++  16.086s chunk  686 worker=6763964997124756 content=" cons" finish=None
++  16.109s chunk  687 worker=6763964997124756 content=" made" finish=None
++  16.132s chunk  688 worker=6763964997124756 content="Man" finish=None
++  16.156s chunk  689 worker=6763964997124756 content="right" finish=None
++  16.179s chunk  690 worker=6763964997124756 content=" Pl" finish=None
++  16.202s chunk  691 worker=6763964997124756 content=" exp" finish=None
++  16.225s chunk  692 worker=6763964997124756 content="type" finish=None
++  16.248s chunk  693 worker=6763964997124756 content="ann" finish=None
++  16.271s chunk  694 worker=6763964997124756 content=" You" finish=None
++  16.294s chunk  695 worker=6763964997124756 content="Get" finish=None
++  16.317s chunk  696 worker=6763964997124756 content=" cor" finish=None
++  16.340s chunk  697 worker=6763964997124756 content=" our" finish=None
++  16.364s chunk  698 worker=6763964997124756 content=" ed" finish=None
++  16.387s chunk  699 worker=6763964997124756 content="();\r\n" finish=None
++  16.410s chunk  700 worker=6763964997124756 content=" ///" finish=None
++  16.433s chunk  701 worker=6763964997124756 content="oun" finish=None
++  16.456s chunk  702 worker=6763964997124756 content=" We" finish=None
++  16.479s chunk  703 worker=6763964997124756 content="lete" finish=None
++  16.502s chunk  704 worker=6763964997124756 content=" stud" finish=None
++  16.525s chunk  705 worker=6763964997124756 content="ared" finish=None
++  16.548s chunk  706 worker=6763964997124756 content="                               " finish=None
++  16.572s chunk  707 worker=6763964997124756 content="User" finish=None
++  16.595s chunk  708 worker=6763964997124756 content=" key" finish=None
++  16.618s chunk  709 worker=6763964997124756 content="';\n" finish=None
++  16.641s chunk  710 worker=6763964997124756 content="_M" finish=None
++  16.664s chunk  711 worker=6763964997124756 content="load" finish=None
++  16.687s chunk  712 worker=6763964997124756 content="other" finish=None
++  16.710s chunk  713 worker=6763964997124756 content="*/" finish=None
++  16.733s chunk  714 worker=6763964997124756 content=" long" finish=None
++  16.756s chunk  715 worker=6763964997124756 content=" Pro" finish=None
++  16.779s chunk  716 worker=6763964997124756 content="sum" finish=None
++  16.803s chunk  717 worker=6763964997124756 content="label" finish=None
++  16.826s chunk  718 worker=6763964997124756 content=" ((" finish=None
++  16.849s chunk  719 worker=6763964997124756 content=" Con" finish=None
++  16.872s chunk  720 worker=6763964997124756 content="IL" finish=None
++  16.895s chunk  721 worker=6763964997124756 content=" mark" finish=None
++  16.918s chunk  722 worker=6763964997124756 content=" pe" finish=None
++  16.941s chunk  723 worker=6763964997124756 content=" Se" finish=None
++  16.965s chunk  724 worker=6763964997124756 content="ache" finish=None
++  16.988s chunk  725 worker=6763964997124756 content="ole" finish=None
++  17.011s chunk  726 worker=6763964997124756 content=" ser" finish=None
++  17.034s chunk  727 worker=6763964997124756 content=" year" finish=None
++  17.057s chunk  728 worker=6763964997124756 content=" Con" finish=None
++  17.080s chunk  729 worker=6763964997124756 content=" sup" finish=None
++  17.103s chunk  730 worker=6763964997124756 content="ider" finish=None
++  17.127s chunk  731 worker=6763964997124756 content="ices" finish=None
++  17.150s chunk  732 worker=6763964997124756 content="mon" finish=None
++  17.173s chunk  733 worker=6763964997124756 content="ized" finish=None
++  17.196s chunk  734 worker=6763964997124756 content="arent" finish=None
++  17.219s chunk  735 worker=6763964997124756 content=".re" finish=None
++  17.242s chunk  736 worker=6763964997124756 content="html" finish=None
++  17.265s chunk  737 worker=6763964997124756 content="load" finish=None
++  17.288s chunk  738 worker=6763964997124756 content=".Drawing" finish=None
++  17.311s chunk  739 worker=6763964997124756 content="uss" finish=None
++  17.334s chunk  740 worker=6763964997124756 content="message" finish=None
++  17.358s chunk  741 worker=6763964997124756 content="be" finish=None
++  17.381s chunk  742 worker=6763964997124756 content="uild" finish=None
++  17.404s chunk  743 worker=6763964997124756 content="\tc" finish=None
++  17.427s chunk  744 worker=6763964997124756 content=" order" finish=None
++  17.450s chunk  745 worker=6763964997124756 content=" fin" finish=None
++  17.473s chunk  746 worker=6763964997124756 content="atus" finish=None
++  17.496s chunk  747 worker=6763964997124756 content="of" finish=None
++  17.519s chunk  748 worker=6763964997124756 content=" jav" finish=None
++  17.543s chunk  749 worker=6763964997124756 content="ower" finish=None
++  17.566s chunk  750 worker=6763964997124756 content="function" finish=None
++  17.589s chunk  751 worker=6763964997124756 content="Size" finish=None
++  17.612s chunk  752 worker=6763964997124756 content="cript" finish=None
++  17.635s chunk  753 worker=6763964997124756 content=" same" finish=None
++  17.658s chunk  754 worker=6763964997124756 content="roid" finish=None
++  17.681s chunk  755 worker=6763964997124756 content="img" finish=None
++  17.704s chunk  756 worker=6763964997124756 content="OL" finish=None
++  17.727s chunk  757 worker=6763964997124756 content=" many" finish=None
++  17.751s chunk  758 worker=6763964997124756 content=".log" finish=None
++  17.774s chunk  759 worker=6763964997124756 content=" hand" finish=None
++  17.797s chunk  760 worker=6763964997124756 content="ats" finish=None
++  17.820s chunk  761 worker=6763964997124756 content=" again" finish=None
++  17.843s chunk  762 worker=6763964997124756 content="(\n" finish=None
++  17.866s chunk  763 worker=6763964997124756 content=":\n\n" finish=None
++  17.890s chunk  764 worker=6763964997124756 content=" action" finish=None
++  17.913s chunk  765 worker=6763964997124756 content=");" finish=None
++  17.936s chunk  766 worker=6763964997124756 content="ces" finish=None
++  17.959s chunk  767 worker=6763964997124756 content=".id" finish=None
++  17.982s chunk  768 worker=6763964997124756 content=" bu" finish=None
++  18.005s chunk  769 worker=6763964997124756 content=" count" finish=None
++  18.028s chunk  770 worker=6763964997124756 content="ually" finish=None
++  18.051s chunk  771 worker=6763964997124756 content="ution" finish=None
++  18.075s chunk  772 worker=6763964997124756 content=" tem" finish=None
++  18.098s chunk  773 worker=6763964997124756 content=" __" finish=None
++  18.121s chunk  774 worker=6763964997124756 content="ale" finish=None
++  18.144s chunk  775 worker=6763964997124756 content=" )\n" finish=None
++  18.167s chunk  776 worker=6763964997124756 content="ocument" finish=None
++  18.190s chunk  777 worker=6763964997124756 content="\tpublic" finish=None
++  18.213s chunk  778 worker=6763964997124756 content="ased" finish=None
++  18.237s chunk  779 worker=6763964997124756 content=" cons" finish=None
++  18.260s chunk  780 worker=6763964997124756 content="ann" finish=None
++  18.283s chunk  781 worker=6763964997124756 content="date" finish=None
++  18.306s chunk  782 worker=6763964997124756 content=" acc" finish=None
++  18.329s chunk  783 worker=6763964997124756 content="()," finish=None
++  18.352s chunk  784 worker=6763964997124756 content="Com" finish=None
++  18.375s chunk  785 worker=6763964997124756 content="trib" finish=None
++  18.398s chunk  786 worker=6763964997124756 content=" start" finish=None
++  18.422s chunk  787 worker=6763964997124756 content="press" finish=None
++  18.445s chunk  788 worker=6763964997124756 content=" into" finish=None
++  18.468s chunk  789 worker=6763964997124756 content=" mon" finish=None
++  18.491s chunk  790 worker=6763964997124756 content=" mark" finish=None
++  18.514s chunk  791 worker=6763964997124756 content="ner" finish=None
++  18.537s chunk  792 worker=6763964997124756 content="roid" finish=None
++  18.560s chunk  793 worker=6763964997124756 content="\"]" finish=None
++  18.583s meta  {"id": "chatcmpl-4834c3d8-75c0-48a1-82fa-434615ed0094", "choices": [{"index": 0, "delta": {}, "finish_reason": null, "logprobs": null}], "created": 1798395982, "model": "assistant", "object": "chat.completion.chunk", "nvext": {"worker_id": {"prefill_worker_id": 6763964997124756, "decode_worker_id": 
++  18.607s chunk  794 worker=6763964997124756 content="\ufffd()." finish=None
++  18.630s chunk  795 worker=6763964997124756 content="Tr" finish=None
++  18.653s chunk  796 worker=6763964997124756 content="                 " finish=None
++  18.676s chunk  797 worker=6763964997124756 content=" pe" finish=None
++  18.699s chunk  798 worker=6763964997124756 content="ush" finish=None
++  18.722s chunk  799 worker=6763964997124756 content="print" finish=None
++  18.745s chunk  800 worker=6763964997124756 content="reat" finish=None
++  18.768s chunk  801 worker=6763964997124756 content=" think" finish=None
++  18.791s chunk  802 worker=6763964997124756 content="til" finish=None
++  18.815s chunk  803 worker=6763964997124756 content=" (!" finish=None
++  18.838s chunk  804 worker=6763964997124756 content="ages" finish=None
++  18.861s chunk  805 worker=6763964997124756 content=" sup" finish=None
++  18.884s chunk  806 worker=6763964997124756 content="Element" finish=None
++  18.907s chunk  807 worker=6763964997124756 content=" sex" finish=None
++  18.930s chunk  808 worker=6763964997124756 content="cess" finish=None
++  18.953s chunk  809 worker=6763964997124756 content=" %" finish=None
++  18.977s chunk  810 worker=6763964997124756 content=" could" finish=None
++  19.000s chunk  811 worker=6763964997124756 content=" need" finish=None
++  19.023s chunk  812 worker=6763964997124756 content="lication" finish=None
++  19.046s chunk  813 worker=6763964997124756 content="\u3002" finish=None
++  19.069s chunk  814 worker=6763964997124756 content="IG" finish=None
++  19.092s chunk  815 worker=6763964997124756 content=" Q" finish=None
++  19.116s chunk  816 worker=6763964997124756 content="ience" finish=None
++  19.139s chunk  817 worker=6763964997124756 content=" ob" finish=None
++  19.162s chunk  818 worker=6763964997124756 content=" att" finish=None
++  19.185s chunk  819 worker=6763964997124756 content=" sl" finish=None
++  19.208s chunk  820 worker=6763964997124756 content="ool" finish=None
++  19.231s chunk  821 worker=6763964997124756 content=" open" finish=None
++  19.254s chunk  822 worker=6763964997124756 content="work" finish=None
++  19.277s chunk  823 worker=6763964997124756 content=" may" finish=None
++  19.301s chunk  824 worker=6763964997124756 content="vice" finish=None
++  19.324s chunk  825 worker=6763964997124756 content=" es" finish=None
++  19.347s chunk  826 worker=6763964997124756 content=" event" finish=None
++  19.370s chunk  827 worker=6763964997124756 content=" most" finish=None
++  19.393s chunk  828 worker=6763964997124756 content=" expect" finish=None
++  19.416s chunk  829 worker=6763964997124756 content=" sk" finish=None
++  19.440s chunk  830 worker=6763964997124756 content="(i" finish=None
++  19.463s chunk  831 worker=6763964997124756 content=" let" finish=None
++  19.486s chunk  832 worker=6763964997124756 content="ful" finish=None
++  19.509s chunk  833 worker=6763964997124756 content=" static" finish=None
++  19.532s chunk  834 worker=6763964997124756 content=" point" finish=None
++  19.555s chunk  835 worker=6763964997124756 content="amespace" finish=None
++  19.579s chunk  836 worker=6763964997124756 content="En" finish=None
++  19.602s chunk  837 worker=6763964997124756 content=" find" finish=None
++  19.625s chunk  838 worker=6763964997124756 content=" those" finish=None
++  19.648s chunk  839 worker=6763964997124756 content="Over" finish=None
++  19.671s chunk  840 worker=6763964997124756 content="off" finish=None
++  19.694s chunk  841 worker=6763964997124756 content="ough" finish=None
++  19.717s chunk  842 worker=6763964997124756 content="ning" finish=None
++  19.740s chunk  843 worker=6763964997124756 content="),\n" finish=None
++  19.764s chunk  844 worker=6763964997124756 content="ider" finish=None
++  19.787s chunk  845 worker=6763964997124756 content="opy" finish=None
++  19.810s chunk  846 worker=6763964997124756 content="_M" finish=None
++  19.833s chunk  847 worker=6763964997124756 content=" request" finish=None
++  19.856s chunk  848 worker=6763964997124756 content="./" finish=None
++  19.879s chunk  849 worker=6763964997124756 content="gram" finish=None
++  19.902s chunk  850 worker=6763964997124756 content="amp" finish=None
++  19.925s chunk  851 worker=6763964997124756 content=" object" finish=None
++  19.949s chunk  852 worker=6763964997124756 content="Ind" finish=None
++  19.972s chunk  853 worker=6763964997124756 content=" open" finish=None
++  19.995s chunk  854 worker=6763964997124756 content=" mon" finish=None
++  20.018s chunk  855 worker=6763964997124756 content=" spec" finish=None
++  20.041s chunk  856 worker=6763964997124756 content="ade" finish=None
++  20.064s chunk  857 worker=6763964997124756 content="off" finish=None
++  20.088s chunk  858 worker=6763964997124756 content="wo" finish=None
++  20.111s chunk  859 worker=6763964997124756 content=" param" finish=None
++  20.134s chunk  860 worker=6763964997124756 content="ffect" finish=None
++  20.157s chunk  861 worker=6763964997124756 content="Com" finish=None
++  20.180s chunk  862 worker=6763964997124756 content=" },\n" finish=None
++  20.203s chunk  863 worker=6763964997124756 content="ym" finish=None
++  20.226s chunk  864 worker=6763964997124756 content=" ins" finish=None
++  20.249s chunk  865 worker=6763964997124756 content=" being" finish=None
++  20.273s chunk  866 worker=6763964997124756 content=" Ex" finish=None
++  20.296s chunk  867 worker=6763964997124756 content="search" finish=None
++  20.319s chunk  868 worker=6763964997124756 content="ason" finish=None
++  20.342s chunk  869 worker=6763964997124756 content="Man" finish=None
++  20.365s chunk  870 worker=6763964997124756 content="atter" finish=None
++  20.388s chunk  871 worker=6763964997124756 content="arget" finish=None
++  20.412s chunk  872 worker=6763964997124756 content=" same" finish=None
++  20.435s chunk  873 worker=6763964997124756 content="))\n" finish=None
++  20.458s chunk  874 worker=6763964997124756 content="orld" finish=None
++  20.481s chunk  875 worker=6763964997124756 content="),\n" finish=None
++  20.504s chunk  876 worker=6763964997124756 content="ats" finish=None
++  20.527s chunk  877 worker=6763964997124756 content=" pres" finish=None
++  20.550s chunk  878 worker=6763964997124756 content="></" finish=None
++  20.574s chunk  879 worker=6763964997124756 content=".log" finish=None
++  20.597s chunk  880 worker=6763964997124756 content=" very" finish=None
++  20.620s chunk  881 worker=6763964997124756 content="#define" finish=None
++  20.643s chunk  882 worker=6763964997124756 content="ession" finish=None
++  20.666s chunk  883 worker=6763964997124756 content="._" finish=None
++  20.689s chunk  884 worker=6763964997124756 content=" event" finish=None
++  20.712s chunk  885 worker=6763964997124756 content="\")\n" finish=None
++  20.736s chunk  886 worker=6763964997124756 content="','" finish=None
++  20.759s chunk  887 worker=6763964997124756 content="ied" finish=None
++  20.782s chunk  888 worker=6763964997124756 content="ollow" finish=None
++  20.805s chunk  889 worker=6763964997124756 content=".st" finish=None
++  20.828s chunk  890 worker=6763964997124756 content=" down" finish=None
++  20.851s chunk  891 worker=6763964997124756 content=" report" finish=None
++  20.875s chunk  892 worker=6763964997124756 content="ually" finish=None
++  20.898s chunk  893 worker=6763964997124756 content="ins" finish=None
++  20.921s chunk  894 worker=6763964997124756 content=".x" finish=None
++  20.944s chunk  895 worker=6763964997124756 content=" ob" finish=None
++  20.967s chunk  896 worker=6763964997124756 content=" comp" finish=None
++  20.990s chunk  897 worker=6763964997124756 content="<?" finish=None
++  21.013s chunk  898 worker=6763964997124756 content=" List" finish=None
++  21.037s chunk  899 worker=6763964997124756 content=" error" finish=None
++  21.060s chunk  900 worker=6763964997124756 content=" ins" finish=None
++  21.083s chunk  901 worker=6763964997124756 content=" used" finish=None
++  21.106s chunk  902 worker=6763964997124756 content=" bl" finish=None
++  21.129s chunk  903 worker=6763964997124756 content="_S" finish=None
++  21.152s chunk  904 worker=6763964997124756 content="head" finish=None
++  21.176s chunk  905 worker=6763964997124756 content="                                   " finish=None
++  21.199s chunk  906 worker=6763964997124756 content="Un" finish=None
++  21.222s chunk  907 worker=6763964997124756 content=" our" finish=None
++  21.245s chunk  908 worker=6763964997124756 content="ync" finish=None
++  21.268s chunk  909 worker=6763964997124756 content=" reg" finish=None
++  21.291s chunk  910 worker=6763964997124756 content="\\n" finish=None
++  21.314s chunk  911 worker=6763964997124756 content=" run" finish=None
++  21.338s chunk  912 worker=6763964997124756 content="arent" finish=None
++  21.361s chunk  913 worker=6763964997124756 content="ocument" finish=None
++  21.384s chunk  914 worker=6763964997124756 content=" }\r\n" finish=None
++  21.407s chunk  915 worker=6763964997124756 content=" next" finish=None
++  21.430s chunk  916 worker=6763964997124756 content="orld" finish=None
++  21.453s chunk  917 worker=6763964997124756 content="co" finish=None
++  21.477s chunk  918 worker=6763964997124756 content="olum" finish=None
++  21.500s chunk  919 worker=6763964997124756 content="content" finish=None
++  21.523s chunk  920 worker=6763964997124756 content=".Add" finish=None
++  21.546s chunk  921 worker=6763964997124756 content="\u3002" finish=None
++  21.569s chunk  922 worker=6763964997124756 content=" --" finish=None
++  21.593s chunk  923 worker=6763964997124756 content="ren" finish=None
++  21.616s chunk  924 worker=6763964997124756 content=" );\n" finish=None
++  21.639s chunk  925 worker=6763964997124756 content=" stud" finish=None
++  21.662s chunk  926 worker=6763964997124756 content="private" finish=None
++  21.685s chunk  927 worker=6763964997124756 content="ily" finish=None
++  21.708s chunk  928 worker=6763964997124756 content="\t\t\t\t\t\t" finish=None
++  21.731s chunk  929 worker=6763964997124756 content="ps" finish=None
++  21.755s chunk  930 worker=6763964997124756 content="eger" finish=None
++  21.778s chunk  931 worker=6763964997124756 content=" pres" finish=None
++  21.801s chunk  932 worker=6763964997124756 content=" table" finish=None
++  21.824s chunk  933 worker=6763964997124756 content=" those" finish=None
++  21.847s chunk  934 worker=6763964997124756 content="roid" finish=None
++  21.870s chunk  935 worker=6763964997124756 content=" prot" finish=None
++  21.894s chunk  936 worker=6763964997124756 content=" att" finish=None
++  21.917s chunk  937 worker=6763964997124756 content="OL" finish=None
++  21.940s chunk  938 worker=6763964997124756 content="Error" finish=None
++  21.963s chunk  939 worker=6763964997124756 content=" text" finish=None
++  21.986s chunk  940 worker=6763964997124756 content=".util" finish=None
++  22.009s chunk  941 worker=6763964997124756 content="ui" finish=None
++  22.033s chunk  942 worker=6763964997124756 content=" ass" finish=None
++  22.056s chunk  943 worker=6763964997124756 content="eter" finish=None
++  22.079s chunk  944 worker=6763964997124756 content=" num" finish=None
++  22.102s chunk  945 worker=6763964997124756 content="Box" finish=None
++  22.125s chunk  946 worker=6763964997124756 content=" di" finish=None
++  22.148s chunk  947 worker=6763964997124756 content=" used" finish=None
++  22.171s chunk  948 worker=6763964997124756 content="ml" finish=None
++  22.195s chunk  949 worker=6763964997124756 content=" make" finish=None
++  22.218s chunk  950 worker=6763964997124756 content="static" finish=None
++  22.241s chunk  951 worker=6763964997124756 content=" require" finish=None
++  22.264s chunk  952 worker=6763964997124756 content=" item" finish=None
++  22.287s chunk  953 worker=6763964997124756 content="att" finish=None
++  22.311s chunk  954 worker=6763964997124756 content=" Pl" finish=None
++  22.334s chunk  955 worker=6763964997124756 content=" high" finish=None
++  22.357s chunk  956 worker=6763964997124756 content=" Pl" finish=None
++  22.380s chunk  957 worker=6763964997124756 content="ier" finish=None
++  22.403s chunk  958 worker=6763964997124756 content=" inst" finish=None
++  22.426s chunk  959 worker=6763964997124756 content=" For" finish=None
++  22.450s chunk  960 worker=6763964997124756 content=" Z" finish=None
++  22.473s chunk  961 worker=6763964997124756 content="package" finish=None
++  22.496s chunk  962 worker=6763964997124756 content="#include" finish=None
++  22.519s chunk  963 worker=6763964997124756 content="ww" finish=None
++  22.542s chunk  964 worker=6763964997124756 content="\u2026" finish=None
++  22.565s chunk  965 worker=6763964997124756 content="test" finish=None
++  22.589s chunk  966 worker=6763964997124756 content="SS" finish=None
++  22.612s chunk  967 worker=6763964997124756 content="olean" finish=None
++  22.635s chunk  968 worker=6763964997124756 content=" post" finish=None
++  22.658s chunk  969 worker=6763964997124756 content=" just" finish=None
++  22.681s chunk  970 worker=6763964997124756 content="pre" finish=None
++  22.704s chunk  971 worker=6763964997124756 content="amp" finish=None
++  22.727s chunk  972 worker=6763964997124756 content="type" finish=None
++  22.751s chunk  973 worker=6763964997124756 content=" while" finish=None
++  22.774s chunk  974 worker=6763964997124756 content="uc" finish=None
++  22.797s chunk  975 worker=6763964997124756 content=" she" finish=None
++  22.820s chunk  976 worker=6763964997124756 content="select" finish=None
++  22.843s chunk  977 worker=6763964997124756 content=" val" finish=None
++  22.867s chunk  978 worker=6763964997124756 content="lish" finish=None
++  22.890s chunk  979 worker=6763964997124756 content=" bl" finish=None
++  22.913s chunk  980 worker=6763964997124756 content=" ((" finish=None
++  22.936s chunk  981 worker=6763964997124756 content=" main" finish=None
++  22.959s chunk  982 worker=6763964997124756 content=" find" finish=None
++  22.982s chunk  983 worker=6763964997124756 content="Field" finish=None
++  23.006s chunk  984 worker=6763964997124756 content="ook" finish=None
++  23.029s chunk  985 worker=6763964997124756 content=" );\n" finish=None
++  23.052s chunk  986 worker=6763964997124756 content="php" finish=None
++  23.075s chunk  987 worker=6763964997124756 content="\t\t\t\t\t\t" finish=None
++  23.098s chunk  988 worker=6763964997124756 content="oun" finish=None
++  23.121s chunk  989 worker=6763964997124756 content="ector" finish=None
++  23.145s chunk  990 worker=6763964997124756 content="formation" finish=None
++  23.168s chunk  991 worker=6763964997124756 content=" count" finish=None
++  23.191s chunk  992 worker=6763964997124756 content="define" finish=None
++  23.214s chunk  993 worker=6763964997124756 content="ood" finish=None
++  23.237s chunk  994 worker=6763964997124756 content=" method" finish=None
++  23.260s chunk  995 worker=6763964997124756 content=".G" finish=None
++  23.284s chunk  996 worker=6763964997124756 content=" Tr" finish=None
++  23.307s chunk  997 worker=6763964997124756 content="ier" finish=None
++  23.330s chunk  998 worker=6763964997124756 content=" style" finish=None
++  23.353s chunk  999 worker=6763964997124756 content=",\"" finish=None
++  23.376s chunk 1000 worker=6763964997124756 content=" day" finish=None
++  23.400s chunk 1001 worker=6763964997124756 content=" Res" finish=None
++  23.423s chunk 1002 worker=6763964997124756 content="arch" finish=None
++  23.446s chunk 1003 worker=6763964997124756 content="aking" finish=None
++  23.469s chunk 1004 worker=6763964997124756 content="loat" finish=None
++  23.492s chunk 1005 worker=6763964997124756 content=" did" finish=None
++  23.515s chunk 1006 worker=6763964997124756 content=" does" finish=None
++  23.539s chunk 1007 worker=6763964997124756 content="eger" finish=None
++  23.562s chunk 1008 worker=6763964997124756 content="uff" finish=None
++  23.585s chunk 1009 worker=6763964997124756 content="_n" finish=None
++  23.608s chunk 1010 worker=6763964997124756 content="az" finish=None
++  23.631s chunk 1011 worker=6763964997124756 content="right" finish=None
++  23.654s chunk 1012 worker=6763964997124756 content="ute" finish=None
++  23.678s chunk 1013 worker=6763964997124756 content="oun" finish=None
++  23.701s chunk 1014 worker=6763964997124756 content="\ts" finish=None
++  23.724s chunk 1015 worker=6763964997124756 content=" had" finish=None
++  23.747s chunk 1016 worker=6763964997124756 content=",\"" finish=None
++  23.770s chunk 1017 worker=6763964997124756 content="rough" finish=None
++  23.794s chunk 1018 worker=6763964997124756 content="(int" finish=None
++  23.817s chunk 1019 worker=6763964997124756 content=" oper" finish=None
++  23.840s chunk 1020 worker=6763964997124756 content="ected" finish=None
++  23.863s chunk 1021 worker=6763964997124756 content="OT" finish=None
++  23.886s chunk 1022 worker=6763964997124756 content="_D" finish=None
++  23.910s chunk 1023 worker=6763964997124756 content=" most" finish=None
++  23.933s chunk 1024 worker=6763964997124756 content=" sign" finish=None
++  23.956s chunk 1025 worker=6763964997124756 content=".g" finish=None
++  23.979s chunk 1026 worker=6763964997124756 content="UT" finish=None
++  24.002s chunk 1027 worker=6763964997124756 content="ody" finish=None
++  24.025s chunk 1028 worker=6763964997124756 content=" only" finish=None
++  24.049s chunk 1029 worker=6763964997124756 content="ified" finish=None
++  24.072s chunk 1030 worker=6763964997124756 content="org" finish=None
++  24.095s chunk 1031 worker=6763964997124756 content=" same" finish=None
++  24.118s chunk 1032 worker=6763964997124756 content="UL" finish=None
++  24.141s chunk 1033 worker=6763964997124756 content="mand" finish=None
++  24.164s chunk 1034 worker=6763964997124756 content="ayout" finish=None
++  24.188s chunk 1035 worker=6763964997124756 content=" day" finish=None
++  24.211s chunk 1036 worker=6763964997124756 content="ene" finish=None
++  24.234s chunk 1037 worker=6763964997124756 content="_w" finish=None
++  24.257s chunk 1038 worker=6763964997124756 content=" :=" finish=None
++  24.281s chunk 1039 worker=6763964997124756 content=" post" finish=None
++  24.304s chunk 1040 worker=6763964997124756 content="\t\t\t\t\t" finish=None
++  24.327s chunk 1041 worker=6763964997124756 content="Ind" finish=None
++  24.350s chunk 1042 worker=6763964997124756 content="(s" finish=None
++  24.373s chunk 1043 worker=6763964997124756 content="(\n" finish=None
++  24.397s chunk 1044 worker=6763964997124756 content="ector" finish=None
++  24.420s chunk 1045 worker=6763964997124756 content=" Res" finish=None
++  24.443s chunk 1046 worker=6763964997124756 content="OL" finish=None
++  24.466s chunk 1047 worker=6763964997124756 content="pany" finish=None
++  24.489s chunk 1048 worker=6763964997124756 content=" high" finish=None
++  24.512s chunk 1049 worker=6763964997124756 content=" val" finish=None
++  24.535s chunk 1050 worker=6763964997124756 content=" also" finish=None
++  24.559s chunk 1051 worker=6763964997124756 content=" et" finish=None
++  24.582s chunk 1052 worker=6763964997124756 content="imes" finish=None
++  24.605s chunk 1053 worker=6763964997124756 content="define" finish=None
++  24.628s chunk 1054 worker=6763964997124756 content=" pe" finish=None
++  24.651s chunk 1055 worker=6763964997124756 content="++" finish=None
++  24.675s chunk 1056 worker=6763964997124756 content=" state" finish=None
++  24.698s chunk 1057 worker=6763964997124756 content="Object" finish=None
++  24.721s chunk 1058 worker=6763964997124756 content="ected" finish=None
++  24.744s chunk 1059 worker=6763964997124756 content="UL" finish=None
++  24.767s chunk 1060 worker=6763964997124756 content="irect" finish=None
++  24.791s chunk 1061 worker=6763964997124756 content="ateg" finish=None
++  24.814s chunk 1062 worker=6763964997124756 content="for" finish=None
++  24.837s chunk 1063 worker=6763964997124756 content="';\n" finish=None
++  24.860s chunk 1064 worker=6763964997124756 content="oot" finish=None
++  24.883s chunk 1065 worker=6763964997124756 content="ience" finish=None
++  24.906s chunk 1066 worker=6763964997124756 content="(i" finish=None
++  24.930s chunk 1067 worker=6763964997124756 content=" co" finish=None
++  24.953s chunk 1068 worker=6763964997124756 content=" gener" finish=None
++  24.976s chunk 1069 worker=6763964997124756 content="','" finish=None
++  24.999s chunk 1070 worker=6763964997124756 content="arr" finish=None
++  25.022s chunk 1071 worker=6763964997124756 content="uss" finish=None
++  25.046s chunk 1072 worker=6763964997124756 content="Se" finish=None
++  25.069s chunk 1073 worker=6763964997124756 content=" first" finish=None
++  25.092s chunk 1074 worker=6763964997124756 content="ote" finish=None
++  25.115s chunk 1075 worker=6763964997124756 content=" table" finish=None
++  25.138s chunk 1076 worker=6763964997124756 content=" open" finish=None
++  25.162s chunk 1077 worker=6763964997124756 content="unc" finish=None
++  25.185s chunk 1078 worker=6763964997124756 content=" List" finish=None
++  25.208s chunk 1079 worker=6763964997124756 content="_in" finish=None
++  25.231s chunk 1080 worker=6763964997124756 content="cription" finish=None
++  25.254s chunk 1081 worker=6763964997124756 content="()." finish=None
++  25.277s chunk 1082 worker=6763964997124756 content="count" finish=None
++  25.301s chunk 1083 worker=6763964997124756 content=" find" finish=None
++  25.324s chunk 1084 worker=6763964997124756 content=".r" finish=None
++  25.347s chunk 1085 worker=6763964997124756 content=" App" finish=None
++  25.370s chunk 1086 worker=6763964997124756 content="////////////////" finish=None
++  25.393s chunk 1087 worker=6763964997124756 content="Key" finish=None
++  25.417s chunk 1088 worker=6763964997124756 content=".id" finish=None
++  25.440s chunk 1089 worker=6763964997124756 content="roll" finish=None
++  25.463s chunk 1090 worker=6763964997124756 content=" includ" finish=None
++  25.486s chunk 1091 worker=6763964997124756 content="ian" finish=None
++  25.509s chunk 1092 worker=6763964997124756 content=" point" finish=None
++  25.533s chunk 1093 worker=6763964997124756 content="\u043e" finish=None
++  25.556s chunk 1094 worker=6763964997124756 content="uild" finish=None
++  25.579s chunk 1095 worker=6763964997124756 content=" Pl" finish=None
++  25.602s chunk 1096 worker=6763964997124756 content=".length" finish=None
++  25.626s chunk 1097 worker=6763964997124756 content=" default" finish=None
++  25.649s chunk 1098 worker=6763964997124756 content=" href" finish=None
++  25.672s chunk 1099 worker=6763964997124756 content=" she" finish=None
++  25.695s chunk 1100 worker=6763964997124756 content="time" finish=None
++  25.718s chunk 1101 worker=6763964997124756 content=" ed" finish=None
++  25.742s chunk 1102 worker=6763964997124756 content="},\n" finish=None
++  25.765s chunk 1103 worker=6763964997124756 content="ces" finish=None
++  25.788s chunk 1104 worker=6763964997124756 content=".\"" finish=None
++  25.811s chunk 1105 worker=6763964997124756 content=" att" finish=None
++  25.834s meta  {"id": "chatcmpl-4834c3d8-75c0-48a1-82fa-434615ed0094", "choices": [{"index": 0, "delta": {}, "finish_reason": null, "logprobs": null}], "created": 1798395982, "model": "assistant", "object": "chat.completion.chunk", "nvext": {"worker_id": {"prefill_worker_id": 6763964997124756, "decode_worker_id": 
++  25.857s chunk 1106 worker=6763964997124756 content="\ufffd.W" finish=None
++  25.881s chunk 1107 worker=6763964997124756 content="irect" finish=None
++  25.904s chunk 1108 worker=6763964997124756 content=" De" finish=None
++  25.927s chunk 1109 worker=6763964997124756 content="                               " finish=None
++  25.950s chunk 1110 worker=6763964997124756 content=" index" finish=None
++  25.973s chunk 1111 worker=6763964997124756 content="lick" finish=None
++  25.997s chunk 1112 worker=6763964997124756 content="iss" finish=None
++  26.020s chunk 1113 worker=6763964997124756 content="eger" finish=None
++  26.043s chunk 1114 worker=6763964997124756 content="ner" finish=None
++  26.066s chunk 1115 worker=6763964997124756 content=" cr" finish=None
++  26.089s chunk 1116 worker=6763964997124756 content="oken" finish=None
++  26.113s chunk 1117 worker=6763964997124756 content="che" finish=None
++  26.136s chunk 1118 worker=6763964997124756 content="right" finish=None
++  26.159s chunk 1119 worker=6763964997124756 content="wh" finish=None
++  26.182s chunk 1120 worker=6763964997124756 content="uto" finish=None
++  26.205s chunk 1121 worker=6763964997124756 content="search" finish=None
++  26.229s chunk 1122 worker=6763964997124756 content=" Ar" finish=None
++  26.252s chunk 1123 worker=6763964997124756 content=" also" finish=None
++  26.275s chunk 1124 worker=6763964997124756 content=" pol" finish=None
++  26.298s chunk 1125 worker=6763964997124756 content="from" finish=None
++  26.321s chunk 1126 worker=6763964997124756 content=" long" finish=None
++  26.345s chunk 1127 worker=6763964997124756 content="ople" finish=None
++  26.368s chunk 1128 worker=6763964997124756 content=".id" finish=None
++  26.391s chunk 1129 worker=6763964997124756 content=" comple" finish=None
++  26.414s chunk 1130 worker=6763964997124756 content="uc" finish=None
++  26.437s chunk 1131 worker=6763964997124756 content="PI" finish=None
++  26.460s chunk 1132 worker=6763964997124756 content="To" finish=None
++  26.484s chunk 1133 worker=6763964997124756 content=" being" finish=None
++  26.507s chunk 1134 worker=6763964997124756 content="amp" finish=None
++  26.530s chunk 1135 worker=6763964997124756 content="_type" finish=None
++  26.553s chunk 1136 worker=6763964997124756 content="ivers" finish=None
++  26.577s chunk 1137 worker=6763964997124756 content="const" finish=None
++  26.600s chunk 1138 worker=6763964997124756 content="En" finish=None
++  26.623s chunk 1139 worker=6763964997124756 content=" list" finish=None
++  26.646s chunk 1140 worker=6763964997124756 content=" gu" finish=None
++  26.669s chunk 1141 worker=6763964997124756 content="ann" finish=None
++  26.692s chunk 1142 worker=6763964997124756 content="reat" finish=None
++  26.716s chunk 1143 worker=6763964997124756 content="ner" finish=None
++  26.739s chunk 1144 worker=6763964997124756 content="ULL" finish=None
++  26.762s chunk 1145 worker=6763964997124756 content=";\r\n\r\n" finish=None
++  26.785s chunk 1146 worker=6763964997124756 content=" att" finish=None
++  26.809s chunk 1147 worker=6763964997124756 content="leg" finish=None
++  26.832s chunk 1148 worker=6763964997124756 content="ner" finish=None
++  26.855s chunk 1149 worker=6763964997124756 content=" dif" finish=None
++  26.878s chunk 1150 worker=6763964997124756 content="ponent" finish=None
++  26.901s chunk 1151 worker=6763964997124756 content="ask" finish=None
++  26.925s chunk 1152 worker=6763964997124756 content=" product" finish=None
++  26.948s chunk 1153 worker=6763964997124756 content="ement" finish=None
++  26.971s chunk 1154 worker=6763964997124756 content="IL" finish=None
++  26.994s chunk 1155 worker=6763964997124756 content=" let" finish=None
++  27.017s chunk 1156 worker=6763964997124756 content=" op" finish=None
++  27.041s chunk 1157 worker=6763964997124756 content="lete" finish=None
++  27.064s chunk 1158 worker=6763964997124756 content="()." finish=None
++  27.087s chunk 1159 worker=6763964997124756 content=" sm" finish=None
++  27.110s chunk 1160 worker=6763964997124756 content=" ac" finish=None
++  27.134s chunk 1161 worker=6763964997124756 content="ware" finish=None
++  27.157s chunk 1162 worker=6763964997124756 content="word" finish=None
++  27.180s chunk 1163 worker=6763964997124756 content="pace" finish=None
++  27.203s chunk 1164 worker=6763964997124756 content="Text" finish=None
++  27.226s chunk 1165 worker=6763964997124756 content="ics" finish=None
++  27.250s chunk 1166 worker=6763964997124756 content="AS" finish=None
++  27.273s chunk 1167 worker=6763964997124756 content="sg" finish=None
++  27.296s chunk 1168 worker=6763964997124756 content=".length" finish=None
++  27.319s chunk 1169 worker=6763964997124756 content="';\n" finish=None
++  27.342s chunk 1170 worker=6763964997124756 content="ats" finish=None
++  27.366s chunk 1171 worker=6763964997124756 content="))\n" finish=None
++  27.389s chunk 1172 worker=6763964997124756 content="select" finish=None
++  27.412s chunk 1173 worker=6763964997124756 content=" min" finish=None
++  27.435s chunk 1174 worker=6763964997124756 content="ating" finish=None
++  27.458s chunk 1175 worker=6763964997124756 content="Bo" finish=None
++  27.482s chunk 1176 worker=6763964997124756 content="thing" finish=None
++  27.505s chunk 1177 worker=6763964997124756 content="ient" finish=None
++  27.528s chunk 1178 worker=6763964997124756 content="static" finish=None
++  27.551s chunk 1179 worker=6763964997124756 content="Form" finish=None
++  27.575s chunk 1180 worker=6763964997124756 content="cond" finish=None
++  27.598s chunk 1181 worker=6763964997124756 content="ptions" finish=None
++  27.621s chunk 1182 worker=6763964997124756 content=" +=" finish=None
++  27.644s chunk 1183 worker=6763964997124756 content="\u2026" finish=None
++  27.667s chunk 1184 worker=6763964997124756 content="ayer" finish=None
++  27.691s chunk 1185 worker=6763964997124756 content="ful" finish=None
++  27.714s chunk 1186 worker=6763964997124756 content="()." finish=None
++  27.737s chunk 1187 worker=6763964997124756 content="Bo" finish=None
++  27.760s chunk 1188 worker=6763964997124756 content="(i" finish=None
++  27.784s chunk 1189 worker=6763964997124756 content=" first" finish=None
++  27.807s chunk 1190 worker=6763964997124756 content="\t\n" finish=None
++  27.830s chunk 1191 worker=6763964997124756 content="rg" finish=None
++  27.853s chunk 1192 worker=6763964997124756 content="ines" finish=None
++  27.876s chunk 1193 worker=6763964997124756 content=" sign" finish=None
++  27.900s chunk 1194 worker=6763964997124756 content="','" finish=None
++  27.923s chunk 1195 worker=6763964997124756 content="ood" finish=None
++  27.946s chunk 1196 worker=6763964997124756 content="\u0435" finish=None
++  27.969s chunk 1197 worker=6763964997124756 content="oun" finish=None
++  27.992s chunk 1198 worker=6763964997124756 content=" rec" finish=None
++  28.016s chunk 1199 worker=6763964997124756 content=" could" finish=None
++  28.039s chunk 1200 worker=6763964997124756 content=" Res" finish=None
++  28.062s chunk 1201 worker=6763964997124756 content=".re" finish=None
++  28.085s chunk 1202 worker=6763964997124756 content="iss" finish=None
++  28.109s chunk 1203 worker=6763964997124756 content="ices" finish=None
++  28.132s chunk 1204 worker=6763964997124756 content=" Re" finish=None
++  28.155s chunk 1205 worker=6763964997124756 content="aph" finish=None
++  28.178s chunk 1206 worker=6763964997124756 content="Ch" finish=None
++  28.201s chunk 1207 worker=6763964997124756 content="Element" finish=None
++  28.225s chunk 1208 worker=6763964997124756 content="pany" finish=None
++  28.248s chunk 1209 worker=6763964997124756 content="lication" finish=None
++  28.271s chunk 1210 worker=6763964997124756 content="UT" finish=None
++  28.294s chunk 1211 worker=6763964997124756 content="Pro" finish=None
++  28.317s chunk 1212 worker=6763964997124756 content="Request" finish=None
++  28.341s chunk 1213 worker=6763964997124756 content="='" finish=None
++  28.364s chunk 1214 worker=6763964997124756 content="cept" finish=None
++  28.387s chunk 1215 worker=6763964997124756 content="(s" finish=None
++  28.411s chunk 1216 worker=6763964997124756 content=" dec" finish=None
++  28.434s chunk 1217 worker=6763964997124756 content=".Drawing" finish=None
++  28.457s chunk 1218 worker=6763964997124756 content="vert" finish=None
++  28.480s chunk 1219 worker=6763964997124756 content=" ass" finish=None
++  28.503s chunk 1220 worker=6763964997124756 content="Th" finish=None
++  28.527s chunk 1221 worker=6763964997124756 content=" gr" finish=None
++  28.550s chunk 1222 worker=6763964997124756 content=" break" finish=None
++  28.573s chunk 1223 worker=6763964997124756 content="\u043e" finish=None
++  28.596s chunk 1224 worker=6763964997124756 content=".id" finish=None
++  28.619s chunk 1225 worker=6763964997124756 content="ector" finish=None
++  28.643s chunk 1226 worker=6763964997124756 content=" error" finish=None
++  28.666s chunk 1227 worker=6763964997124756 content="oot" finish=None
++  28.689s chunk 1228 worker=6763964997124756 content=" ->" finish=None
++  28.713s chunk 1229 worker=6763964997124756 content="[]" finish=None
++  28.736s chunk 1230 worker=6763964997124756 content="html" finish=None
++  28.759s chunk 1231 worker=6763964997124756 content=" product" finish=None
++  28.782s chunk 1232 worker=6763964997124756 content="RO" finish=None
++  28.805s chunk 1233 worker=6763964997124756 content="ather" finish=None
++  28.829s chunk 1234 worker=6763964997124756 content=",\"" finish=None
++  28.852s chunk 1235 worker=6763964997124756 content="raph" finish=None
++  28.875s chunk 1236 worker=6763964997124756 content="amespace" finish=None
++  28.898s chunk 1237 worker=6763964997124756 content="-m" finish=None
++  28.921s chunk 1238 worker=6763964997124756 content=" differ" finish=None
++  28.945s chunk 1239 worker=6763964997124756 content=" You" finish=None
++  28.968s chunk 1240 worker=6763964997124756 content=" before" finish=None
++  28.991s chunk 1241 worker=6763964997124756 content="rit" finish=None
++  29.014s chunk 1242 worker=6763964997124756 content=" inst" finish=None
++  29.038s chunk 1243 worker=6763964997124756 content="select" finish=None
++  29.061s chunk 1244 worker=6763964997124756 content="reak" finish=None
++  29.084s chunk 1245 worker=6763964997124756 content=" result" finish=None
++  29.107s chunk 1246 worker=6763964997124756 content=" )\n" finish=None
++  29.131s chunk 1247 worker=6763964997124756 content="ced" finish=None
++  29.154s chunk 1248 worker=6763964997124756 content="ql" finish=None
++  29.177s chunk 1249 worker=6763964997124756 content=" bel" finish=None
++  29.200s chunk 1250 worker=6763964997124756 content=" sm" finish=None
++  29.223s chunk 1251 worker=6763964997124756 content="olumn" finish=None
++  29.246s chunk 1252 worker=6763964997124756 content="summary" finish=None
++  29.270s chunk 1253 worker=6763964997124756 content="ty" finish=None
++  29.293s chunk 1254 worker=6763964997124756 content=" there" finish=None
++  29.316s chunk 1255 worker=6763964997124756 content=" aw" finish=None
++  29.339s chunk 1256 worker=6763964997124756 content=" using" finish=None
++  29.363s chunk 1257 worker=6763964997124756 content="bs" finish=None
++  29.386s chunk 1258 worker=6763964997124756 content=" let" finish=None
++  29.409s chunk 1259 worker=6763964997124756 content="ann" finish=None
++  29.432s chunk 1260 worker=6763964997124756 content="struct" finish=None
++  29.455s chunk 1261 worker=6763964997124756 content="Se" finish=None
++  29.479s chunk 1262 worker=6763964997124756 content="ages" finish=None
++  29.502s chunk 1263 worker=6763964997124756 content="erty" finish=None
++  29.525s chunk 1264 worker=6763964997124756 content=" char" finish=None
++  29.548s chunk 1265 worker=6763964997124756 content="pace" finish=None
++  29.572s chunk 1266 worker=6763964997124756 content="index" finish=None
++  29.595s chunk 1267 worker=6763964997124756 content="very" finish=None
++  29.618s chunk 1268 worker=6763964997124756 content="td" finish=None
++  29.641s chunk 1269 worker=6763964997124756 content="ey" finish=None
++  29.665s chunk 1270 worker=6763964997124756 content=".st" finish=None
++  29.688s chunk 1271 worker=6763964997124756 content="\u2026" finish=None
++  29.711s chunk 1272 worker=6763964997124756 content="clud" finish=None
++  29.734s chunk 1273 worker=6763964997124756 content="());\n" finish=None
++  29.758s chunk 1274 worker=6763964997124756 content=" \\" finish=None
++  29.781s chunk 1275 worker=6763964997124756 content="RO" finish=None
++  29.804s chunk 1276 worker=6763964997124756 content=" )\n" finish=None
++  29.827s chunk 1277 worker=6763964997124756 content="less" finish=None
++  29.850s chunk 1278 worker=6763964997124756 content="http" finish=None
++  29.874s chunk 1279 worker=6763964997124756 content=" style" finish=None
++  29.897s chunk 1280 worker=6763964997124756 content="olean" finish=None
++  29.920s chunk 1281 worker=6763964997124756 content="(t" finish=None
++  29.943s chunk 1282 worker=6763964997124756 content="icon" finish=None
++  29.967s chunk 1283 worker=6763964997124756 content="ponse" finish=None
++  29.990s chunk 1284 worker=6763964997124756 content="bs" finish=None
++  30.013s chunk 1285 worker=6763964997124756 content="ives" finish=None
++  30.036s chunk 1286 worker=6763964997124756 content=" sm" finish=None
++  30.060s chunk 1287 worker=6763964997124756 content="erson" finish=None
++  30.083s chunk 1288 worker=6763964997124756 content=" This" finish=None
++  30.106s chunk 1289 worker=6763964997124756 content="image" finish=None
++  30.129s chunk 1290 worker=6763964997124756 content="rows" finish=None
++  30.153s chunk 1291 worker=6763964997124756 content="export" finish=None
++  30.176s chunk 1292 worker=6763964997124756 content="--------------------------------" finish=None
++  30.199s chunk 1293 worker=6763964997124756 content=" best" finish=None
++  30.222s chunk 1294 worker=6763964997124756 content="very" finish=None
++  30.246s chunk 1295 worker=6763964997124756 content="press" finish=None
++  30.269s chunk 1296 worker=6763964997124756 content="px" finish=None
++  30.292s chunk 1297 worker=6763964997124756 content="qual" finish=None
++  30.315s chunk 1298 worker=6763964997124756 content="\u043e" finish=None
++  30.339s chunk 1299 worker=6763964997124756 content=" dec" finish=None
++  30.362s chunk 1300 worker=6763964997124756 content=".M" finish=None
++  30.385s chunk 1301 worker=6763964997124756 content="package" finish=None
++  30.408s chunk 1302 worker=6763964997124756 content=".app" finish=None
++  30.431s chunk 1303 worker=6763964997124756 content=".e" finish=None
++  30.455s chunk 1304 worker=6763964997124756 content=" bel" finish=None
++  30.478s chunk 1305 worker=6763964997124756 content="itch" finish=None
++  30.501s chunk 1306 worker=6763964997124756 content="\u043e" finish=None
++  30.524s chunk 1307 worker=6763964997124756 content=" org" finish=None
++  30.548s chunk 1308 worker=6763964997124756 content="Image" finish=None
++  30.571s chunk 1309 worker=6763964997124756 content=" prot" finish=None
++  30.594s chunk 1310 worker=6763964997124756 content=" /**\n" finish=None
++  30.617s chunk 1311 worker=6763964997124756 content="ethod" finish=None
++  30.641s chunk 1312 worker=6763964997124756 content="from" finish=None
++  30.664s chunk 1313 worker=6763964997124756 content=" max" finish=None
++  30.687s chunk 1314 worker=6763964997124756 content=" used" finish=None
++  30.710s chunk 1315 worker=6763964997124756 content=" List" finish=None
++  30.734s chunk 1316 worker=6763964997124756 content="AB" finish=None
++  30.757s chunk 1317 worker=6763964997124756 content="(c" finish=None
++  30.780s chunk 1318 worker=6763964997124756 content="ient" finish=None
++  30.803s chunk 1319 worker=6763964997124756 content="////////" finish=None
++  30.827s chunk 1320 worker=6763964997124756 content=" event" finish=None
++  30.850s chunk 1321 worker=6763964997124756 content="pany" finish=None
++  30.873s chunk 1322 worker=6763964997124756 content=" what" finish=None
++  30.896s chunk 1323 worker=6763964997124756 content="-s" finish=None
++  30.920s chunk 1324 worker=6763964997124756 content=" av" finish=None
++  30.943s chunk 1325 worker=6763964997124756 content="Ind" finish=None
++  30.966s chunk 1326 worker=6763964997124756 content="oun" finish=None
++  30.989s chunk 1327 worker=6763964997124756 content="ather" finish=None
++  31.012s chunk 1328 worker=6763964997124756 content="ager" finish=None
++  31.036s chunk 1329 worker=6763964997124756 content=" does" finish=None
++  31.059s chunk 1330 worker=6763964997124756 content=" ob" finish=None
++  31.082s chunk 1331 worker=6763964997124756 content=" item" finish=None
++  31.105s chunk 1332 worker=6763964997124756 content=".W" finish=None
++  31.129s chunk 1333 worker=6763964997124756 content="duct" finish=None
++  31.152s chunk 1334 worker=6763964997124756 content=" Ar" finish=None
++  31.175s chunk 1335 worker=6763964997124756 content="ious" finish=None
++  31.198s chunk 1336 worker=6763964997124756 content="package" finish=None
++  31.222s chunk 1337 worker=6763964997124756 content=" log" finish=None
++  31.245s chunk 1338 worker=6763964997124756 content="lose" finish=None
++  31.268s chunk 1339 worker=6763964997124756 content="her" finish=None
++  31.291s chunk 1340 worker=6763964997124756 content="ponent" finish=None
++  31.315s chunk 1341 worker=6763964997124756 content="ION" finish=None
++  31.338s chunk 1342 worker=6763964997124756 content="\tpublic" finish=None
++  31.361s chunk 1343 worker=6763964997124756 content="Item" finish=None
++  31.384s chunk 1344 worker=6763964997124756 content="cept" finish=None
++  31.408s chunk 1345 worker=6763964997124756 content="_h" finish=None
++  31.431s chunk 1346 worker=6763964997124756 content="ually" finish=None
++  31.454s chunk 1347 worker=6763964997124756 content="IL" finish=None
++  31.477s chunk 1348 worker=6763964997124756 content="()," finish=None
++  31.501s chunk 1349 worker=6763964997124756 content="////////////////" finish=None
++  31.524s chunk 1350 worker=6763964997124756 content="itch" finish=None
++  31.547s chunk 1351 worker=6763964997124756 content=" order" finish=None
++  31.570s chunk 1352 worker=6763964997124756 content=" min" finish=None
++  31.594s chunk 1353 worker=6763964997124756 content="olog" finish=None
++  31.617s chunk 1354 worker=6763964997124756 content="ponse" finish=None
++  31.640s chunk 1355 worker=6763964997124756 content=" than" finish=None
++  31.663s chunk 1356 worker=6763964997124756 content="orld" finish=None
++  31.687s chunk 1357 worker=6763964997124756 content="image" finish=None
++  31.710s chunk 1358 worker=6763964997124756 content="},\n" finish=None
++  31.733s chunk 1359 worker=6763964997124756 content="ager" finish=None
++  31.756s chunk 1360 worker=6763964997124756 content="ors" finish=None
++  31.780s chunk 1361 worker=6763964997124756 content="att" finish=None
++  31.803s chunk 1362 worker=6763964997124756 content="min" finish=None
++  31.826s chunk 1363 worker=6763964997124756 content="yn" finish=None
++  31.849s chunk 1364 worker=6763964997124756 content=".x" finish=None
++  31.873s chunk 1365 worker=6763964997124756 content="face" finish=None
++  31.896s chunk 1366 worker=6763964997124756 content=" key" finish=None
++  31.919s chunk 1367 worker=6763964997124756 content="ives" finish=None
++  31.942s chunk 1368 worker=6763964997124756 content="(new" finish=None
++  31.966s chunk 1369 worker=6763964997124756 content="FF" finish=None
++  31.989s chunk 1370 worker=6763964997124756 content="########" finish=None
++  32.012s chunk 1371 worker=6763964997124756 content=" fr" finish=None
++  32.035s chunk 1372 worker=6763964997124756 content="\u0430" finish=None
++  32.059s chunk 1373 worker=6763964997124756 content=" av" finish=None
++  32.082s chunk 1374 worker=6763964997124756 content=" request" finish=None
++  32.105s chunk 1375 worker=6763964997124756 content=" kn" finish=None
++  32.128s chunk 1376 worker=6763964997124756 content="Over" finish=None
++  32.152s chunk 1377 worker=6763964997124756 content="ople" finish=None
++  32.175s chunk 1378 worker=6763964997124756 content="////////" finish=None
++  32.198s chunk 1379 worker=6763964997124756 content="ool" finish=None
++  32.221s chunk 1380 worker=6763964997124756 content="olog" finish=None
++  32.245s chunk 1381 worker=6763964997124756 content="php" finish=None
++  32.268s chunk 1382 worker=6763964997124756 content=" },\n" finish=None
++  32.291s chunk 1383 worker=6763964997124756 content="PE" finish=None
++  32.314s chunk 1384 worker=6763964997124756 content=" loc" finish=None
++  32.338s chunk 1385 worker=6763964997124756 content=" License" finish=None
++  32.361s chunk 1386 worker=6763964997124756 content=" take" finish=None
++  32.384s chunk 1387 worker=6763964997124756 content="ics" finish=None
++  32.407s chunk 1388 worker=6763964997124756 content="ument" finish=None
++  32.431s chunk 1389 worker=6763964997124756 content="#include" finish=None
++  32.454s chunk 1390 worker=6763964997124756 content="very" finish=None
++  32.477s chunk 1391 worker=6763964997124756 content=" char" finish=None
++  32.500s chunk 1392 worker=6763964997124756 content=".util" finish=None
++  32.524s chunk 1393 worker=6763964997124756 content="Item" finish=None
++  32.547s chunk 1394 worker=6763964997124756 content="be" finish=None
++  32.570s chunk 1395 worker=6763964997124756 content=" sign" finish=None
++  32.593s chunk 1396 worker=6763964997124756 content="ender" finish=None
++  32.617s chunk 1397 worker=6763964997124756 content="ync" finish=None
++  32.640s chunk 1398 worker=6763964997124756 content="Key" finish=None
++  32.663s chunk 1399 worker=6763964997124756 content=" help" finish=None
++  32.687s chunk 1400 worker=6763964997124756 content=".Add" finish=None
++  32.710s chunk 1401 worker=6763964997124756 content="urs" finish=None
++  32.733s chunk 1402 worker=6763964997124756 content=" std" finish=None
++  32.757s chunk 1403 worker=6763964997124756 content="########" finish=None
++  32.780s chunk 1404 worker=6763964997124756 content="Model" finish=None
++  32.803s chunk 1405 worker=6763964997124756 content=";\r\n\r\n" finish=None
++  32.826s chunk 1406 worker=6763964997124756 content="../" finish=None
++  32.849s chunk 1407 worker=6763964997124756 content="File" finish=None
++  32.873s chunk 1408 worker=6763964997124756 content=" av" finish=None
++  32.896s chunk 1409 worker=6763964997124756 content="\u3002" finish=None
++  32.919s chunk 1410 worker=6763964997124756 content="else" finish=None
++  32.943s chunk 1411 worker=6763964997124756 content=" Tr" finish=None
++  32.966s chunk 1412 worker=6763964997124756 content="ole" finish=None
++  32.989s chunk 1413 worker=6763964997124756 content="User" finish=None
++  33.012s chunk 1414 worker=6763964997124756 content="ars" finish=None
++  33.036s chunk 1415 worker=6763964997124756 content="*/" finish=None
++  33.059s chunk 1416 worker=6763964997124756 content="rawing" finish=None
++  33.082s chunk 1417 worker=6763964997124756 content="olean" finish=None
++  33.105s chunk 1418 worker=6763964997124756 content="ah" finish=None
++  33.129s chunk 1419 worker=6763964997124756 content=" Com" finish=None
++  33.152s chunk 1420 worker=6763964997124756 content="ayout" finish=None
++  33.175s chunk 1421 worker=6763964997124756 content=" act" finish=None
++  33.198s chunk 1422 worker=6763964997124756 content=" exp" finish=None
++  33.222s meta  {"id": "chatcmpl-4834c3d8-75c0-48a1-82fa-434615ed0094", "choices": [{"index": 0, "delta": {}, "finish_reason": null, "logprobs": null}], "created": 1798395982, "model": "assistant", "object": "chat.completion.chunk", "nvext": {"worker_id": {"prefill_worker_id": 6763964997124756, "decode_worker_id": 
++  33.245s chunk 1423 worker=6763964997124756 content=" \ufffd(s" finish=None
++  33.268s chunk 1424 worker=6763964997124756 content="_data" finish=None
++  33.291s chunk 1425 worker=6763964997124756 content=" does" finish=None
++  33.315s chunk 1426 worker=6763964997124756 content=" been" finish=None
++  33.338s chunk 1427 worker=6763964997124756 content="ULL" finish=None
++  33.361s chunk 1428 worker=6763964997124756 content=" action" finish=None
++  33.384s chunk 1429 worker=6763964997124756 content="')." finish=None
++  33.408s chunk 1430 worker=6763964997124756 content="vice" finish=None
++  33.431s chunk 1431 worker=6763964997124756 content=" trans" finish=None
++  33.454s chunk 1432 worker=6763964997124756 content=" Re" finish=None
++  33.478s chunk 1433 worker=6763964997124756 content="span" finish=None
++  33.501s chunk 1434 worker=6763964997124756 content="),\n" finish=None
++  33.524s chunk 1435 worker=6763964997124756 content="indows" finish=None
++  33.547s chunk 1436 worker=6763964997124756 content=" sign" finish=None
++  33.570s chunk 1437 worker=6763964997124756 content="cription" finish=None
++  33.594s chunk 1438 worker=6763964997124756 content="\")." finish=None
++  33.617s chunk 1439 worker=6763964997124756 content="                               " finish=None
++  33.640s chunk 1440 worker=6763964997124756 content=" For" finish=None
++  33.664s chunk 1441 worker=6763964997124756 content=" here" finish=None
++  33.687s chunk 1442 worker=6763964997124756 content="Index" finish=None
++  33.710s chunk 1443 worker=6763964997124756 content="../" finish=None
++  33.733s chunk 1444 worker=6763964997124756 content=" +=" finish=None
++  33.757s chunk 1445 worker=6763964997124756 content="itor" finish=None
++  33.780s chunk 1446 worker=6763964997124756 content=" sign" finish=None
++  33.803s chunk 1447 worker=6763964997124756 content="\u043e" finish=None
++  33.826s chunk 1448 worker=6763964997124756 content="ideo" finish=None
++  33.850s chunk 1449 worker=6763964997124756 content="File" finish=None
++  33.873s chunk 1450 worker=6763964997124756 content="ackage" finish=None
++  33.896s chunk 1451 worker=6763964997124756 content="':" finish=None
++  33.920s chunk 1452 worker=6763964997124756 content=" fe" finish=None
++  33.943s chunk 1453 worker=6763964997124756 content="reat" finish=None
++  33.966s chunk 1454 worker=6763964997124756 content=" `" finish=None
++  33.989s chunk 1455 worker=6763964997124756 content="?\n\n" finish=None
++  34.013s chunk 1456 worker=6763964997124756 content=",\r\n" finish=None
++  34.036s chunk 1457 worker=6763964997124756 content="ined" finish=None
++  34.059s chunk 1458 worker=6763964997124756 content="ues" finish=None
++  34.082s chunk 1459 worker=6763964997124756 content=" number" finish=None
++  34.106s chunk 1460 worker=6763964997124756 content="\")." finish=None
++  34.129s chunk 1461 worker=6763964997124756 content=" she" finish=None
++  34.152s chunk 1462 worker=6763964997124756 content="(int" finish=None
++  34.175s chunk 1463 worker=6763964997124756 content="HE" finish=None
++  34.199s chunk 1464 worker=6763964997124756 content=" world" finish=None
++  34.222s chunk 1465 worker=6763964997124756 content="ating" finish=None
++  34.245s chunk 1466 worker=6763964997124756 content="Service" finish=None
++  34.269s chunk 1467 worker=6763964997124756 content="alth" finish=None
++  34.292s chunk 1468 worker=6763964997124756 content="lient" finish=None
++  34.315s chunk 1469 worker=6763964997124756 content=" Con" finish=None
++  34.338s chunk 1470 worker=6763964997124756 content=" right" finish=None
++  34.362s chunk 1471 worker=6763964997124756 content="By" finish=None
++  34.385s chunk 1472 worker=6763964997124756 content="ense" finish=None
++  34.408s chunk 1473 worker=6763964997124756 content="reat" finish=None
++  34.432s chunk 1474 worker=6763964997124756 content=" fil" finish=None
++  34.455s chunk 1475 worker=6763964997124756 content=" every" finish=None
++  34.478s chunk 1476 worker=6763964997124756 content=" using" finish=None
++  34.501s chunk 1477 worker=6763964997124756 content="url" finish=None
++  34.525s chunk 1478 worker=6763964997124756 content=" most" finish=None
++  34.548s chunk 1479 worker=6763964997124756 content=" her" finish=None
++  34.571s chunk 1480 worker=6763964997124756 content=" sur" finish=None
++  34.595s chunk 1481 worker=6763964997124756 content="lose" finish=None
++  34.618s chunk 1482 worker=6763964997124756 content=" sm" finish=None
++  34.641s chunk 1483 worker=6763964997124756 content=".M" finish=None
++  34.664s chunk 1484 worker=6763964997124756 content=" est" finish=None
++  34.688s chunk 1485 worker=6763964997124756 content=" look" finish=None
++  34.711s chunk 1486 worker=6763964997124756 content="loc" finish=None
++  34.734s chunk 1487 worker=6763964997124756 content="aph" finish=None
++  34.757s chunk 1488 worker=6763964997124756 content="ets" finish=None
++  34.781s chunk 1489 worker=6763964997124756 content=" sc" finish=None
++  34.804s chunk 1490 worker=6763964997124756 content=" see" finish=None
++  34.827s chunk 1491 worker=6763964997124756 content="ffect" finish=None
++  34.851s chunk 1492 worker=6763964997124756 content="rem" finish=None
++  34.851s meta  {"id": "chatcmpl-4834c3d8-75c0-48a1-82fa-434615ed0094", "choices": [{"index": 0, "delta": {}, "finish_reason": "length", "logprobs": null}], "created": 1798395982, "model": "assistant", "object": "chat.completion.chunk", "nvext": {"worker_id": {"prefill_worker_id": 6763964997124756, "decode_worker_i
++  34.851s meta  {"id": "chatcmpl-4834c3d8-75c0-48a1-82fa-434615ed0094", "choices": [], "created": 1798395982, "model": "assistant", "object": "chat.completion.chunk", "usage": {"prompt_tokens": 44, "completion_tokens": 1500, "total_tokens": 1544, "prompt_tokens_details": {"cached_tokens": 0}}}
+# status=200 error=None
+SUMMARY {"mode": "on", "status": 200, "error": null, "request_id": "079331c0-d6cc-41d9-b39b-740d44b0e562", "n_content_chunks": 1492, "expected_tokens": 1500, "finish_reason": "length", "done_seen": true, "usage": {"prompt_tokens": 44, "completion_tokens": 1500, "total_tokens": 1544, "prompt_tokens_details": {"cached_tokens": 0}}, "ttft_s": 0.10539484024047852, "total_s": 34.85150194168091, "workers_in_order": ["6124037030487145", "6763964997124756"], "longest_gap_s": 0.10673165321350098, "identical_consecutive_chunks": 1}

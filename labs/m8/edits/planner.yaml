@@ -1,0 +1,55 @@
+# Planner settings, as the planner simulator reads them (aisimulate predict --stack dynamo).
+# The simulated hardware is an L40S with a 14B model: the simulator has no L4 data and a 0.5B model never nears the targets.
+# Every setting of the planner and evaluation sections carries the reason it has this value, on the line above it.
+traffic:
+  source: {type: trace, format: mooncake, paths: [/work/traces/m8/request-trace.jsonl], block_size: 512}
+  load: {type: trace_timestamps}
+engine:
+  mode: disaggregated
+  model: Qwen/Qwen2.5-14B-Instruct
+  hardware: l40s
+  backend: vllm
+  context_length: 4096
+  kv_transfer: {bytes_per_token: auto, bandwidth_gb_per_second: 400.0, timing_mode: destination_missing}
+  workers:
+    prefill:
+      parallelism: {replicas: 1, tensor: 1, pipeline: 1, attention_data: 1, moe_tensor: 1, moe_expert: 1}
+      scheduler: {max_batched_tokens: 8192, max_sequences: 16}
+      kv_cache: {block_size: 64, prefix_caching: true}
+      timing: {type: default}
+    decode:
+      parallelism: {replicas: 1, tensor: 1, pipeline: 1, attention_data: 1, moe_tensor: 1, moe_expert: 1}
+      scheduler: {max_batched_tokens: 8192, max_sequences: 64}
+      kv_cache: {block_size: 64, prefix_caching: true}
+      timing: {type: default}
+router: {policy: kv_router, prefill_load_model: {type: none}, overlap_score_credit: 0.5, prefill_load_scale: 1.0, temperature: 0.2}
+planner:
+  # Turn the planner on at all: with "disabled" the pool never changes size.
+  policy: enabled
+  # Scale toward the latency targets in the evaluation section. The other mode, "load", scales on how busy the workers are and never reads the targets.
+  target: sla
+  # Throughput scaling reads the request rate and the token mix over a window and sizes the pool for it: it is what reacts to the mix change.
+  enable_throughput_scaling: true
+  # Load scaling watches queues now and reacts in seconds to a burst the window has not seen yet.
+  enable_load_scaling: true
+  # One minute of traffic per throughput decision: shorter chases noise, longer is slower than the mix change.
+  throughput_adjustment_interval_seconds: 60
+  # Load decisions every 5 seconds, the value of the shipped examples.
+  load_adjustment_interval_seconds: 5
+  # How readily it removes a worker when load drops: 80 is the shipped value, a worker removed too early costs a start-up that the replay does not charge.
+  load_scaling_down_sensitivity: 80
+  # Five readings before the first load decision, so one noisy sample cannot add a GPU.
+  load_min_observations: 5
+  # The GPU budget: 4 GPUs is what the fixed pool it is compared with gets, so the comparison is fair.
+  max_num_gpus: 4
+  # Never below one worker of each kind: a pool with no decode worker answers nothing.
+  min_workers: 1
+  # Floor for prefill workers, the first-token side.
+  prefill_min_workers: 1
+  # Floor for decode workers, the token-by-token side.
+  decode_min_workers: 1
+evaluation:
+  # The targets the planner scales toward and the replay scores against: first token within 500 ms, 50 ms between tokens.
+  sla: {ttft_ms: 500, itl_ms: 50}
+# There is no start-up delay setting in the replay: a worker the planner adds serves at once. A real cluster pays the pull and load time
+# (module 7 measured it), so the replay flatters the planner and the lab says so in the decision record.

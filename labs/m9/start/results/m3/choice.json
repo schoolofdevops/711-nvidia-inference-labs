@@ -1,0 +1,40 @@
+{
+ "origin": "instructor-trace",
+ "path": "cpu",
+ "gpu": "none",
+ "pins_sha": "d7b2429d41851616b356ee5dcd37d84750cb890ad3e594c56f7da173a1f71743",
+ "seed": null,
+ "started_at": "2026-12-26T08:25:29Z",
+ "sample_size": 650462,
+ "errors": 0,
+ "table": "configs.csv",
+ "rows": 5,
+ "p99_budget_ms": 25,
+ "cost_model_load": "concurrency 32",
+ "load": "concurrency 32",
+ "chosen": "single-nobatch",
+ "reason": "the cheapest of the accepted rows at concurrency 32, 0.0047 USD for a million inferences",
+ "compared": [
+  {
+   "config_id": "single-nobatch",
+   "verdict": "accepted",
+   "cost_per_million_ok": "0.0047"
+  },
+  {
+   "config_id": "dyn-1x",
+   "verdict": "rejected",
+   "cost_per_million_ok": ""
+  },
+  {
+   "config_id": "dyn-2x",
+   "verdict": "accepted",
+   "cost_per_million_ok": "0.0300"
+  },
+  {
+   "config_id": "reference",
+   "verdict": "rejected",
+   "cost_per_million_ok": ""
+  }
+ ],
+ "supplied_from": "prove-a batch, stage m3"
+}

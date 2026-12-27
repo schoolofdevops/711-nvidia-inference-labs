@@ -1,0 +1,15 @@
+{
+ "origin": "instructor-trace",
+ "path": "cpu",
+ "gpu": "none",
+ "pins_sha": "d7b2429d41851616b356ee5dcd37d84750cb890ad3e594c56f7da173a1f71743",
+ "seed": null,
+ "started_at": "2026-12-26T08:25:29Z",
+ "sample_size": 650462,
+ "errors": 0,
+ "table": "configs.csv",
+ "rows": 5,
+ "p99_budget_ms": 25,
+ "cost_model_load": "concurrency 32",
+ "supplied_from": "prove-a batch, stage m3"
+}

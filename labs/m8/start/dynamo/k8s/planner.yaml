@@ -1,0 +1,26 @@
+# Planner settings, as the planner simulator reads them (aisimulate predict --stack dynamo).
+# The simulated hardware is an L40S with a 14B model: the simulator has no L4 data and a 0.5B model never nears the targets.
+# Module 8 start: the planner is off. Write the planner and evaluation sections below, one reason line above every setting.
+traffic:
+  source: {type: trace, format: mooncake, paths: [/work/traces/m8/request-trace.jsonl], block_size: 512}
+  load: {type: trace_timestamps}
+engine:
+  mode: disaggregated
+  model: Qwen/Qwen2.5-14B-Instruct
+  hardware: l40s
+  backend: vllm
+  context_length: 4096
+  kv_transfer: {bytes_per_token: auto, bandwidth_gb_per_second: 400.0, timing_mode: destination_missing}
+  workers:
+    prefill:
+      parallelism: {replicas: 1, tensor: 1, pipeline: 1, attention_data: 1, moe_tensor: 1, moe_expert: 1}
+      scheduler: {max_batched_tokens: 8192, max_sequences: 16}
+      kv_cache: {block_size: 64, prefix_caching: true}
+      timing: {type: default}
+    decode:
+      parallelism: {replicas: 1, tensor: 1, pipeline: 1, attention_data: 1, moe_tensor: 1, moe_expert: 1}
+      scheduler: {max_batched_tokens: 8192, max_sequences: 64}
+      kv_cache: {block_size: 64, prefix_caching: true}
+      timing: {type: default}
+router: {policy: kv_router, prefill_load_model: {type: none}, overlap_score_credit: 0.5, prefill_load_scale: 1.0, temperature: 0.2}
+planner: {policy: disabled}   # TODO: replace with the planner section (see the lab, Part B)

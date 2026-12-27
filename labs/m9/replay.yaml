@@ -1,0 +1,66 @@
+# The ordered blocks of the module 9 lab page, for the batch. Not read by the learner.
+# One shell session runs each stage from labs/nv-lab. Edit entries are the files the page asks the learner to create (from labs/m9/edits).
+# The page has no machine-readable proof yet: everything here is drafted.
+module: m9
+page: site/docs/m9-adopting-the-nvidia-inference-stack-upgrades-cost-of-ownership-and-nim/lab.md
+cwd: labs/nv-lab
+session: one-shell
+stages:
+  m9:
+    checks: [labs/m9/checks.json]
+    entries:
+      - { id: h-ens9, kind: harness, do: "ensure: images of both releases pulled, supplied results of modules 2 to 8 present, no server left", limit_s: 1800 }
+      - { id: p1, kind: command }
+      - { id: a1, kind: command }
+      - { id: a2, kind: command }
+      - { id: a3, kind: command, limit_s: 900, note: "engine build with the older builder" }
+      - { id: a4, kind: command, limit_s: 600 }
+      - { id: a5, kind: command }
+      - { id: a6, kind: expect-fail, exit: 1, limit_s: 600, note: "the engine model must not load on the pinned server" }
+      - { id: a7, kind: command }
+      - { id: a8, kind: expect-fail, exit: 1, note: "REBUILD: n reason(s) exits 1" }
+      - { id: a9, kind: command, limit_s: 900 }
+      - { id: a10, kind: command, limit_s: 600 }
+      - { id: a11, kind: command }
+      - { id: e1, kind: edit, file: decision/upgrade-drill.md, from: labs/m9/edits/upgrade-drill.md }
+      - { id: hm-sha, kind: harness, do: "put the real pins_sha values into the record (the learner pastes them)", run: "o=$(jq -r .pins_sha results/m9/drill-old.json); n=$(jq -r .pins_sha results/m9/drill-new.json); sed -i.bak -e \"s/^old_pins_sha: .*/old_pins_sha: $o/\" -e \"s/^new_pins_sha: .*/new_pins_sha: $n/\" decision/upgrade-drill.md && rm -f decision/upgrade-drill.md.bak" }
+      - { id: a12, kind: command, limit_s: 600 }
+      - { id: a13, kind: command }
+      - { id: b1, kind: command }
+      - { id: b2, kind: command }
+      - { id: b3, kind: command }
+      - { id: b4, kind: command }
+      - { id: b5, kind: command }
+      - { id: e2, kind: edit, file: decision/triton.md, from: labs/m9/edits/decision-triton.md }
+      - { id: e3, kind: edit, file: decision/tensorrt-llm.md, from: labs/m9/edits/decision-tensorrt-llm.md }
+      - { id: e4, kind: edit, file: decision/dynamo.md, from: labs/m9/edits/decision-dynamo.md }
+      - { id: w1, kind: command }
+      - { id: b6, kind: command }
+      - { id: b7, kind: command }
+      - { id: b8, kind: command }
+      - { id: b9, kind: command }
+      - { id: b10, kind: command }
+      - { id: b11, kind: command }
+  m9-clean:
+    checks: [labs/m9/checks.json, labs/m9/optional.checks.json#m9-clean-rerun]
+    entries:
+      - { id: ho-ens9, kind: harness, do: "ensure: the core results of m9 are present and no clean checkout is left" }
+      - { id: o1, kind: command, limit_s: 300 }
+      - { id: o2, kind: command, limit_s: 300 }
+      - { id: o3, kind: command }
+  m9-nim:
+    checks: [labs/m9/optional.checks.json#m9-nim-notes]
+    entries:
+      - { id: hn0, kind: harness, do: "ensure: NGC_API_KEY and NIM_IMAGE come from the batch secrets; without them the section is skipped" }
+      - { id: n1, kind: command }
+      - { id: n2, kind: command, limit_s: 1200, note: "needs NGC_API_KEY and NIM_IMAGE" }
+      - { id: n3, kind: command }
+      - { id: n-e1, kind: edit, file: results/m9/nim-notes.md, from: labs/m9/edits/nim-notes.md }
+  m9-vc:
+    checks: [labs/m9/optional.checks.json#m9-version-compatible]
+    entries:
+      - { id: hv0, kind: harness, do: "ensure: the core results of m9 are present and no server is left" }
+      - { id: v1, kind: command, limit_s: 900 }
+      - { id: v2, kind: command, limit_s: 300 }
+      - { id: v3, kind: command, limit_s: 120 }
+      - { id: v-e1, kind: edit, file: results/m9/version-compatible.md, from: labs/m9/edits/version-compatible.md }

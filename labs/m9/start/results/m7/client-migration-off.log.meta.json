@@ -1,0 +1,31 @@
+{
+  "origin": "instructor-trace",
+  "path": "one-gpu",
+  "track": "small",
+  "workers": "mock",
+  "gpu": "NVIDIA L4",
+  "pins_sha": "0ae4182f62d373a11d6392033d449a556e8061897beb0c62edadaa8753edd2ea",
+  "seed": null,
+  "started_at": "2026-12-27T18:26:04Z",
+  "sample_size": 1,
+  "errors": 0,
+  "summary": {
+    "mode": "off",
+    "status": 200,
+    "error": null,
+    "request_id": "3bf673a2-9cbf-4044-81d3-1c2ac2c99f13",
+    "n_content_chunks": 339,
+    "expected_tokens": 1500,
+    "finish_reason": null,
+    "done_seen": true,
+    "usage": null,
+    "ttft_s": 0.10450434684753418,
+    "total_s": 7.896322965621948,
+    "workers_in_order": [
+      "8460874004435404"
+    ],
+    "longest_gap_s": 0.10450434684753418,
+    "identical_consecutive_chunks": 1
+  },
+  "supplied_from": "prove-b batch, stage m7"
+}

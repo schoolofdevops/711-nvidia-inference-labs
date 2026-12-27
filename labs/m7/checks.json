@@ -1,0 +1,94 @@
+{
+  "checks": [
+    {
+      "id": "m7-preflight-m7",
+      "describe": "the host is ready for the Dynamo labs on the CPU path",
+      "run": "labs/nv-lab/scripts/preflight.sh --path cpu --through m7",
+      "assert": {
+        "exit": 0
+      },
+      "hint": "Read the FAIL lines: each names what is missing. The Setup page has the commands that pull the Dynamo images."
+    },
+    {
+      "id": "m7-cluster-ready",
+      "describe": "the cluster, the Dynamo operator and the namespaces inference and inference-clean exist",
+      "run": "labs/m7/checks/cluster-ready.sh",
+      "assert": {
+        "contains": "PASS m7-cluster-ready"
+      },
+      "hint": "Run bash dynamo/k8s/cluster-check.sh: a FAIL line names the Setup step to repeat."
+    },
+    {
+      "id": "m7-graph-file",
+      "describe": "your graph.yaml is the DynamoGraphDeployment assistant-graph with two mock workers and the pinned image",
+      "run": "labs/m7/checks/graph-file.sh",
+      "assert": {
+        "contains": "PASS m7-graph-file"
+      },
+      "hint": "Compare dynamo/k8s/graph.yaml with the file on the lab page, or run scripts/restore.sh m7 --solution."
+    },
+    {
+      "id": "m7-resources",
+      "describe": "results/m7/resources.txt lists what the operator created",
+      "run": "labs/m7/checks/resources.sh",
+      "assert": {
+        "contains": "PASS m7-resources"
+      },
+      "hint": "Rerun the command of step a4 after the graph is Ready."
+    },
+    {
+      "id": "m7-first-request",
+      "describe": "the first request through the port-forward named the model assistant and a worker",
+      "run": "labs/m7/checks/first-request.sh",
+      "assert": {
+        "contains": "PASS m7-first-request"
+      },
+      "hint": "Start the port-forward (bash dynamo/k8s/forward.sh start inference), then bash dynamo/local/ask.sh m7-first --out results/m7/first.json."
+    },
+    {
+      "id": "m7-migration-off",
+      "describe": "with migration off the stream stopped early with no finish reason",
+      "run": "labs/m7/checks/migration-off.sh",
+      "assert": {
+        "contains": "PASS m7-migration-off"
+      },
+      "hint": "Run the stream (bash dynamo/k8s/stream.sh off) in one terminal and bash dynamo/k8s/lose-worker.sh off in another; DYN_MIGRATION_LIMIT must be \"0\"."
+    },
+    {
+      "id": "m7-migration-on",
+      "describe": "with migration on the stream completed on a second worker",
+      "run": "labs/m7/checks/migration-on.sh",
+      "assert": {
+        "contains": "PASS m7-migration-on"
+      },
+      "hint": "Set DYN_MIGRATION_LIMIT to \"3\", recreate the graph, restart the port-forward, then repeat the two terminals with on."
+    },
+    {
+      "id": "m7-migration-changes-outcome",
+      "describe": "the two client logs differ the way the lesson predicts",
+      "run": "labs/m7/checks/migration-changes-outcome.sh",
+      "assert": {
+        "contains": "PASS m7-migration-changes-outcome"
+      },
+      "hint": "Both logs must come from a worker deleted after the first chunk; the off log ends early, the on log finishes with finish_reason length on a second worker."
+    },
+    {
+      "id": "m7-recreate-clean",
+      "describe": "the graph runs in inference-clean from graph.yaml alone and answered a request",
+      "run": "labs/m7/checks/recreate-clean.sh",
+      "assert": {
+        "contains": "PASS m7-recreate-clean"
+      },
+      "hint": "Apply dynamo/k8s/graph.yaml to inference-clean, wait for three pods, start the port-forward on inference-clean and run ask.sh m7-clean."
+    },
+    {
+      "id": "m7-forward-stopped",
+      "describe": "teardown: no port-forward on 8300 and no graph left in inference-clean",
+      "run": "labs/m7/checks/forward-stopped.sh",
+      "assert": {
+        "contains": "PASS m7-forward-stopped"
+      },
+      "hint": "bash dynamo/k8s/forward.sh stop, then kubectl delete -n inference-clean -f dynamo/k8s/graph.yaml."
+    }
+  ]
+}

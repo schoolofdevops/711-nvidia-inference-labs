@@ -1,0 +1,54 @@
+# The ordered blocks of the module 8 lab page, for the batch. Not read by the learner.
+# Each entry names a block of site/docs/m8-*/lab.md by its id (the block=<id> word on the code fence).
+# One shell session runs the page from labs/nv-lab. Edit entries (e1, e2, oi-e1, ol-e1) are the files the page asks the learner to write;
+# they come from labs/m8/edits as final content. The core lab needs only Docker (no GPU, no cluster) and needs the stage t-m8-flawed
+# to have run first (it makes traces/m8/flawed-run-1 and flawed-run-2).
+module: m8
+page: site/docs/m8-nvidia-dynamo-planner-autoscaling-to-latency-targets/lab.md
+cwd: labs/nv-lab
+session: one-shell
+stages:
+  m8:
+    checks: [labs/m8/checks.json]
+    entries:
+      - { id: h-ens8, kind: harness, do: "ensure: planner image present, jq and uv installed, the flawed runs of t-m8-flawed in traces/m8", limit_s: 600 }
+      - { id: hm0, kind: harness, do: "put module 8 at its start and remove earlier module 8 results (the flawed runs are kept); keep module 6's decision record but drop a Module 8 paragraph a rerun left at its end (restore.sh supplies the record when module 6 did not run)", run: "scripts/restore.sh m8 && rm -rf results/m8 traces/m8/request-trace.jsonl traces/m8/request-trace.classes.jsonl traces/m8/request-trace.jsonl.meta.json && if [ -f decision/dynamo.md ]; then sed -i.bak '/^## Module 8/,$d' decision/dynamo.md && rm -f decision/dynamo.md.bak; fi" }
+      - { id: p1, kind: command }
+      - { id: p2, kind: command }
+      - { id: p3, kind: command, limit_s: 900, note: "downloads about 18 MB of simulator data, about 70 seconds" }
+      - { id: a1, kind: command }
+      - { id: a2, kind: command }
+      - { id: a3, kind: command }
+      - { id: a4, kind: command }
+      - { id: b1, kind: command }
+      - { id: e1, kind: edit, file: dynamo/k8s/planner.yaml, from: labs/m8/edits/planner.yaml }
+      - { id: r1, kind: command, limit_s: 600, note: "about 30 seconds" }
+      - { id: r2, kind: command, limit_s: 600, note: "about 20 seconds" }
+      - { id: r3, kind: command }
+      - { id: r4, kind: command }
+      - { id: r5, kind: command }
+      - { id: f1, kind: command }
+      - { id: f2, kind: command }
+      - { id: f3, kind: command }
+      - { id: e2, kind: edit, file: results/m8/diagnoses.md, from: labs/m8/edits/diagnoses.md }
+      - { id: d1, kind: command }
+  m8-optional:
+    checks: [labs/m8/checks.json, "labs/m8/optional.checks.json#m8-itl-vs-tpot,m8-tight-ttft"]
+    entries:
+      - { id: ho-ens8, kind: harness, do: "ensure: the planner and frontend images and the small model cache, no container left" }
+      - { id: ho0, kind: harness, do: "put module 8 at its solution and module 6 at its solution, free the machine, replay the core path files", run: "scripts/restore.sh m8 --solution && scripts/restore.sh m6 --solution && scripts/reset.sh && rm -rf dynamo/local/state" }
+      - { id: i1, kind: command, limit_s: 600, note: "frontend and one mock worker; waits until the model is listed" }
+      - { id: i2, kind: command, limit_s: 300 }
+      - { id: i3, kind: command }
+      - { id: oi-e1, kind: edit, file: results/m8/itl-vs-tpot.md, from: labs/m8/edits/itl-vs-tpot.md }
+      - { id: i4, kind: command }
+      - { id: t1, kind: command, limit_s: 600 }
+      - { id: t2, kind: command }
+      - { id: t3, kind: command }
+  m8-optional-shared:
+    checks: [labs/m8/optional.checks.json#m8-live-compare]
+    entries:
+      - { id: hs-ens8, kind: harness, do: "ensure: traces/m8 live files from the shared batch (nothing here makes them)", limit_s: 120 }
+      - { id: l1, kind: command }
+      - { id: l2, kind: command }
+      - { id: ol-e1, kind: edit, file: results/m8/live-compare.md, from: labs/m8/edits/live-compare.md }

@@ -1,0 +1,73 @@
+# The ordered blocks of the module 7 lab page, for the batch. Not read by the learner.
+# One shell session runs the whole page from labs/nv-lab. The edit entry e1 is the graph file the page asks the learner to write; it comes from
+# labs/m7/edits. The two-terminal steps are a background entry (the stream, terminal 1) and a trigger entry (the worker loss, terminal 2),
+# followed by a wait for the stream's SUMMARY line.
+# Four stages: the core path (m7), the structured-output section (m7-optional), the real GPU worker (m7-optional-gpu) and the cold-start
+# section that reads a supplied trace of the shared batch (m7-optional-shared).
+module: m7
+page: site/docs/m7-nvidia-dynamo-on-kubernetes-operator-and-request-migration/lab.md
+cwd: labs/nv-lab
+session: one-shell
+stages:
+  m7:
+    checks: [labs/m7/checks.json]
+    entries:
+      - { id: h-ens7, kind: harness, do: "ensure: the cluster, the Dynamo operator in dynamo-system, both namespaces, the planner image in the cluster's store; install them as the Setup page does when missing", limit_s: 1800 }
+      - { id: hm0, kind: harness, do: "put module 7 at its start: stop the port-forward, delete any graph in both namespaces, remove the graph file and earlier results", run: "bash dynamo/k8s/forward.sh stop; for ns in inference inference-clean; do kubectl delete dynamographdeployments.nvidia.com --all -n $ns --ignore-not-found --timeout=180s; done; scripts/restore.sh m7 && rm -rf results/m7" }
+      - { id: p1, kind: command }
+      - { id: p2, kind: command }
+      - { id: a1, kind: command }
+      - { id: e1, kind: edit, file: dynamo/k8s/graph.yaml, from: labs/m7/edits/graph.yaml }
+      - { id: a2, kind: command }
+      - { id: a3, kind: command, limit_s: 420 }
+      - { id: a4, kind: command }
+      - { id: a5, kind: command }
+      - { id: a6, kind: command, limit_s: 120 }
+      - { id: a7, kind: command }
+      - { id: b1, kind: command }
+      - { id: b2, kind: background, ready: "test -s results/m7/first-chunk-off.json", limit_s: 120, note: "terminal 1: the stream; ready when its first chunk has arrived" }
+      - { id: b3, kind: trigger, when: "test -s results/m7/first-chunk-off.json", limit_s: 60, note: "terminal 2: delete the serving pod" }
+      - { id: w-off, kind: wait, until: "grep -c '^SUMMARY' results/m7/client-migration-off.log prints 1", limit_s: 200, note: "terminal 1 prints SUMMARY when the stream has ended" }
+      - { id: b4, kind: command }
+      - { id: b5, kind: command }
+      - { id: c1, kind: command, limit_s: 240 }
+      - { id: c2, kind: command }
+      - { id: c3, kind: command, limit_s: 600 }
+      - { id: c4, kind: background, ready: "test -s results/m7/first-chunk-on.json", limit_s: 120, note: "terminal 1: the stream" }
+      - { id: c5, kind: trigger, when: "test -s results/m7/first-chunk-on.json", limit_s: 60, note: "terminal 2: delete the serving pod" }
+      - { id: w-on, kind: wait, until: "grep -c '^SUMMARY' results/m7/client-migration-on.log prints 1", limit_s: 200 }
+      - { id: c6, kind: command }
+      - { id: c7, kind: command }
+      - { id: c8, kind: command }
+      - { id: r1, kind: command, limit_s: 240 }
+      - { id: r2, kind: command }
+      - { id: r3, kind: command, limit_s: 420 }
+      - { id: r4, kind: command, limit_s: 120 }
+      - { id: r5, kind: command }
+      - { id: r6, kind: command }
+      - { id: t1, kind: command, limit_s: 240 }
+  m7-optional:
+    checks: [labs/m7/checks.json, labs/m7/optional.checks.json#m7-structured-output-log]
+    entries:
+      - { id: ho-ens7, kind: harness, do: "ensure: the cluster, the operator, both namespaces" , limit_s: 1800 }
+      - { id: ho0, kind: harness, do: "put module 7 at its solution (the finished graph file, migration on) and clear both namespaces", run: "bash dynamo/k8s/forward.sh stop; for ns in inference inference-clean; do kubectl delete dynamographdeployments.nvidia.com --all -n $ns --ignore-not-found --timeout=180s; done; scripts/restore.sh m7 --solution && mkdir -p results/m7" }
+      - { id: o1, kind: command, limit_s: 600 }
+      - { id: o2, kind: background, ready: "test -s results/m7/first-chunk-structured.json", limit_s: 120 }
+      - { id: o3, kind: trigger, when: "test -s results/m7/first-chunk-structured.json", limit_s: 60 }
+      - { id: w-st, kind: wait, until: "grep -c '^SUMMARY' results/m7/client-structured-output.log prints 1", limit_s: 200 }
+      - { id: o4, kind: command }
+      - { id: o5, kind: command, limit_s: 240 }
+  m7-optional-gpu:
+    checks: [labs/m7/optional.checks.json#m7-real-worker]
+    entries:
+      - { id: hg-ens7, kind: harness, do: "ensure: the cluster, the operator, the GPU exposed to the cluster (nvidia.com/gpu allocatable), the vLLM runtime image in the cluster's store", limit_s: 2400 }
+      - { id: hg0, kind: harness, do: "clear both namespaces", run: "bash dynamo/k8s/forward.sh stop; for ns in inference inference-clean; do kubectl delete dynamographdeployments.nvidia.com --all -n $ns --ignore-not-found --timeout=180s; done" }
+      - { id: g1, kind: command, limit_s: 1500 }
+      - { id: g2, kind: command, limit_s: 120 }
+      - { id: g3, kind: command, limit_s: 240 }
+  m7-optional-shared:
+    checks: [labs/m7/optional.checks.json#m7-cold-start-reading]
+    entries:
+      - { id: hs-ens7, kind: harness, do: "ensure: the supplied trace of the shared batch is in traces/m7 (nothing here makes it)", run: "test -s traces/m7/cold-start.json", limit_s: 60 }
+      - { id: s1, kind: command }
+      - { id: s2, kind: command }

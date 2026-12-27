@@ -1,0 +1,6 @@
+step,mean_ms,p95_ms,share,sample_size
+query_tokenizer,0.764,0.847,0.1132,200
+embedder_trt,1.493,1.611,0.2211,200
+index_lookup,2.399,2.773,0.3553,200
+reranker,2.095,2.230,0.3104,200
+search_pipeline,5.286,5.751,,200

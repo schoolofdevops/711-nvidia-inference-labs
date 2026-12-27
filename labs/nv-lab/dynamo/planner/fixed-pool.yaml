@@ -1,0 +1,27 @@
+# The comparison run of module 8: no planner, a fixed pool of the same GPU budget as the planner's ceiling (2 prefill + 2 decode = 4 GPUs).
+# Supplied, not written by you. Same traffic, model, hardware and router as dynamo/k8s/planner.yaml; only the planner is off.
+traffic:
+  source: {type: trace, format: mooncake, paths: [/work/traces/m8/request-trace.jsonl], block_size: 512}
+  load: {type: trace_timestamps}
+engine:
+  mode: disaggregated
+  model: Qwen/Qwen2.5-14B-Instruct
+  hardware: l40s
+  backend: vllm
+  context_length: 4096
+  kv_transfer: {bytes_per_token: auto, bandwidth_gb_per_second: 400.0, timing_mode: destination_missing}
+  workers:
+    prefill:
+      parallelism: {replicas: 2, tensor: 1, pipeline: 1, attention_data: 1, moe_tensor: 1, moe_expert: 1}
+      scheduler: {max_batched_tokens: 8192, max_sequences: 16}
+      kv_cache: {block_size: 64, prefix_caching: true}
+      timing: {type: default}
+    decode:
+      parallelism: {replicas: 2, tensor: 1, pipeline: 1, attention_data: 1, moe_tensor: 1, moe_expert: 1}
+      scheduler: {max_batched_tokens: 8192, max_sequences: 64}
+      kv_cache: {block_size: 64, prefix_caching: true}
+      timing: {type: default}
+router: {policy: kv_router, prefill_load_model: {type: none}, overlap_score_credit: 0.5, prefill_load_scale: 1.0, temperature: 0.2}
+planner: {policy: disabled}
+evaluation:
+  sla: {ttft_ms: 500, itl_ms: 50}

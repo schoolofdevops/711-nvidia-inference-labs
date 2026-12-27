@@ -1,0 +1,15 @@
+{
+ "origin": "instructor-trace",
+ "path": "one-gpu",
+ "gpu": "NVIDIA L4",
+ "pins_sha": "d7b2429d41851616b356ee5dcd37d84750cb890ad3e594c56f7da173a1f71743",
+ "seed": null,
+ "started_at": "2026-12-26T17:11:59Z",
+ "sample_size": 200,
+ "errors": 0,
+ "file": "steps.csv",
+ "warmup": 20,
+ "queries": 10,
+ "method": "one persistent HTTP connection; each step called alone with the previous step's output; the ensemble called on the same query",
+ "supplied_from": "prove-a batch, stage m4"
+}

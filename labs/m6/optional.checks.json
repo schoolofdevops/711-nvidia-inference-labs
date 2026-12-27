@@ -1,0 +1,32 @@
+{
+  "checks": [
+    {
+      "id": "m6-worker-loss",
+      "describe": "you removed a mock worker under steady requests and wrote down what the frontend and the router reported",
+      "run": "labs/m6/checks/worker-loss.sh",
+      "assert": {
+        "contains": "PASS m6-worker-loss"
+      },
+      "hint": "Run the section's request loop with both mock workers up, remove one while it runs, then write results/m6/worker-loss.md."
+    },
+    {
+      "id": "m6-trace-reading",
+      "describe": "you read the supplied trace of two real workers and wrote what KV-aware routing did to the time to first token",
+      "run": "labs/m6/checks/trace-reading.sh",
+      "assert": {
+        "contains": "PASS m6-trace-reading"
+      },
+      "hint": "The supplied trace is in traces/m6/. This section waits for the instructor's multi-GPU session; until then the check prints SKIP."
+    },
+    {
+      "id": "m6-split-reading",
+      "skipped_stage": "m6-optional-split",
+      "describe": "you compared aggregated workers with split prefill and decode workers from the supplied trace",
+      "run": "labs/m6/checks/split-reading.sh",
+      "assert": {
+        "contains": "PASS m6-split-reading"
+      },
+      "hint": "The supplied trace is in traces/m6/. This section waits for the instructor's multi-GPU session; until then the check prints SKIP."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+ "origin": "instructor-trace",
+ "path": "one-gpu",
+ "gpu": "NVIDIA L4",
+ "pins_sha": "d7b2429d41851616b356ee5dcd37d84750cb890ad3e594c56f7da173a1f71743",
+ "seed": null,
+ "started_at": "2026-12-26T17:11:55Z",
+ "sample_size": 16,
+ "errors": 0,
+ "reference": "embedder_onnx",
+ "model": "embedder_trt",
+ "tolerance": {
+  "max_abs_diff": 0.001,
+  "min_cosine": 0.9999
+ },
+ "max_abs_diff": 0.00010139867663383484,
+ "min_cosine": 0.9999998153642252,
+ "passed": true,
+ "rows": [
+  {
+   "text": "parcel delayed",
+   "tokens": 4,
+   "max_abs_diff": 0.00010139867663383484,
+   "cosine": 0.9999998696440675
+  },
+  {
+   "text": "my parcel has not arrived and the tracking page has said out for delivery since yesterday",
+   "tokens": 18,
+   "max_abs_diff": 8.275755681097507e-05,
+   "cosine": 0.9999998543643485
+  },
+  {
+   "text": "How do I change the delivery address for an order that has already shipped?",
+   "tokens": 17,
+   "max_abs_diff": 8.130818605422974e-05,
+   "cosine": 0.9999998659337566
+  },
+  {
+   "text": "Refund policy for damaged items",
+   "tokens": 8,
+   "max_abs_diff": 9.265542030334473e-05,
+   "cosine": 0.999999838034623
+  },
+  {
+   "text": "The courier left the package at the wrong door; what are my options for getting it replaced or refunded?",
+   "tokens": 25,
+   "max_abs_diff": 8.925981819629669e-05,
+   "cosine": 0.9999998231060858
+  },
+  {
+   "text": "track order 12345",
+   "tokens": 6,
+   "max_abs_diff": 8.815526962280273e-05,
+   "cosine": 0.9999998436214296
+  },
+  {
+   "text": "my parcel has not arrived and the tracking page has said out for delivery since yesterday",
+   "tokens": 18,
+   "max_abs_diff": 8.275755681097507e-05,
+   "cosine": 0.9999998543643485
+  },
+  {
+   "text": "How do I change the delivery address for an order that has already shipped?",
+   "tokens": 17,
+   "max_abs_diff": 8.130818605422974e-05,
+   "cosine": 0.9999998659337566
+  },
+  {
+   "text": "Refund policy for damaged items",
+   "tokens": 8,
+   "max_abs_diff": 9.265542030334473e-05,
+   "cosine": 0.999999838034623
+  },
+  {
+   "text": "the tracking says lost, what do I get back",
+   "tokens": 12,
+   "max_abs_diff": 9.33036208152771e-05,
+   "cosine": 0.9999998153642252
+  },
+  {
+   "text": "The courier left the package at the wrong door; what are my options for getting it replaced or refunded?",
+   "tokens": 25,
+   "max_abs_diff": 8.925981819629669e-05,
+   "cosine": 0.9999998231060858
+  },
+  {
+   "text": "how long is a parcel kept at the locker",
+   "tokens": 11,
+   "max_abs_diff": 8.523557335138321e-05,
+   "cosine": 0.9999998493867936
+  },
+  {
+   "text": "who pays import duties on an international parcel",
+   "tokens": 10,
+   "max_abs_diff": 6.78403303027153e-05,
+   "cosine": 0.9999999105584828
+  },
+  {
+   "text": "return an item I changed my mind about",
+   "tokens": 10,
+   "max_abs_diff": 8.202902972698212e-05,
+   "cosine": 0.999999852641734
+  },
+  {
+   "text": "parcel needs a signature but nobody is home",
+   "tokens": 10,
+   "max_abs_diff": 8.519971743226051e-05,
+   "cosine": 0.9999998720235522
+  },
+  {
+   "text": "can the courier deliver on a Saturday",
+   "tokens": 9,
+   "max_abs_diff": 9.150616824626923e-05,
+   "cosine": 0.9999998591564548
+  }
+ ],
+ "supplied_from": "prove-a batch, stage m4"
+}

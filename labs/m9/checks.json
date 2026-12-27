@@ -1,0 +1,67 @@
+{
+  "checks": [
+    {
+      "id": "m9-upgrade-rerun",
+      "describe": "the suite and the paired comparison exist for both environments and the record names both pins_sha values",
+      "run": "labs/m9/checks/upgrade-rerun.sh",
+      "assert": {
+        "contains": "PASS m9-upgrade-rerun"
+      },
+      "hint": "Run scripts/upgrade-drill.sh run old and run new, then write decision/upgrade-drill.md with old_pins_sha, new_pins_sha and outcome."
+    },
+    {
+      "id": "m9-rollback",
+      "describe": "the older environment answers again after the drill",
+      "run": "labs/m9/checks/rollback.sh",
+      "assert": {
+        "contains": "PASS m9-rollback"
+      },
+      "hint": "Source pins.next.env and run scripts/upgrade-drill.sh run rollback; set rollback: ok in decision/upgrade-drill.md."
+    },
+    {
+      "id": "m9-decision-triton",
+      "describe": "decision/triton.md is finished with a decision and measurements",
+      "run": "labs/m9/checks/decision-triton.sh",
+      "assert": {
+        "contains": "PASS m9-decision-triton"
+      },
+      "hint": "Set decision to adopt, adopt-in-part or stay (not pending) and list the result files that back it."
+    },
+    {
+      "id": "m9-decision-tensorrt-llm",
+      "describe": "decision/tensorrt-llm.md is finished with a decision and measurements",
+      "run": "labs/m9/checks/decision-tensorrt-llm.sh",
+      "assert": {
+        "contains": "PASS m9-decision-tensorrt-llm"
+      },
+      "hint": "Set decision to adopt, adopt-in-part or stay (not pending) and list results/m5/comparison.json."
+    },
+    {
+      "id": "m9-decision-dynamo",
+      "describe": "decision/dynamo.md is finished and keeps its earlier paragraphs",
+      "run": "labs/m9/checks/decision-dynamo.sh",
+      "assert": {
+        "contains": "PASS m9-decision-dynamo"
+      },
+      "hint": "Append a ## Module 9 paragraph; never replace the Module 6 to 8 paragraphs."
+    },
+    {
+      "id": "m9-measurements-exist",
+      "describe": "every measurement the records list exists with an origin and a path",
+      "run": "labs/m9/checks/measurements-exist.sh",
+      "assert": {
+        "contains": "PASS m9-measurements-exist"
+      },
+      "hint": "Each listed file must exist and carry origin and path in the file or in its .meta.json sidecar."
+    },
+    {
+      "id": "m9-ownership",
+      "describe": "the ownership worksheet has at least five filled rows",
+      "run": "labs/m9/checks/ownership.sh",
+      "assert": {
+        "contains": "PASS m9-ownership"
+      },
+      "hint": "Run scripts/ownership.sh after the drill; it writes decision/ownership.md with a filled row per cost."
+    }
+  ]
+}
