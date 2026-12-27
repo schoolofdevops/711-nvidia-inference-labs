@@ -51,5 +51,5 @@ planner:
 evaluation:
   # The targets the planner scales toward and the replay scores against: first token within 500 ms, 50 ms between tokens.
   sla: {ttft_ms: 500, itl_ms: 50}
-# There is no start-up delay setting in the replay: a worker the planner adds serves at once. A real cluster pays the pull and load time
+# This lab sets no start-up delay in the replay (the simulator has one, `startup_seconds`, left unset here), so a worker the planner adds serves at once. A real cluster pays the pull and load time
 # (module 7 measured it), so the replay flatters the planner and the lab says so in the decision record.

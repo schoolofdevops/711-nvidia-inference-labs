@@ -21,5 +21,5 @@ Still open for the later modules: the compiled engine and the pipeline (module 4
 
 Decision: adopt-in-part. Use Triton for the tree classifier and the embedder, where the measured gain is real. Keep the plain reference service as the fallback.
 Evidence: results/m3/configs.csv, results/m4/agreement.json, and the upgrade drill in decision/upgrade-drill.md.
-Upgrade cost: a compiled engine is rebuilt with every release of the server and the builder; plan for it.
+Upgrade cost: in the drill, on one pair of releases, the engine built by the older release would not load on the newer one and had to be rebuilt; plan for a rebuild at each upgrade until a drill shows otherwise.
 What would change this: a release pair that keeps loading old engines, or a classifier-only workload where the reference service is cheap enough.
